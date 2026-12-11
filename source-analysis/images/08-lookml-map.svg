@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="680" viewBox="0 0 1260 680" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="680" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Ossie ⇄ LookML 对照（依据 ossie-converters/bigquery 的实现与实测）</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">→ 方向已实现（ossie-bigquery）；← 方向在路线图中（lookml_to_ossie.py，计划复用 lkml 解析器）</text>
+<rect x="20" y="84" width="1220" height="38" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="107.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Ossie</text>
+<text xml:space="preserve" x="278.0" y="107.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">LookML</text>
+<text xml:space="preserve" x="608.0" y="107.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">转换器的处理细节</text>
+<rect x="20" y="122" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="145.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dataset</text>
+<text xml:space="preserve" x="278.0" y="145.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">view + sql_table_name</text>
+<text xml:space="preserve" x="608.0" y="145.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">三段式 source 加反引号；子查询 source → derived_table</text>
+<rect x="20" y="160" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="183.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary_key（复合）</text>
+<text xml:space="preserve" x="278.0" y="183.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">隐藏的 primary_key 维度</text>
+<text xml:space="preserve" x="608.0" y="183.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">CONCAT(CAST(… AS STRING), &#x27;|&#x27;, …)——Looker 文档推荐的复合键写法</text>
+<rect x="20" y="198" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="221.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">field（标量类型）</text>
+<text xml:space="preserve" x="278.0" y="221.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension</text>
+<text xml:space="preserve" x="608.0" y="221.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">String → string；Integer / Decimal / Float → number；Boolean → yesno</text>
+<rect x="20" y="236" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="259.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">field（Date / DateTime / Tz）</text>
+<text xml:space="preserve" x="278.0" y="259.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension_group type: time</text>
+<text xml:space="preserve" x="608.0" y="259.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">去掉 _date 等后缀作组名；DateTime 加 convert_tz: no（民用时间不换时区）</text>
+<rect x="20" y="274" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="297.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension.is_time 但无类型</text>
+<text xml:space="preserve" x="278.0" y="297.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension type: string</text>
+<text xml:space="preserve" x="608.0" y="297.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">不猜类型：dimension_group 会让 Looker 当作 TIMESTAMP 处理</text>
+<rect x="20" y="312" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="335.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric：SUM / AVG / MIN / MAX</text>
+<text xml:space="preserve" x="278.0" y="335.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">measure type: sum / average …</text>
+<text xml:space="preserve" x="608.0" y="335.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">原生类型，保留对称聚合</text>
+<rect x="20" y="350" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="373.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric：COUNT(x)</text>
+<text xml:space="preserve" x="278.0" y="373.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">type: sum + IF(x IS NOT NULL,1,0)</text>
+<text xml:space="preserve" x="608.0" y="373.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">避免被扇出放大</text>
+<rect x="20" y="388" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="411.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric：聚合的四则运算</text>
+<text xml:space="preserve" x="278.0" y="411.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">隐藏的辅助 measure + type: number</text>
+<text xml:space="preserve" x="608.0" y="411.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">跨数据集的辅助度量放到它自己的 view（store 的员工数每店只算一次）</text>
+<rect x="20" y="426" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="449.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric：窗口函数</text>
+<text xml:space="preserve" x="278.0" y="449.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">type: number（告警）</text>
+<text xml:space="preserve" x="608.0" y="449.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">LookML 的 measure 不能是窗口函数，需手工改写</text>
+<rect x="20" y="464" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="487.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">relationship</text>
+<text xml:space="preserve" x="278.0" y="487.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">explore（from 侧）+ join</text>
+<text xml:space="preserve" x="608.0" y="487.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">cardinality → relationship；一律 left_outer；按图广度优先传递 join</text>
+<rect x="20" y="502" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="525.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">ai_context.synonyms / instructions</text>
+<text xml:space="preserve" x="278.0" y="525.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">description</text>
+<text xml:space="preserve" x="608.0" y="525.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">其余 ai_context 键、unique_keys、metric datatype、扩展 → 告警丢弃</text>
+<rect x="20" y="540" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">DATE_TRUNC(&#x27;week&#x27;, d)</text>
+<text xml:space="preserve" x="278.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">DATE_TRUNC(d, WEEK(MONDAY))</text>
+<text xml:space="preserve" x="608.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">Ossie 的周从周一开始，BigQuery 的 WEEK 从周日开始</text>
+<rect x="20" y="84" width="1220" height="494" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 590 L 1226 590 L 1240 604 L 1240 660 L 20 660 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="621.4" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">回程（LookML → Ossie）会遇到的难点：Liquid 模板与 parameter、带模板的派生表、access_filter / sql_always_where、</text>
+<text xml:space="preserve" x="32.0" y="636.3" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">value_format / drill_fields / html 等展示属性、同一组 view 的多个 explore（Ossie 只有一张全局关系图）——这些都需要扩展或明确的损失报告。</text>
+</svg>

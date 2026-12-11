@@ -1,0 +1,63 @@
+version: 0.3.0.dev0
+name: shop_ontology
+description: 商店业务里存在什么、它们之间是什么关系
+ontology:
+- concept: CustomerId
+  type: ValueType
+  extends: [String]
+- concept: OrderId
+  type: ValueType
+  extends: [String]
+- concept: RegionName
+  type: ValueType
+  extends: [String]
+- concept: Money
+  type: ValueType
+  extends: [Integer]
+  requires: [Money >= 0]
+- concept: Region
+  type: EntityType
+  identify_by: [name]
+  relationships:
+  - name: name
+    roles:
+    - concept: RegionName
+    verbalizes: ['{Region} is named {RegionName}']
+    multiplicity: OneToOne
+- concept: Customer
+  type: EntityType
+  identify_by: [id]
+  relationships:
+  - name: id
+    roles:
+    - concept: CustomerId
+    verbalizes: ['{Customer} is identified by {CustomerId}']
+    multiplicity: OneToOne
+  - name: livesIn
+    roles:
+    - concept: Region
+    verbalizes: ['{Customer} lives in {Region}']
+    multiplicity: ManyToOne
+- concept: Order
+  type: EntityType
+  identify_by: [id]
+  relationships:
+  - name: id
+    roles:
+    - concept: OrderId
+    verbalizes: ['{Order} is identified by {OrderId}']
+    multiplicity: OneToOne
+  - name: placedBy
+    roles:
+    - concept: Customer
+    verbalizes: ['{Order} is placed by {Customer}', '{Customer} places {Order}']
+    multiplicity: ManyToOne
+  - name: amount
+    roles:
+    - concept: Money
+    verbalizes: ['{Order} totals {Money}']
+    multiplicity: ManyToOne
+- concept: BigOrder
+  type: EntityType
+  extends: [Order]
+  derived_by: [Order.amount > 100]

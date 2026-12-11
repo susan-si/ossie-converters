@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">扇出（fan-out）与鸿沟陷阱（chasm trap）：用数字看清楚</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">左：原始数据；中：错误的连接结果；右：正确值。数字均为 DuckDB 实测</text>
+<rect x="20" y="84" width="250" height="28" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="102.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">orders</text>
+<text xml:space="preserve" x="108.0" y="102.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">customer</text>
+<text xml:space="preserve" x="198.0" y="102.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">amount</text>
+<rect x="20" y="112" width="250" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="130.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="108.0" y="130.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="198.0" y="130.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<rect x="20" y="140" width="250" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="158.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o2</text>
+<text xml:space="preserve" x="108.0" y="158.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="198.0" y="158.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">50</text>
+<rect x="20" y="168" width="250" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o3</text>
+<text xml:space="preserve" x="108.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c2</text>
+<text xml:space="preserve" x="198.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">80</text>
+<rect x="20" y="84" width="250" height="112" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<rect x="20" y="214" width="220" height="28" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="232.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">items</text>
+<text xml:space="preserve" x="108.0" y="232.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">order</text>
+<text xml:space="preserve" x="188.0" y="232.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">qty</text>
+<rect x="20" y="242" width="220" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="260.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i1</text>
+<text xml:space="preserve" x="108.0" y="260.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="188.0" y="260.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">1</text>
+<rect x="20" y="270" width="220" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="288.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i2</text>
+<text xml:space="preserve" x="108.0" y="288.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="188.0" y="288.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">2</text>
+<rect x="20" y="298" width="220" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="316.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i3</text>
+<text xml:space="preserve" x="108.0" y="316.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o2</text>
+<text xml:space="preserve" x="188.0" y="316.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">1</text>
+<rect x="20" y="326" width="220" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="344.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i4</text>
+<text xml:space="preserve" x="108.0" y="344.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o3</text>
+<text xml:space="preserve" x="188.0" y="344.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">4</text>
+<rect x="20" y="214" width="220" height="140" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<rect x="20" y="372" width="250" height="28" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="390.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">returns</text>
+<text xml:space="preserve" x="108.0" y="390.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">customer</text>
+<text xml:space="preserve" x="198.0" y="390.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">refund</text>
+<rect x="20" y="400" width="250" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="418.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">r1</text>
+<text xml:space="preserve" x="108.0" y="418.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="198.0" y="418.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">10</text>
+<rect x="20" y="428" width="250" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="446.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">r2</text>
+<text xml:space="preserve" x="108.0" y="446.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="198.0" y="446.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">20</text>
+<rect x="20" y="456" width="250" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="474.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">r3</text>
+<text xml:space="preserve" x="108.0" y="474.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="198.0" y="474.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">5</text>
+<rect x="20" y="372" width="250" height="112" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<rect x="20" y="502" width="250" height="28" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="520.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">customers</text>
+<text xml:space="preserve" x="148.0" y="520.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">region</text>
+<rect x="20" y="530" width="250" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="548.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="148.0" y="548.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">EAST</text>
+<rect x="20" y="558" width="250" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="576.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c2</text>
+<text xml:space="preserve" x="148.0" y="576.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">WEST</text>
+<rect x="20" y="502" width="250" height="84" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<rect x="300" y="84" width="600" height="260" rx="14" fill="#fdecec" fill-opacity="0.55" stroke="#d64545" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="314.0" y="106.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a1d1d">扇出：orders ⋈ order_items（一对多）</text>
+<rect x="320" y="124" width="320" height="28" fill="#d64545" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="142.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">order</text>
+<text xml:space="preserve" x="408.0" y="142.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">amount</text>
+<text xml:space="preserve" x="488.0" y="142.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">item</text>
+<text xml:space="preserve" x="568.0" y="142.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">qty</text>
+<rect x="320" y="152" width="320" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="170.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="408.0" y="170.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<text xml:space="preserve" x="488.0" y="170.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i1</text>
+<text xml:space="preserve" x="568.0" y="170.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">1</text>
+<rect x="320" y="180" width="320" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="198.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="408.0" y="198.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<text xml:space="preserve" x="488.0" y="198.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i2</text>
+<text xml:space="preserve" x="568.0" y="198.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">2</text>
+<rect x="320" y="208" width="320" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="226.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o2</text>
+<text xml:space="preserve" x="408.0" y="226.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">50</text>
+<text xml:space="preserve" x="488.0" y="226.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">i3</text>
+<text xml:space="preserve" x="568.0" y="226.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">1</text>
+<rect x="320" y="124" width="320" height="112" fill="none" stroke="#d64545" stroke-width="1.4" rx="2"/>
+<rect x="680" y="124" width="200" height="112" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="168.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">EAST: SUM(amount)</text>
+<text xml:space="preserve" x="780.0" y="184.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">= 100 + 100 + 50</text>
+<text xml:space="preserve" x="780.0" y="200.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">= 250（多算 100）</text>
+<text xml:space="preserve" x="600.0" y="320.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">“一”侧的数值被“多”侧复制了几行，就被加了几次</text>
+<rect x="300" y="370" width="600" height="300" rx="14" fill="#fdecec" fill-opacity="0.55" stroke="#d64545" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="314.0" y="392.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a1d1d">鸿沟：orders 与 returns 经 customers 相连（两个“多”）</text>
+<rect x="320" y="410" width="310" height="28" fill="#d64545" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="428.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">cust</text>
+<text xml:space="preserve" x="398.0" y="428.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">order</text>
+<text xml:space="preserve" x="478.0" y="428.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">amount</text>
+<text xml:space="preserve" x="558.0" y="428.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">refund</text>
+<rect x="320" y="438" width="310" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="456.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="398.0" y="456.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="478.0" y="456.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<text xml:space="preserve" x="558.0" y="456.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">10</text>
+<rect x="320" y="466" width="310" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="484.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="398.0" y="484.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="478.0" y="484.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<text xml:space="preserve" x="558.0" y="484.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">20</text>
+<rect x="320" y="494" width="310" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="512.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="398.0" y="512.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o1</text>
+<text xml:space="preserve" x="478.0" y="512.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">100</text>
+<text xml:space="preserve" x="558.0" y="512.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">5</text>
+<rect x="320" y="522" width="310" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="540.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">c1</text>
+<text xml:space="preserve" x="398.0" y="540.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">o2</text>
+<text xml:space="preserve" x="478.0" y="540.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">50</text>
+<text xml:space="preserve" x="558.0" y="540.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">10</text>
+<rect x="320" y="550" width="310" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="328.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">…</text>
+<text xml:space="preserve" x="398.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">…</text>
+<text xml:space="preserve" x="478.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">…</text>
+<text xml:space="preserve" x="558.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">…</text>
+<rect x="320" y="410" width="310" height="168" fill="none" stroke="#d64545" stroke-width="1.4" rx="2"/>
+<rect x="680" y="410" width="200" height="140" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="451.8" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">EAST：</text>
+<text xml:space="preserve" x="780.0" y="468.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">SUM(amount) = 450</text>
+<text xml:space="preserve" x="780.0" y="484.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">（150 × 3 笔退货）</text>
+<text xml:space="preserve" x="780.0" y="500.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">SUM(refund) = 70</text>
+<text xml:space="preserve" x="780.0" y="516.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">（35 × 2 个订单）</text>
+<text xml:space="preserve" x="600.0" y="640.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">两张事实表经共享维度相连 = 笛卡尔积；两个度量同时被放大</text>
+<rect x="930" y="84" width="310" height="260" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1085.0" y="157.1" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">正确值</text>
+<text xml:space="preserve" x="1085.0" y="174.7" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32"></text>
+<text xml:space="preserve" x="1085.0" y="192.2" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">EAST  revenue = 150</text>
+<text xml:space="preserve" x="1085.0" y="209.8" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">EAST  units   = 4</text>
+<text xml:space="preserve" x="1085.0" y="227.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">EAST  refunds = 35</text>
+<text xml:space="preserve" x="1085.0" y="244.9" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">WEST  revenue = 80</text>
+<text xml:space="preserve" x="1085.0" y="262.4" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">WEST  units   = 4</text>
+<text xml:space="preserve" x="1085.0" y="280.0" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">WEST  refunds = NULL</text>
+<rect x="930" y="370" width="310" height="300" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1085.0" y="459.4" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">两种修法（都实测得到正确值）</text>
+<text xml:space="preserve" x="1085.0" y="475.6" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d"></text>
+<text xml:space="preserve" x="1085.0" y="491.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">Looker：对称聚合</text>
+<text xml:space="preserve" x="1085.0" y="508.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">SUM(DISTINCT 主键哈希 + 值)</text>
+<text xml:space="preserve" x="1085.0" y="524.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d"> − SUM(DISTINCT 主键哈希)</text>
+<text xml:space="preserve" x="1085.0" y="540.4" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d"></text>
+<text xml:space="preserve" x="1085.0" y="556.6" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">Ossie L3：每个度量一个分支</text>
+<text xml:space="preserve" x="1085.0" y="572.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">各自只沿“多→一”连到维度、</text>
+<text xml:space="preserve" x="1085.0" y="589.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">分组聚合后再按维度 FULL JOIN 拼接</text>
+</svg>

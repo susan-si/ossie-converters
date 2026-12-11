@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">跨工具术语对照：同一个概念，八种叫法</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">粗略对应，不是一一等价；差异处正是转换器要处理（或报告损失）的地方</text>
+<rect x="20" y="84" width="1220" height="50" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">概念</text>
+<text xml:space="preserve" x="138.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Ossie L1</text>
+<text xml:space="preserve" x="278.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Ossie L4</text>
+<text xml:space="preserve" x="418.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">LookML</text>
+<text xml:space="preserve" x="568.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">dbt MetricFlow</text>
+<text xml:space="preserve" x="718.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Cube</text>
+<text xml:space="preserve" x="848.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Power BI</text>
+<text xml:space="preserve" x="998.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Tableau</text>
+<text xml:space="preserve" x="1118.0" y="113.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Snowflake 语义视图</text>
+<rect x="20" y="134" width="1220" height="50" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">实体 / 表</text>
+<text xml:space="preserve" x="138.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dataset</text>
+<text xml:space="preserve" x="278.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">EntityType 概念</text>
+<text xml:space="preserve" x="418.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">view</text>
+<text xml:space="preserve" x="568.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">semantic model</text>
+<text xml:space="preserve" x="718.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">cube</text>
+<text xml:space="preserve" x="848.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">table</text>
+<text xml:space="preserve" x="998.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">logical table</text>
+<text xml:space="preserve" x="1118.0" y="163.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">logical table</text>
+<rect x="20" y="184" width="1220" height="50" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">标识 / 粒度</text>
+<text xml:space="preserve" x="138.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary_key</text>
+<text xml:space="preserve" x="278.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">identify_by</text>
+<text xml:space="preserve" x="418.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary_key: yes</text>
+<text xml:space="preserve" x="568.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary entity</text>
+<text xml:space="preserve" x="718.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary_key</text>
+<text xml:space="preserve" x="848.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">键列（isKey）</text>
+<text xml:space="preserve" x="998.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">（无显式主键）</text>
+<text xml:space="preserve" x="1118.0" y="213.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">primary_key</text>
+<rect x="20" y="234" width="1220" height="50" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">行级属性</text>
+<text xml:space="preserve" x="138.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">field</text>
+<text xml:space="preserve" x="278.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">关系到 ValueType</text>
+<text xml:space="preserve" x="418.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension</text>
+<text xml:space="preserve" x="568.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension</text>
+<text xml:space="preserve" x="718.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension</text>
+<text xml:space="preserve" x="848.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">column</text>
+<text xml:space="preserve" x="998.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension 字段</text>
+<text xml:space="preserve" x="1118.0" y="263.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension / fact</text>
+<rect x="20" y="284" width="1220" height="50" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">时间</text>
+<text xml:space="preserve" x="138.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">is_time + 类型</text>
+<text xml:space="preserve" x="278.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">Date 等内置概念</text>
+<text xml:space="preserve" x="418.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">dimension_group</text>
+<text xml:space="preserve" x="568.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">time dimension</text>
+<text xml:space="preserve" x="718.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">time dimension</text>
+<text xml:space="preserve" x="848.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">日期列 / 日期表</text>
+<text xml:space="preserve" x="998.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">日期字段</text>
+<text xml:space="preserve" x="1118.0" y="313.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">time_dimension</text>
+<rect x="20" y="334" width="1220" height="50" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">聚合</text>
+<text xml:space="preserve" x="138.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric</text>
+<text xml:space="preserve" x="278.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">derived_by 中 AVG[…]</text>
+<text xml:space="preserve" x="418.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">measure</text>
+<text xml:space="preserve" x="568.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">measure → metric</text>
+<text xml:space="preserve" x="718.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">measure</text>
+<text xml:space="preserve" x="848.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">measure（DAX）</text>
+<text xml:space="preserve" x="998.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">聚合计算</text>
+<text xml:space="preserve" x="1118.0" y="363.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">metric</text>
+<rect x="20" y="384" width="1220" height="50" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">连接</text>
+<text xml:space="preserve" x="138.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">relationship</text>
+<text xml:space="preserve" x="278.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">关系 + 角色</text>
+<text xml:space="preserve" x="418.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">explore 内 join</text>
+<text xml:space="preserve" x="568.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">entity 匹配</text>
+<text xml:space="preserve" x="718.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">joins</text>
+<text xml:space="preserve" x="848.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">relationship</text>
+<text xml:space="preserve" x="998.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">relationship</text>
+<text xml:space="preserve" x="1118.0" y="413.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">relationships</text>
+<rect x="20" y="434" width="1220" height="50" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">查询入口</text>
+<text xml:space="preserve" x="138.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">L2 AGG / L3 宽表</text>
+<text xml:space="preserve" x="278.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="418.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">Explore / SQL 接口</text>
+<text xml:space="preserve" x="568.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">Semantic Layer API</text>
+<text xml:space="preserve" x="718.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">REST / SQL API</text>
+<text xml:space="preserve" x="848.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">报表 / DAX 查询</text>
+<text xml:space="preserve" x="998.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">VizQL</text>
+<text xml:space="preserve" x="1118.0" y="463.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SEMANTIC_VIEW()</text>
+<rect x="20" y="484" width="1220" height="50" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">表达式语言</text>
+<text xml:space="preserve" x="138.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SQL 子集</text>
+<text xml:space="preserve" x="278.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">公式语言</text>
+<text xml:space="preserve" x="418.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SQL + ${} + Liquid</text>
+<text xml:space="preserve" x="568.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SQL + Jinja</text>
+<text xml:space="preserve" x="718.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SQL + {CUBE}</text>
+<text xml:space="preserve" x="848.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">DAX</text>
+<text xml:space="preserve" x="998.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">Tableau 计算</text>
+<text xml:space="preserve" x="1118.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SQL</text>
+<rect x="20" y="534" width="1220" height="50" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">私有信息</text>
+<text xml:space="preserve" x="138.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">nonportable_extensions</text>
+<text xml:space="preserve" x="278.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">annotations</text>
+<text xml:space="preserve" x="418.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="568.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">meta / config</text>
+<text xml:space="preserve" x="718.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">meta</text>
+<text xml:space="preserve" x="848.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">annotations</text>
+<text xml:space="preserve" x="998.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1118.0" y="563.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">—</text>
+<rect x="20" y="84" width="1220" height="500" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 594 L 1226 594 L 1240 608 L 1240 624 L 20 624 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="612.9" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">最大的语义差异在“聚合”行：MetricFlow 区分 measure（构件）与 metric（对外指标）；Ossie 只有 metric，但在 L2 里把“度量”定义为一种列类型。</text>
+</svg>

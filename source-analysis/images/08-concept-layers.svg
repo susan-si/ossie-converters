@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7b4fc9"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7b4fc9"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3b7dd8"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3b7dd8"/></marker></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">三层概念：本体（是什么）· 语义模型（怎么算）· 物理模型（存在哪）</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">上层通过“映射”落到下层；每一层的概念回答一类不同的问题</text>
+<rect x="20" y="80" width="1220" height="170" rx="14" fill="#f1ebfb" fill-opacity="0.55" stroke="#7b4fc9" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#3e2170">L4 本体：业务世界里存在什么、彼此是什么关系</text>
+<rect x="40" y="120" width="280" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="180.0" y="163.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">概念 Concept</text>
+<text xml:space="preserve" x="180.0" y="179.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">EntityType：客户、订单</text>
+<text xml:space="preserve" x="180.0" y="195.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">ValueType：金额、区名</text>
+<rect x="340" y="120" width="280" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="163.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">关系 + 角色</text>
+<text xml:space="preserve" x="480.0" y="179.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">{Customer} places {Order}</text>
+<text xml:space="preserve" x="480.0" y="195.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">多重性 ManyToOne</text>
+<rect x="640" y="120" width="280" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="163.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">标识 identify_by</text>
+<text xml:space="preserve" x="780.0" y="179.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">订单由订单号标识</text>
+<text xml:space="preserve" x="780.0" y="195.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">明细由（订单, 行号）标识</text>
+<rect x="940" y="120" width="280" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1080.0" y="163.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">派生 / 约束</text>
+<text xml:space="preserve" x="1080.0" y="179.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">BigOrder：Order.amount &gt; 100</text>
+<text xml:space="preserve" x="1080.0" y="195.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">Money &gt;= 0</text>
+<rect x="20" y="280" width="1220" height="220" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="302.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">L1 语义模型：从表里怎么算出业务数字</text>
+<rect x="40" y="320" width="280" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="180.0" y="363.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">数据集 dataset</text>
+<text xml:space="preserve" x="180.0" y="379.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">一张表的语义包装</text>
+<text xml:space="preserve" x="180.0" y="395.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">主键 = 粒度（一行是什么）</text>
+<rect x="340" y="320" width="280" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="363.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">字段 / 维度</text>
+<text xml:space="preserve" x="480.0" y="379.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">一行一个值</text>
+<text xml:space="preserve" x="480.0" y="395.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">按什么分组、过滤</text>
+<rect x="640" y="320" width="280" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="363.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">度量 / 指标</text>
+<text xml:space="preserve" x="780.0" y="379.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">一组行聚合成一个值</text>
+<text xml:space="preserve" x="780.0" y="395.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">SUM、COUNT DISTINCT、比值</text>
+<rect x="940" y="320" width="280" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1080.0" y="363.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">关系 relationship</text>
+<text xml:space="preserve" x="1080.0" y="379.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">等值连接 + 基数</text>
+<text xml:space="preserve" x="1080.0" y="395.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">决定聚合是否会被放大</text>
+<rect x="40" y="444" width="1180" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="470.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">查询视角：Looker 的 explore / Ossie L3 的宽表 / L2 的关系——“从哪里出发、能把哪些维度和度量放在一起”</text>
+<rect x="20" y="530" width="1220" height="150" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="552.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">物理模型：数据实际存放的样子</text>
+<rect x="40" y="570" width="280" height="90" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="180.0" y="611.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">表 table</text>
+<text xml:space="preserve" x="180.0" y="627.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">shop.public.orders</text>
+<rect x="340" y="570" width="280" height="90" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="611.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">列 column</text>
+<text xml:space="preserve" x="480.0" y="627.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">amount、order_date</text>
+<rect x="640" y="570" width="280" height="90" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="611.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">外键 / 约束</text>
+<text xml:space="preserve" x="780.0" y="627.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">orders.customer_id</text>
+<rect x="940" y="570" width="280" height="90" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1080.0" y="611.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">SQL 方言</text>
+<text xml:space="preserve" x="1080.0" y="627.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">BigQuery、Snowflake …</text>
+<line x1="180.0" y1="250.0" x2="180.0" y2="280.0" stroke="#7b4fc9" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<line x1="180.0" y1="500.0" x2="180.0" y2="530.0" stroke="#3b7dd8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<line x1="480.0" y1="250.0" x2="480.0" y2="280.0" stroke="#7b4fc9" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<line x1="480.0" y1="500.0" x2="480.0" y2="530.0" stroke="#3b7dd8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<line x1="780.0" y1="250.0" x2="780.0" y2="280.0" stroke="#7b4fc9" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<line x1="780.0" y1="500.0" x2="780.0" y2="530.0" stroke="#3b7dd8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<line x1="1080.0" y1="250.0" x2="1080.0" y2="280.0" stroke="#7b4fc9" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<line x1="1080.0" y1="500.0" x2="1080.0" y2="530.0" stroke="#3b7dd8" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<rect x="1123.0" y="254.6" width="54.0" height="15.9" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="1150.0" y="265.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3d4556">映射文档</text>
+<rect x="1087.9" y="504.6" width="124.2" height="15.9" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="1150.0" y="515.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3d4556">expression / source</text>
+</svg>

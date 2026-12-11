@@ -1,0 +1,123 @@
+version: 0.3.0.dev0
+name: shop
+description: 订单、订单明细、退货与客户（用于说明扇出与鸿沟陷阱的最小模型）
+ai_context:
+  instructions: "收入只统计 orders.amount；退款单独看 refunds，不要从收入里扣。"
+datasets:
+  - name: customers
+    source: shop.public.customers
+    primary_key: [customer_id]
+    description: 客户维表
+    ai_context:
+      synonyms: ["客户", "买家"]
+    fields:
+      - name: customer_id
+        datatype: String
+        expression:
+          sql: customer_id
+      - name: region
+        datatype: String
+        description: 客户所在大区
+        expression:
+          sql: region
+        ai_context:
+          synonyms: ["大区", "地区"]
+  - name: orders
+    source: shop.public.orders
+    primary_key: [order_id]
+    description: 订单事实表，一行一个订单
+    fields:
+      - name: order_id
+        datatype: String
+        expression:
+          sql: order_id
+      - name: customer_id
+        datatype: String
+        expression:
+          sql: customer_id
+      - name: order_date
+        datatype: Date
+        dimension:
+          is_time: true
+        expression:
+          sql: order_date
+      - name: amount
+        datatype: Integer
+        expression:
+          sql: amount
+    metrics:
+      - name: revenue
+        description: 订单收入
+        datatype: Integer
+        expression:
+          sql: SUM(amount)
+        ai_context:
+          synonyms: ["销售额", "收入", "GMV"]
+      - name: order_count
+        datatype: Integer
+        expression:
+          sql: COUNT(*)
+  - name: order_items
+    source: shop.public.order_items
+    primary_key: [item_id]
+    fields:
+      - name: item_id
+        datatype: String
+        expression:
+          sql: item_id
+      - name: order_id
+        datatype: String
+        expression:
+          sql: order_id
+      - name: qty
+        datatype: Integer
+        expression:
+          sql: qty
+    metrics:
+      - name: units
+        datatype: Integer
+        expression:
+          sql: SUM(qty)
+  - name: returns
+    source: shop.public.returns
+    primary_key: [return_id]
+    fields:
+      - name: return_id
+        datatype: String
+        expression:
+          sql: return_id
+      - name: customer_id
+        datatype: String
+        expression:
+          sql: customer_id
+      - name: refund
+        datatype: Integer
+        expression:
+          sql: refund
+    metrics:
+      - name: refunds
+        datatype: Integer
+        expression:
+          sql: SUM(refund)
+relationships:
+  - name: orders_to_customers
+    from: orders
+    to: customers
+    from_columns: [customer_id]
+    to_columns: [customer_id]
+  - name: order_items_to_orders
+    from: order_items
+    to: orders
+    from_columns: [order_id]
+    to_columns: [order_id]
+  - name: returns_to_customers
+    from: returns
+    to: customers
+    from_columns: [customer_id]
+    to_columns: [customer_id]
+metrics:
+  - name: avg_order_value
+    description: 平均订单金额
+    datatype: Float
+    expression:
+      sql: CAST(SUM(orders.amount) AS DOUBLE) / COUNT(DISTINCT orders.order_id)
