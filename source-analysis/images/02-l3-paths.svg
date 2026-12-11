@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="520" viewBox="0 0 1260 520" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker></defs>
+<rect x="0" y="0" width="1260" height="520" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">L3 路径规则：只能沿“多对一 / 一对一”方向走，歧义即报错</text>
+<rect x="20" y="70" width="600" height="430" rx="14" fill="#fdecec" fill-opacity="0.55" stroke="#d64545" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a1d1d">示例 1：E_AMBIGUOUS_PATH</text>
+<rect x="60" y="130" width="160" height="56" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="140.0" y="162.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">store_sales</text>
+<rect x="400" y="130" width="160" height="56" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="162.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0d4d4d">store</text>
+<rect x="230" y="330" width="160" height="56" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="310.0" y="362.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">date_dim</text>
+<line x1="220.0" y1="158.0" x2="400.0" y2="158.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="233.7" y="140.6" width="152.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="310.0" y="152.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">ManyToOne（store_sk）</text>
+<line x1="140.0" y1="186.0" x2="260.0" y2="330.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="116.2" y="240.6" width="87.5" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="160.0" y="252.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">sold_date_sk</text>
+<line x1="480.0" y1="186.0" x2="360.0" y2="330.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="409.5" y="240.6" width="101.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="460.0" y="252.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">closed_date_sk</text>
+<path d="M 40 410 L 586 410 L 600 424 L 600 484 L 40 484 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="52.0" y="435.0" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">store_sales → date_dim 有两条路径：直接 / 经 store</text>
+<text xml:space="preserve" x="52.0" y="451.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">→ 即使一条更短也必须报 E_AMBIGUOUS_PATH（附录 B.3）</text>
+<text xml:space="preserve" x="52.0" y="467.4" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">→ 改用 L2 查询显式选择 JOIN</text>
+<rect x="640" y="70" width="600" height="430" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="654.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">示例 2：方向与可达性</text>
+<rect x="680" y="120" width="160" height="56" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="760.0" y="152.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">orders</text>
+<rect x="1040" y="120" width="160" height="56" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1120.0" y="152.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0d4d4d">customers</text>
+<rect x="680" y="300" width="160" height="56" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="760.0" y="332.9" text-anchor="middle" font-size="15" font-weight="700" fill="#3e2170">returns</text>
+<line x1="840.0" y1="148.0" x2="1040.0" y2="148.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="880.5" y="130.6" width="119.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="940.0" y="142.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">ManyToOne ✅ 可走</text>
+<line x1="840.0" y1="328.0" x2="1060.0" y2="178.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="935.9" y="235.6" width="88.2" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="980.0" y="247.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">ManyToOne ✅</text>
+<line x1="1040.0" y1="166.0" x2="842.0" y2="166.0" stroke="#d64545" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<rect x="855.3" y="174.6" width="169.4" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="940.0" y="186.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">反向 to→from ❌ 本版不支持</text>
+<path d="M 660 390 L 1206 390 L 1220 404 L 1220 484 L 660 484 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="672.0" y="416.9" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· customers.region × orders 指标：orders → customers 可达 ✅</text>
+<text xml:space="preserve" x="672.0" y="433.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· orders.status 过滤 + returns 指标：returns 到不了 orders</text>
+<text xml:space="preserve" x="672.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">  → E_UNSUPPORTED_FILTER_PATH</text>
+<text xml:space="preserve" x="672.0" y="465.5" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· 一对多路径（movies ← appearances → actors）：L3 报 E_NO_PATH，用 L2</text>
+</svg>

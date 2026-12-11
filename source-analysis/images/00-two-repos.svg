@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="700" viewBox="0 0 1240 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3b7dd8"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3b7dd8"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/></marker><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f9a9a"/></marker><marker id="m2s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f9a9a"/></marker><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker><marker id="m3s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker><marker id="m4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c9a400"/></marker><marker id="m4s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c9a400"/></marker></defs>
+<rect x="0" y="0" width="1240" height="700" fill="#ffffff"/>
+<text x="620.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">两个仓库的分工与依赖</text>
+<text x="620.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">ossie：规范与公共基础设施；ossie-converters：各厂商的参考转换器与互操作测试</text>
+<rect x="20" y="90" width="560" height="590" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="112.0" text-anchor="start" font-size="16" font-weight="700" fill="#123c73">susan-si/ossie（规范 + 公共基础）</text>
+<rect x="45" y="130" width="250" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="164.9" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">core-spec/</text>
+<text xml:space="preserve" x="170.0" y="181.1" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">spec.md · expression_language.md</text>
+<text xml:space="preserve" x="170.0" y="197.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">relational / wide_table 语义</text>
+<text xml:space="preserve" x="170.0" y="213.5" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">ossie-schema.json · grammar/</text>
+<rect x="310" y="130" width="245" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="432.5" y="164.9" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">ontology/</text>
+<text xml:space="preserve" x="432.5" y="181.1" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">ontology.md</text>
+<text xml:space="preserve" x="432.5" y="197.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">ontology.json</text>
+<text xml:space="preserve" x="432.5" y="213.5" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">mapping.json</text>
+<rect x="45" y="260" width="250" height="80" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="296.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">python/  (apache-ossie)</text>
+<text xml:space="preserve" x="170.0" y="312.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">Pydantic v2 模型 SDK</text>
+<rect x="310" y="260" width="245" height="80" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="432.5" y="296.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">validation/validate.py</text>
+<text xml:space="preserve" x="432.5" y="312.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">Schema + 语义 + 可移植性报告</text>
+<rect x="45" y="360" width="250" height="90" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="393.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">ost/  (Ossie SQL Test)</text>
+<text xml:space="preserve" x="170.0" y="409.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">DuckDB 运行器</text>
+<text xml:space="preserve" x="170.0" y="425.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">expander(L2) · lowering(L3)</text>
+<rect x="310" y="360" width="245" height="90" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="432.5" y="393.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5c4b00">compliance/</text>
+<text xml:space="preserve" x="432.5" y="409.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">expressions · query(38) ·</text>
+<text xml:space="preserve" x="432.5" y="425.4" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">wide_table(49) · portability M0–M8</text>
+<rect x="45" y="470" width="250" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="501.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">examples/</text>
+<text xml:space="preserve" x="170.0" y="517.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">tpcds · flights · people · sap …</text>
+<rect x="310" y="470" width="245" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="432.5" y="501.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">extensions/</text>
+<text xml:space="preserve" x="432.5" y="517.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">厂商/方言注册表 · 函数映射</text>
+<rect x="45" y="560" width="510" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="300.0" y="593.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">工程化：Makefile · 13 个 GitHub Actions 工作流</text>
+<text xml:space="preserve" x="300.0" y="609.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">scripts/generate-spec-types.py · pre-commit · license-check</text>
+<text xml:space="preserve" x="300.0" y="625.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">docs/ · ROADMAP.md · CONTRIBUTING.md（不接收新转换器）</text>
+<line x1="170.0" y1="240.0" x2="170.0" y2="258.0" stroke="#3b7dd8" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="295.0" y1="300.0" x2="308.0" y2="300.0" stroke="#3b7dd8" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="170.0" y1="340.0" x2="170.0" y2="358.0" stroke="#3b7dd8" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="295.0" y1="405.0" x2="308.0" y2="405.0" stroke="#3b7dd8" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="660" y="90" width="560" height="590" rx="14" fill="#e7f6ec" fill-opacity="0.55" stroke="#2f9e5b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="674.0" y="112.0" text-anchor="start" font-size="16" font-weight="700" fill="#145a32">susan-si/ossie-converters（参考转换器）</text>
+<rect x="685" y="130" width="510" height="60" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="6 4" filter="url(#sh)"/>
+<text xml:space="preserve" x="940.0" y="164.6" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">ossie/  ← git submodule（固定 commit 0d83b6dc）</text>
+<rect x="685" y="210" width="510" height="200" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="940.0" y="236.0" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">40+ 个转换器目录（每个独立构建 / 独立 CI）</text>
+<rect x="700" y="256" width="44.9" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="722.4" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">cube</text>
+<rect x="752.88" y="256" width="38.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="772.0" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">dbt</text>
+<rect x="799.04" y="256" width="76.8" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="837.4" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">snowflake</text>
+<rect x="883.8399999999999" y="256" width="82.1" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="924.9" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">databricks</text>
+<rect x="973.92" y="256" width="91.9" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1019.9" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">thoughtspot</text>
+<rect x="1073.84" y="256" width="76.8" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1112.2" y="270.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">microsoft</text>
+<rect x="700" y="288" width="61.9" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="731.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">tableau</text>
+<rect x="769.92" y="288" width="123.8" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="831.8" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">salesforce(Java)</text>
+<rect x="901.76" y="288" width="100.6" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="952.0" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">polaris(Java)</text>
+<rect x="1010.3199999999999" y="288" width="72.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1046.4" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">lightdash</text>
+<rect x="1090.56" y="288" width="43.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1112.2" y="302.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">omni</text>
+<rect x="700" y="320" width="49.9" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="725.0" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">sigma</text>
+<rect x="757.92" y="320" width="71.8" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="793.8" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">gooddata</text>
+<rect x="837.68" y="320" width="73.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="874.3" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">honeydew</text>
+<rect x="918.88" y="320" width="69.1" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="953.4" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">holistics</text>
+<rect x="996.0" y="320" width="48.5" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1020.2" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">atlan</text>
+<rect x="1052.48" y="320" width="73.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1089.1" y="334.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ataccama</text>
+<rect x="700" y="352" width="112.8" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="756.4" y="366.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">linkml/owl/shacl</text>
+<rect x="820.8" y="352" width="68.6" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="855.1" y="366.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ontology</text>
+<rect x="897.4399999999999" y="352" width="86.2" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="940.5" y="366.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">relationalai</text>
+<rect x="991.5999999999999" y="352" width="52.1" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1017.6" y="366.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">nvidia</text>
+<rect x="1051.6799999999998" y="352" width="24.7" height="22" rx="11.0" fill="#ffffff" stroke="#8a94a6" stroke-width="1.2"/>
+<text xml:space="preserve" x="1064.0" y="366.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">…</text>
+<rect x="685" y="430" width="245" height="110" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="807.5" y="473.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">interop/</text>
+<text xml:space="preserve" x="807.5" y="489.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">两两组合互操作矩阵</text>
+<text xml:space="preserve" x="807.5" y="505.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">OK / LOSSY / EMPTY / FAIL / SKIP</text>
+<rect x="950" y="430" width="245" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1072.5" y="473.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">44 个 workflow</text>
+<text xml:space="preserve" x="1072.5" y="489.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">converter-&lt;name&gt;-ci.yml</text>
+<text xml:space="preserve" x="1072.5" y="505.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Python 3.11–3.14 矩阵</text>
+<rect x="685" y="560" width="510" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="940.0" y="593.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">test_support/cli_encoding.py：非 UTF-8 locale 测试</text>
+<text xml:space="preserve" x="940.0" y="609.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">每个转换器：import(厂商→Ossie) + export(Ossie→厂商)</text>
+<text xml:space="preserve" x="940.0" y="625.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">私有信息写入 nonportable_extensions（stash 协议）</text>
+<path d="M 685.0 160.0 L 620.0 160.0 L 620.0 185.0 L 580.0 185.0" fill="none" stroke="#555" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<rect x="579.0" y="138.6" width="82.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="620.0" y="150.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">固定版本引用</text>
+<path d="M 685.0 330.0 L 610.0 330.0 L 610.0 300.0 L 582.0 300.0" fill="none" stroke="#1f9a9a" stroke-width="1.8" marker-end="url(#m2)"/>
+<rect x="566.5" y="333.6" width="117.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="625.0" y="345.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">import ossie SDK</text>
+<path d="M 685.0 470.0 L 600.0 470.0 L 600.0 320.0 L 582.0 320.0" fill="none" stroke="#d64545" stroke-width="1.8" marker-end="url(#m3)"/>
+<rect x="572.4" y="473.6" width="105.3" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="625.0" y="485.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">调用 validate.py</text>
+<path d="M 685.0 510.0 L 595.0 510.0 L 595.0 420.0 L 582.0 420.0" fill="none" stroke="#c9a400" stroke-width="1.8" marker-end="url(#m4)"/>
+<rect x="577.8" y="513.6" width="94.5" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="625.0" y="525.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">grader / 夹具</text>
+</svg>

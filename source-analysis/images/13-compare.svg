@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">同一份 TPC-DS，四种目标语言：同一条指标被怎样写出来</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">左列是 Ossie 原文（sql 条目），其余各列是本次真实运行的输出</text>
+<rect x="20" y="84" width="1220" height="44" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="110.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Ossie（sql）</text>
+<text xml:space="preserve" x="328.0" y="110.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">ThoughtSpot TML</text>
+<text xml:space="preserve" x="648.0" y="110.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Power BI DAX</text>
+<text xml:space="preserve" x="948.0" y="110.0" text-anchor="start" font-size="11" font-weight="700" fill="#ffffff">Tableau 计算</text>
+<rect x="20" y="128" width="1220" height="44" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="154.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM(ss_ext_sales_price)</text>
+<text xml:space="preserve" x="328.0" y="154.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">sum ( [store_sales::ss_ext_sales_price] )</text>
+<text xml:space="preserve" x="648.0" y="154.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM(&#x27;store_sales&#x27;[ss_ext_sales_price])</text>
+<text xml:space="preserve" x="948.0" y="154.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM([ss_ext_sales_price])</text>
+<rect x="20" y="172" width="1220" height="44" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="198.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM(a) / COUNT(DISTINCT c_customer_sk)</text>
+<text xml:space="preserve" x="328.0" y="198.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">(sum ( a )) / (unique count ( c ))</text>
+<text xml:space="preserve" x="648.0" y="198.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">DIVIDE(SUM(a), DISTINCTCOUNTNOBLANK(c))</text>
+<text xml:space="preserve" x="948.0" y="198.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM(a) / COUNTD(c)</text>
+<rect x="20" y="216" width="1220" height="44" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="242.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">SUM(a) / NULLIF(SUM(e), 0)</text>
+<text xml:space="preserve" x="328.0" y="242.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">… / (if ( sum(e) = 0 ) then null else sum(e))</text>
+<text xml:space="preserve" x="648.0" y="242.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">DIVIDE(SUM(a), SUM(e))</text>
+<text xml:space="preserve" x="948.0" y="242.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">… / IF SUM(e) = 0 THEN NULL ELSE SUM(e) END</text>
+<rect x="20" y="260" width="1220" height="44" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="286.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">c_first_name || &#x27; &#x27; || c_last_name</text>
+<text xml:space="preserve" x="328.0" y="286.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">concat ( concat ( f , &#x27; &#x27; ) , l )</text>
+<text xml:space="preserve" x="648.0" y="286.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">f &amp; &quot; &quot; &amp; l（计算列）</text>
+<text xml:space="preserve" x="948.0" y="286.0" text-anchor="start" font-size="11" font-weight="400" fill="#2d3340">[c_first_name] + &#x27; &#x27; + [c_last_name]</text>
+<rect x="20" y="304" width="1220" height="44" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="330.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">SUM(SUM(x)) OVER (ORDER BY d)</text>
+<text xml:space="preserve" x="328.0" y="330.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">不写入（ERROR）</text>
+<text xml:space="preserve" x="648.0" y="330.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">BLANK() + annotations</text>
+<text xml:space="preserve" x="948.0" y="330.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">不写入（error 级损失）</text>
+<rect x="20" y="348" width="1220" height="44" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="374.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">RANK() OVER (PARTITION BY …)</text>
+<text xml:space="preserve" x="328.0" y="374.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">不写入（ERROR）</text>
+<text xml:space="preserve" x="648.0" y="374.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">BLANK() + annotations</text>
+<text xml:space="preserve" x="948.0" y="374.0" text-anchor="start" font-size="11" font-weight="400" fill="#7a1d1d">不写入（error 级损失）</text>
+<rect x="20" y="392" width="1220" height="44" fill="#fffbe0" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="418.0" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">数据集级 total_quantity</text>
+<text xml:space="preserve" x="328.0" y="418.0" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">写入（metric:store_sales.total_quantity）</text>
+<text xml:space="preserve" x="648.0" y="418.0" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">写入（store_sales 表上）</text>
+<text xml:space="preserve" x="948.0" y="418.0" text-anchor="start" font-size="11" font-weight="400" fill="#5c4b00">不写入（dataset_metric）</text>
+<rect x="20" y="84" width="1220" height="352" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 450 L 1226 450 L 1240 464 L 1240 620 L 20 620 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="498.7" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">观察：</text>
+<text xml:space="preserve" x="32.0" y="514.9" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">① 简单聚合与比值，四种语言都能“精确”表达——分歧只在语法（unique count / DISTINCTCOUNTNOBLANK / COUNTD）。</text>
+<text xml:space="preserve" x="32.0" y="531.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">② 除零保护：TML 与 Tableau 逐字保留 NULLIF 的语义，DAX 用 DIVIDE（分母为 0 时返回 BLANK）——三者结果相同，写法不同。</text>
+<text xml:space="preserve" x="32.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">③ 窗口指标是共同的“断层”：没有一个目标能在 measure 层精确表达，于是两个选择“不写”、一个选择“写占位符并保留原文”。</text>
+<text xml:space="preserve" x="32.0" y="563.5" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">④ Tableau 不把计算限定在逻辑表上，所以数据集级指标只有第一个 COUNT(*) 能成为表的计数列，其余都要求挪到模型级。</text>
+<text xml:space="preserve" x="32.0" y="579.7" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">→ 这正是第 11 篇 interop 框架用 LOSSY / FAIL 等级量化的东西：差别不在“谁更好”，而在“谁诚实地告诉你丢了什么”。</text>
+</svg>

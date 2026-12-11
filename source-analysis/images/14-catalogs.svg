@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="660" viewBox="0 0 1260 660" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="660" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">目录与治理类转换器：它们只碰 L1 的“形状”，并清楚写出碰不到什么</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">Atlan（指标注册表）· Ataccama ONE（数据目录 / 数据质量）· Apache Polaris（Iceberg REST 目录）</text>
+<rect x="20" y="84" width="400" height="300" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="220.0" y="178.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">Atlan（⇄ + write-back，1.8 千行）</text>
+<text xml:space="preserve" x="220.0" y="193.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">输入：注册表 API 返回的 JSON（离线）</text>
+<text xml:space="preserve" x="220.0" y="208.1" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">import：</text>
+<text xml:space="preserve" x="220.0" y="223.0" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">· 过滤条件移进每个聚合：COUNT(CASE WHEN … THEN 1 END)</text>
+<text xml:space="preserve" x="220.0" y="237.8" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">· 参数绑定到默认值；列改写为 dataset.field</text>
+<text xml:space="preserve" x="220.0" y="252.7" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">· 整条查询 → 每个聚合输出一个指标</text>
+<text xml:space="preserve" x="220.0" y="267.6" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">· 代理需要的散文 → ATLAN.agent_context</text>
+<text xml:space="preserve" x="220.0" y="282.4" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">export：来自注册表的指标保留 id</text>
+<text xml:space="preserve" x="220.0" y="297.2" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">write-back：编辑 → 版本化的注册表补丁</text>
+<rect x="440" y="84" width="380" height="300" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="178.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0d4d4d">Ataccama ONE（只导入，1.8 千行）</text>
+<text xml:space="preserve" x="630.0" y="193.3" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">实时 REST：OAuth2 客户端凭据 + 游标分页</text>
+<text xml:space="preserve" x="630.0" y="208.1" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">范围：URN / 连接 / 源 / 位置过滤（并集）</text>
+<text xml:space="preserve" x="630.0" y="223.0" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">catalog item → dataset；attribute → field</text>
+<text xml:space="preserve" x="630.0" y="237.8" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">业务术语 → ai_context</text>
+<text xml:space="preserve" x="630.0" y="252.7" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">数据质量分数 + 治理元数据 → ATACCAMA 扩展</text>
+<text xml:space="preserve" x="630.0" y="267.6" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">为什么不导出？</text>
+<text xml:space="preserve" x="630.0" y="282.4" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">公开 Catalog API 只能 PATCH 描述 / 托管 /</text>
+<text xml:space="preserve" x="630.0" y="297.2" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">别名，不能创建条目、属性或关系</text>
+<rect x="840" y="84" width="400" height="300" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1040.0" y="178.4" text-anchor="middle" font-size="12" font-weight="700" fill="#3e2170">Apache Polaris（Java，⇄，1.9 千行）</text>
+<text xml:space="preserve" x="1040.0" y="193.3" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">Iceberg REST：数据集 ⇄ Iceberg 表</text>
+<text xml:space="preserve" x="1040.0" y="208.1" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">import：每个非空 namespace → 一份 Ossie 文件</text>
+<text xml:space="preserve" x="1040.0" y="223.0" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">  0001-sales.yaml …（从不覆盖已有文件）</text>
+<text xml:space="preserve" x="1040.0" y="237.8" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">export：创建 namespace + 空表</text>
+<text xml:space="preserve" x="1040.0" y="252.7" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">警告：N 个指标 / 关系未写入；ai_context 丢弃</text>
+<text xml:space="preserve" x="1040.0" y="267.6" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">类型：Integer→long · Decimal→decimal(18, 2)</text>
+<text xml:space="preserve" x="1040.0" y="282.4" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">  DateTimeTz→timestamptz · Float→double</text>
+<text xml:space="preserve" x="1040.0" y="297.2" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170">精确类型：POLARIS.iceberg_type 优先（含嵌套）</text>
+<rect x="20" y="410" width="1220" height="32" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="430.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Atlan 拒绝转换的形状（METRIC_NOT_CONVERTIBLE）</text>
+<text xml:space="preserve" x="388.0" y="430.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">原因（测试夹具 expected.refusal.json 原文）</text>
+<rect x="20" y="442" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="462.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">refused_list_aggregate</text>
+<text xml:space="preserve" x="388.0" y="462.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">aggregate returns a list, not a number (ARRAY_AGG, LISTAGG, OBJECT_AGG)</text>
+<rect x="20" y="474" width="1220" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="494.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">refused_row_listing</text>
+<text xml:space="preserve" x="388.0" y="494.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">no aggregate output (a row listing, not a measure)</text>
+<rect x="20" y="506" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="526.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">refused_window_cte</text>
+<text xml:space="preserve" x="388.0" y="526.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">formula uses CTEs</text>
+<rect x="20" y="538" width="1220" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="558.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">refused_non_sql_dialect</text>
+<text xml:space="preserve" x="388.0" y="558.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dialect &#x27;promql&#x27; is not SQL, so the formula has no Ossie expression</text>
+<rect x="20" y="570" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="590.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">refused_join_from_sql_sum</text>
+<text xml:space="preserve" x="388.0" y="590.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">join read from SQL with no declared cardinality; only declared many_to_one joins are written</text>
+<rect x="20" y="410" width="1220" height="192" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 616 L 1226 616 L 1240 630 L 1240 646 L 20 646 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="635.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">共同点：一条拒绝不会拖垮整份文件——其余部分照常转换，被拒的对象带着精确原因出现在 issue / 警告里。</text>
+</svg>

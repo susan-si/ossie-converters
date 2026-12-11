@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="780" viewBox="0 0 1260 780" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#e67e22"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#e67e22"/></marker></defs>
+<rect x="0" y="0" width="1260" height="780" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">grade()：逐元素判定可移植性结局</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">compliance/portability/grader/grade.py · 元素 = 指标 + 字段表达式；键 = 名称或 dataset.name</text>
+<rect x="20" y="90" width="260" height="70" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="150.0" y="120.8" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">grade(input, output,</text>
+<text xml:space="preserve" x="150.0" y="138.3" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">diagnostics, converter)</text>
+<rect x="340" y="90" width="280" height="70" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="129.6" text-anchor="middle" font-size="14" font-weight="700" fill="#5c4b00">output 为空 / 非 dict / {}？</text>
+<line x1="280.0" y1="125.0" x2="340.0" y2="125.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="90" width="260" height="70" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="810.0" y="120.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a1d1d">REJECTED</text>
+<text xml:space="preserve" x="810.0" y="138.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">（整份文档被拒）</text>
+<line x1="620.0" y1="125.0" x2="680.0" y2="125.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="639.0" y="107.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="650.0" y="119.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">是</text>
+<rect x="340" y="200" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="230.8" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">_collect() 两侧元素</text>
+<text xml:space="preserve" x="480.0" y="248.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">按键配对</text>
+<line x1="480.0" y1="160.0" x2="480.0" y2="200.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="469.0" y="162.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="480.0" y="174.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">否</text>
+<rect x="20" y="320" width="280" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="350.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">输入有、输出无</text>
+<text xml:space="preserve" x="160.0" y="368.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">→ dropped</text>
+<rect x="340" y="320" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="350.8" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">两侧都有</text>
+<text xml:space="preserve" x="480.0" y="368.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">→ _classify_present</text>
+<rect x="660" y="320" width="280" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="800.0" y="350.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">输出有、输入无</text>
+<text xml:space="preserve" x="800.0" y="368.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">→ added</text>
+<line x1="420.0" y1="270.0" x2="160.0" y2="320.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="480.0" y1="270.0" x2="480.0" y2="320.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="540.0" y1="270.0" x2="800.0" y2="320.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="990" y="200" width="250" height="190" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1115.0" y="250.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">_repair_by_expression</text>
+<text xml:space="preserve" x="1115.0" y="266.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">把“丢弃+新增”配对：</text>
+<text xml:space="preserve" x="1115.0" y="283.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">新名 == 原表达式，</text>
+<text xml:space="preserve" x="1115.0" y="299.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">或表达式文本相同，</text>
+<text xml:space="preserve" x="1115.0" y="315.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">或规范化语法树等价</text>
+<text xml:space="preserve" x="1115.0" y="331.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">→ REWRITTEN</text>
+<text xml:space="preserve" x="1115.0" y="347.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">（identity not preserved）</text>
+<path d="M 160.0 390.0 L 160.0 410.0 L 1115.0 410.0 L 1115.0 390.0" fill="none" stroke="#e67e22" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<line x1="940.0" y1="355.0" x2="990.0" y2="330.0" stroke="#e67e22" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m1)"/>
+<rect x="20" y="450" width="280" height="90" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="474.9" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">未被修复的 dropped</text>
+<text xml:space="preserve" x="160.0" y="491.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">诊断文本提到其名字？</text>
+<text xml:space="preserve" x="160.0" y="507.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">是 → DROPPED_DIAGNOSED</text>
+<text xml:space="preserve" x="160.0" y="523.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">否 → DROPPED_SILENT</text>
+<line x1="160.0" y1="390.0" x2="160.0" y2="450.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="660" y="450" width="280" height="60" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="800.0" y="484.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">未被配对的 added → ADDED</text>
+<line x1="800.0" y1="390.0" x2="800.0" y2="450.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="480.0" y1="390.0" x2="480.0" y2="556.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="340" y="560" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="580.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">可移植形式文本变了？</text>
+<line x1="620.0" y1="576.0" x2="680.0" y2="576.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="560" width="560" height="32" rx="6" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="580.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">REWRITTEN（树等价 → cosmetic，否则 review）</text>
+<rect x="340" y="596" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="616.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">可移植形式原样返回？</text>
+<line x1="620.0" y1="612.0" x2="680.0" y2="612.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="596" width="560" height="32" rx="6" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="616.2" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">PORTABLE（返回为 sql → TAG_PRESERVED）</text>
+<rect x="340" y="632" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="652.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">原文出现在别的 tag 下？</text>
+<line x1="620.0" y1="648.0" x2="680.0" y2="648.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="632" width="560" height="32" rx="6" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="652.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">RELABELED</text>
+<rect x="340" y="668" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="688.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">还有可移植 tag？</text>
+<line x1="620.0" y1="684.0" x2="680.0" y2="684.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="668" width="560" height="32" rx="6" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="688.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">REWRITTEN</text>
+<rect x="340" y="704" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="724.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">仅剩厂商方言且为占位符？</text>
+<line x1="620.0" y1="720.0" x2="680.0" y2="720.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="704" width="560" height="32" rx="6" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="724.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">PLACEHOLDER（如 BLANK()）</text>
+<rect x="340" y="740" width="280" height="32" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="760.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">仅剩厂商方言 / 无表达式</text>
+<line x1="620.0" y1="756.0" x2="680.0" y2="756.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="740" width="560" height="32" rx="6" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="960.0" y="760.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">SURVIVED_VENDOR_ONLY</text>
+<path d="M 20 580 L 296 580 L 310 594 L 310 730 L 20 730 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="618.7" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">_equivalent_tree：</text>
+<text xml:space="preserve" x="32.0" y="634.9" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">sqlglot 规范化后比较</text>
+<text xml:space="preserve" x="32.0" y="651.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· 列先解析到所属数据集</text>
+<text xml:space="preserve" x="32.0" y="667.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· AGG(ds.metric) 同理</text>
+<text xml:space="preserve" x="32.0" y="683.5" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· NULL 位置按方言默认补全</text>
+<text xml:space="preserve" x="32.0" y="699.7" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">无 sqlglot → 一律 review</text>
+</svg>

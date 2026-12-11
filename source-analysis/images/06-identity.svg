@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">实体的标识：简单标识 vs 复合标识 → 决定映射写法</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">validate.py · OntologyRelationships.allows_expression_only</text>
+<rect x="20" y="90" width="380" height="130" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="210.0" y="133.2" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">简单标识</text>
+<text xml:space="preserve" x="210.0" y="150.8" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">Person identify_by [nr]</text>
+<text xml:space="preserve" x="210.0" y="168.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">Person.nr → SocialSecurityNr（值类型）</text>
+<text xml:space="preserve" x="210.0" y="185.9" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">OneToOne，二元</text>
+<rect x="20" y="240" width="380" height="110" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="34.0" y="274.9" text-anchor="start" font-size="13" font-weight="700" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">映射：一个表达式即可</text>
+<text xml:space="preserve" x="34.0" y="291.1" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">- concept: Person</text>
+<text xml:space="preserve" x="34.0" y="307.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  object_mappings:</text>
+<text xml:space="preserve" x="34.0" y="323.5" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    - expression: PERSONS.SSN</text>
+<line x1="210.0" y1="220.0" x2="210.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="440" y="90" width="380" height="130" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="133.2" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">复合标识</text>
+<text xml:space="preserve" x="630.0" y="150.8" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">OrderLineItem identify_by [nr, order]</text>
+<text xml:space="preserve" x="630.0" y="168.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">nr → LineNr（值类型）</text>
+<text xml:space="preserve" x="630.0" y="185.9" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">order → CustOrder（实体，需再标识）</text>
+<rect x="440" y="240" width="380" height="170" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="454.0" y="272.5" text-anchor="start" font-size="13" font-weight="700" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">映射：referent_mappings 嵌套</text>
+<text xml:space="preserve" x="454.0" y="288.7" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">- referent_mappings:</text>
+<text xml:space="preserve" x="454.0" y="304.9" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - relationship: nr</text>
+<text xml:space="preserve" x="454.0" y="321.1" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    expression: LINEITEMS.L_LINENUMBER</text>
+<text xml:space="preserve" x="454.0" y="337.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - relationship: order</text>
+<text xml:space="preserve" x="454.0" y="353.5" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    referent_mappings:</text>
+<text xml:space="preserve" x="454.0" y="369.7" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    - relationship: CustOrder.nr</text>
+<text xml:space="preserve" x="454.0" y="385.9" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">      expression: LINEITEMS.L_ORDERKEY</text>
+<line x1="630.0" y1="220.0" x2="630.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="860" y="90" width="380" height="320" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1050.0" y="165.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">allows_expression_only(concept)</text>
+<text xml:space="preserve" x="1050.0" y="181.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">① 值类型 → 允许</text>
+<text xml:space="preserve" x="1050.0" y="197.5" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">② 沿 extends 链（深度优先，按</text>
+<text xml:space="preserve" x="1050.0" y="213.7" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">   extends 列表顺序）找第一个</text>
+<text xml:space="preserve" x="1050.0" y="229.9" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">   有 identify_by 的概念</text>
+<text xml:space="preserve" x="1050.0" y="246.1" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">③ 它的 identify_by 恰好 1 个关系</text>
+<text xml:space="preserve" x="1050.0" y="262.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">④ 该关系恰好 1 个显式角色</text>
+<text xml:space="preserve" x="1050.0" y="278.5" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">   且扮演者是值类型</text>
+<text xml:space="preserve" x="1050.0" y="294.7" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">→ 允许只写 expression</text>
+<text xml:space="preserve" x="1050.0" y="310.9" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">否则：[Reference] entity &#x27;X&#x27; has no</text>
+<text xml:space="preserve" x="1050.0" y="327.1" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">simple identifier and requires</text>
+<text xml:space="preserve" x="1050.0" y="343.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">referent_mappings</text>
+<rect x="20" y="440" width="1220" height="70" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="470.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">子类型没有自己的 identify_by 时，沿用超类型的标识方式；关系名在“声明它的概念”上解析，</text>
+<text xml:space="preserve" x="630.0" y="488.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">因此别处同名关系不会顶替它。这与 converters 仓库中 OntologyReasoner.ref_scheme 的解析顺序一致。</text>
+<rect x="20" y="530" width="1220" height="30" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="549.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">flights 示例</text>
+<text xml:space="preserve" x="328.0" y="549.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">标识</text>
+<rect x="20" y="560" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Runway</text>
+<text xml:space="preserve" x="328.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">identify_by [designator, airport]：airport 是实体 → 嵌套 referent_mappings（Airport.code）</text>
+<rect x="20" y="590" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Model</text>
+<text xml:space="preserve" x="328.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">identify_by [name, manufacturer]：manufacturer 再用 Manufacturer.name 标识</text>
+<rect x="20" y="530" width="1220" height="90" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

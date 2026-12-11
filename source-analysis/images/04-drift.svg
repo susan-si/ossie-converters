@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="520" viewBox="0 0 1260 520" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="520" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">[Drift] 检查：比较同一指标在各方言中的“结构签名”</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">validate_metric_agreement · _expression_signature（GitHub issue #279 的启发式）</text>
+<rect x="20" y="90" width="400" height="150" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="34.0" y="136.8" text-anchor="start" font-size="13" font-weight="700" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">metric: revenue</text>
+<text xml:space="preserve" x="34.0" y="153.0" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">sql: SUM(amount) FILTER (WHERE status = &#x27;done&#x27;)</text>
+<text xml:space="preserve" x="34.0" y="169.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">nonportable_dialects:</text>
+<text xml:space="preserve" x="34.0" y="185.4" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - SNOWFLAKE: SUM(IFF(status=&#x27;done&#x27;, amount, NULL))</text>
+<text xml:space="preserve" x="34.0" y="201.6" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - DUCKDB:    AVG(amount)</text>
+<line x1="420.0" y1="165.0" x2="470.0" y2="165.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="428.0" y="147.6" width="34.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="445.0" y="159.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">解析</text>
+<rect x="470" y="90" width="770" height="32" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="478.0" y="110.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">方言</text>
+<text xml:space="preserve" x="628.0" y="110.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">聚合函数</text>
+<text xml:space="preserve" x="878.0" y="110.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">列</text>
+<text xml:space="preserve" x="1048.0" y="110.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">过滤谓词</text>
+<rect x="470" y="122" width="770" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="478.0" y="142.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">OSSIE_SQL_2026</text>
+<text xml:space="preserve" x="628.0" y="142.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SUM</text>
+<text xml:space="preserve" x="878.0" y="142.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">amount, status</text>
+<text xml:space="preserve" x="1048.0" y="142.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">status = &#x27;done&#x27;</text>
+<rect x="470" y="154" width="770" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="478.0" y="174.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SNOWFLAKE</text>
+<text xml:space="preserve" x="628.0" y="174.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SUM</text>
+<text xml:space="preserve" x="878.0" y="174.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">amount, status</text>
+<text xml:space="preserve" x="1048.0" y="174.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">status = &#x27;done&#x27;</text>
+<rect x="470" y="186" width="770" height="32" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="478.0" y="206.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">DUCKDB</text>
+<text xml:space="preserve" x="628.0" y="206.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">AVG ✗</text>
+<text xml:space="preserve" x="878.0" y="206.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">amount ✗</text>
+<text xml:space="preserve" x="1048.0" y="206.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">（无）✗</text>
+<rect x="470" y="90" width="770" height="128" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<rect x="470" y="240" width="770" height="60" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="855.0" y="274.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">[Drift] Warning: Metric &#x27;revenue&#x27; …: aggregate functions differ across dialects (OSSIE_SQL_2026=[&#x27;SUM&#x27;], DUCKDB=[&#x27;AVG&#x27;], …)</text>
+<rect x="20" y="330" width="1220" height="30" fill="#e08a1e" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="349.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">签名维度</text>
+<text xml:space="preserve" x="218.0" y="349.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">包含什么</text>
+<text xml:space="preserve" x="738.0" y="349.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">被视为相同的写法</text>
+<rect x="20" y="360" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="379.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">① 聚合函数</text>
+<text xml:space="preserve" x="218.0" y="379.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">聚合类名 + |DISTINCT（只看本层）</text>
+<text xml:space="preserve" x="738.0" y="379.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">count_star() 与 COUNT(*) 等方言别名</text>
+<rect x="20" y="390" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="409.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">② 引用列</text>
+<text xml:space="preserve" x="218.0" y="409.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">带限定符的列（dataset / source）</text>
+<text xml:space="preserve" x="738.0" y="409.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DATEDIFF(day, …) 的 day 不算列</text>
+<rect x="20" y="420" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="439.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">③ 算术常量</text>
+<text xml:space="preserve" x="218.0" y="439.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">+ - * / % 两侧的常量</text>
+<text xml:space="preserve" x="738.0" y="439.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ELSE 0、col = 1 这类“拼过滤”的常量不算</text>
+<rect x="20" y="450" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="469.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">④ 过滤谓词</text>
+<text xml:space="preserve" x="218.0" y="469.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">比较、CASE x WHEN、DECODE、布尔测试</text>
+<text xml:space="preserve" x="738.0" y="469.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">FILTER ≡ CASE；NVL ≡ COALESCE；比较两侧互换</text>
+<rect x="20" y="480" width="1220" height="30" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="499.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">已知盲区</text>
+<text xml:space="preserve" x="218.0" y="499.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">AND 与 OR 组合同一组比较时无法区分</text>
+<text xml:space="preserve" x="738.0" y="499.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">这是启发式，不是等价性证明；只产生警告</text>
+<rect x="20" y="330" width="1220" height="180" fill="none" stroke="#e08a1e" stroke-width="1.4" rx="2"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="600" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">实测：ossie-thoughtspot to-tml TPC-DS → 43 条 issue</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">输出 6 个文件（5 个 table.tml + 1 个 model.tml）；有 ERROR 时进程退出码为 1，但文件照常写出</text>
+<text xml:space="preserve" x="330.0" y="105.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-METRIC-DATATYPE-UNWRITABLE</text>
+<rect x="340" y="88" width="420" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="550.0" y="105.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">6</text>
+<text xml:space="preserve" x="770.0" y="105.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="139.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-DATASET-CONNECTION-MISSING</text>
+<rect x="340" y="122" width="350" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="515.0" y="139.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">5</text>
+<text xml:space="preserve" x="700.0" y="139.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="173.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-DATASET-AI-CONTEXT-UNSUPPORTED</text>
+<rect x="340" y="156" width="350" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="515.0" y="173.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">5</text>
+<text xml:space="preserve" x="700.0" y="173.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="207.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-METRIC-AGGREGATION-CONVENTION</text>
+<rect x="340" y="190" width="280" height="26" rx="4" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6"/>
+<text xml:space="preserve" x="480.0" y="207.2" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">4</text>
+<text xml:space="preserve" x="630.0" y="207.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">INFO</text>
+<text xml:space="preserve" x="330.0" y="241.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-JOIN-AI-CONTEXT-UNSUPPORTED</text>
+<rect x="340" y="224" width="280" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="480.0" y="241.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">4</text>
+<text xml:space="preserve" x="630.0" y="241.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="275.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-JOIN-TYPE-ASSUMED</text>
+<rect x="340" y="258" width="280" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="480.0" y="275.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">4</text>
+<text xml:space="preserve" x="630.0" y="275.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="309.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-FIELD-IS-TIME-DROPPED</text>
+<rect x="340" y="292" width="210" height="26" rx="4" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6"/>
+<text xml:space="preserve" x="445.0" y="309.2" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">3</text>
+<text xml:space="preserve" x="560.0" y="309.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">INFO</text>
+<text xml:space="preserve" x="330.0" y="343.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-EXPR-ANSI-UNMATCHED</text>
+<rect x="340" y="326" width="210" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="445.0" y="343.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">3</text>
+<text xml:space="preserve" x="560.0" y="343.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="377.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-METRIC-UNTRANSLATABLE</text>
+<rect x="340" y="360" width="210" height="26" rx="4" fill="#fdecec" stroke="#d64545" stroke-width="1.6"/>
+<text xml:space="preserve" x="445.0" y="377.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">3</text>
+<text xml:space="preserve" x="560.0" y="377.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">ERROR</text>
+<text xml:space="preserve" x="330.0" y="411.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-DATASET-KEY-UNUSED</text>
+<rect x="340" y="394" width="210" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="445.0" y="411.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">3</text>
+<text xml:space="preserve" x="560.0" y="411.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="445.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-VENDOR-EXTENSIONS-DROPPED</text>
+<rect x="340" y="428" width="70" height="26" rx="4" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6"/>
+<text xml:space="preserve" x="375.0" y="445.2" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">1</text>
+<text xml:space="preserve" x="420.0" y="445.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">INFO</text>
+<text xml:space="preserve" x="330.0" y="479.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-AI-CONTEXT-UNSUPPORTED</text>
+<rect x="340" y="462" width="70" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="375.0" y="479.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">1</text>
+<text xml:space="preserve" x="420.0" y="479.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<text xml:space="preserve" x="330.0" y="513.0" text-anchor="end" font-size="12" font-weight="400" fill="#2d3340" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">TS-MODEL-FIELD-DATATYPE-UNWRITABLE</text>
+<rect x="340" y="496" width="70" height="26" rx="4" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6"/>
+<text xml:space="preserve" x="375.0" y="513.2" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">1</text>
+<text xml:space="preserve" x="420.0" y="513.0" text-anchor="start" font-size="11" font-weight="400" fill="#6b7280">WARNING</text>
+<rect x="880" y="84" width="360" height="150" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1060.0" y="137.2" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">按严重度</text>
+<text xml:space="preserve" x="1060.0" y="154.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">WARNING 32 条</text>
+<text xml:space="preserve" x="1060.0" y="172.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">INFO 8 条</text>
+<text xml:space="preserve" x="1060.0" y="189.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">ERROR 3 条（三个窗口指标）</text>
+<rect x="880" y="250" width="360" height="200" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1060.0" y="305.6" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">读法</text>
+<text xml:space="preserve" x="1060.0" y="321.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">INFO：约定性调整，不改结果</text>
+<text xml:space="preserve" x="1060.0" y="338.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（如“公式已聚合，列聚合方式设为一致”）</text>
+<text xml:space="preserve" x="1060.0" y="354.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">WARNING：信息丢失或被假定</text>
+<text xml:space="preserve" x="1060.0" y="370.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（join 类型、连接、datatype、ai_context）</text>
+<text xml:space="preserve" x="1060.0" y="386.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ERROR：输出缺少消费者需要的内容</text>
+<text xml:space="preserve" x="1060.0" y="402.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（指标整条不写入模型）</text>
+<path d="M 20 556 L 1226 556 L 1240 570 L 1240 586 L 20 586 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="575.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">每条 issue = {code, severity, message, object_ref（如 metric:cumulative_sales）, remedy}；写到 --issues 文件，否则写 stderr，绝不混入文档输出</text>
+</svg>

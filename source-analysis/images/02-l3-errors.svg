@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="610" viewBox="0 0 1260 610" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="610" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">L3 错误码：按优先级排序（先命中者为准）</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">错误码顺序是规范性的，合规用例 compliance/wide_table/e01–e26 精确断言</text>
+<rect x="20" y="80" width="1220" height="29" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="99.2" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">#</text>
+<text xml:space="preserve" x="78.0" y="99.2" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">错误码</text>
+<text xml:space="preserve" x="458.0" y="99.2" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">触发条件</text>
+<text xml:space="preserve" x="1098.0" y="99.2" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">阶段</text>
+<rect x="20" y="109" width="1220" height="29" fill="#e8f1fd" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="128.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">1</text>
+<text xml:space="preserve" x="78.0" y="128.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_INVALID_QUERY</text>
+<text xml:space="preserve" x="458.0" y="128.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">格式错误 / 不支持的部分或属性 / null</text>
+<text xml:space="preserve" x="1098.0" y="128.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">校验</text>
+<rect x="20" y="138" width="1220" height="29" fill="#e8f1fd" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="157.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">2</text>
+<text xml:space="preserve" x="78.0" y="157.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_EMPTY_AGGREGATION_QUERY</text>
+<text xml:space="preserve" x="458.0" y="157.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">既无维度也无指标</text>
+<text xml:space="preserve" x="1098.0" y="157.2" text-anchor="start" font-size="13" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">校验</text>
+<rect x="20" y="167" width="1220" height="29" fill="#e3f6f6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="186.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">3</text>
+<text xml:space="preserve" x="78.0" y="186.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_NAME_NOT_FOUND</text>
+<text xml:space="preserve" x="458.0" y="186.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">引用无法解析</text>
+<text xml:space="preserve" x="1098.0" y="186.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">解析</text>
+<rect x="20" y="196" width="1220" height="29" fill="#e3f6f6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="215.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">4</text>
+<text xml:space="preserve" x="78.0" y="215.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_METRIC_IN_DIMENSIONS</text>
+<text xml:space="preserve" x="458.0" y="215.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">dimensions 里写了指标</text>
+<text xml:space="preserve" x="1098.0" y="215.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">解析</text>
+<rect x="20" y="225" width="1220" height="29" fill="#e3f6f6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="244.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">5</text>
+<text xml:space="preserve" x="78.0" y="244.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_FIELD_IN_METRICS</text>
+<text xml:space="preserve" x="458.0" y="244.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">metrics 里写了字段</text>
+<text xml:space="preserve" x="1098.0" y="244.2" text-anchor="start" font-size="13" font-weight="400" fill="#0d4d4d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">解析</text>
+<rect x="20" y="254" width="1220" height="29" fill="#fff2e2" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="273.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">6</text>
+<text xml:space="preserve" x="78.0" y="273.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_AGGREGATE_IN_WHERE</text>
+<text xml:space="preserve" x="458.0" y="273.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤含聚合或指标</text>
+<text xml:space="preserve" x="1098.0" y="273.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤</text>
+<rect x="20" y="283" width="1220" height="29" fill="#fff2e2" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="302.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">7</text>
+<text xml:space="preserve" x="78.0" y="302.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_WINDOW_IN_WHERE</text>
+<text xml:space="preserve" x="458.0" y="302.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤含窗口函数</text>
+<text xml:space="preserve" x="1098.0" y="302.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤</text>
+<rect x="20" y="312" width="1220" height="29" fill="#fff2e2" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="331.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">8</text>
+<text xml:space="preserve" x="78.0" y="331.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_CROSS_DATASET_FILTER</text>
+<text xml:space="preserve" x="458.0" y="331.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤读取多个数据集</text>
+<text xml:space="preserve" x="1098.0" y="331.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤</text>
+<rect x="20" y="341" width="1220" height="29" fill="#fff2e2" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="360.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">9</text>
+<text xml:space="preserve" x="78.0" y="360.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_NAME_COLLISION</text>
+<text xml:space="preserve" x="458.0" y="360.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">输出名重复（规范化后）</text>
+<text xml:space="preserve" x="1098.0" y="360.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">别名</text>
+<rect x="20" y="370" width="1220" height="29" fill="#f1ebfb" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="389.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">10</text>
+<text xml:space="preserve" x="78.0" y="389.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_UNAGGREGATED_FINER_GRAIN_REFERENCE</text>
+<text xml:space="preserve" x="458.0" y="389.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">模型级指标含聚合外字段</text>
+<text xml:space="preserve" x="1098.0" y="389.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">组件</text>
+<rect x="20" y="399" width="1220" height="29" fill="#f1ebfb" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="418.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">11</text>
+<text xml:space="preserve" x="78.0" y="418.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_DEFERRED_WINDOWED_METRIC</text>
+<text xml:space="preserve" x="458.0" y="418.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">模型级指标含窗口（暂缓）</text>
+<text xml:space="preserve" x="1098.0" y="418.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">组件</text>
+<rect x="20" y="428" width="1220" height="29" fill="#f1ebfb" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="447.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">12</text>
+<text xml:space="preserve" x="78.0" y="447.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_AMBIGUOUS_MEASURE_GRAIN</text>
+<text xml:space="preserve" x="458.0" y="447.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">聚合参数跨数据集 / FILTER 读别处 / 不读数据集</text>
+<text xml:space="preserve" x="1098.0" y="447.2" text-anchor="start" font-size="13" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">组件</text>
+<rect x="20" y="457" width="1220" height="29" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="476.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">13</text>
+<text xml:space="preserve" x="78.0" y="476.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_NO_PATH</text>
+<text xml:space="preserve" x="458.0" y="476.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">某维度数据集没有任何指标能到达</text>
+<text xml:space="preserve" x="1098.0" y="476.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">路径</text>
+<rect x="20" y="486" width="1220" height="29" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="505.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">14</text>
+<text xml:space="preserve" x="78.0" y="505.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_PARTIAL_DIMENSION_REACHABILITY</text>
+<text xml:space="preserve" x="458.0" y="505.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">只有部分指标能到达某维度数据集</text>
+<text xml:space="preserve" x="1098.0" y="505.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">路径</text>
+<rect x="20" y="515" width="1220" height="29" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="534.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">15</text>
+<text xml:space="preserve" x="78.0" y="534.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_NO_ANCHOR</text>
+<text xml:space="preserve" x="458.0" y="534.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">无指标查询找不到锚点</text>
+<text xml:space="preserve" x="1098.0" y="534.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">路径</text>
+<rect x="20" y="544" width="1220" height="29" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="563.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">16</text>
+<text xml:space="preserve" x="78.0" y="563.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_UNSUPPORTED_FILTER_PATH</text>
+<text xml:space="preserve" x="458.0" y="563.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">过滤数据集不可达</text>
+<text xml:space="preserve" x="1098.0" y="563.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">路径</text>
+<rect x="20" y="573" width="1220" height="29" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="592.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">17</text>
+<text xml:space="preserve" x="78.0" y="592.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">E_AMBIGUOUS_PATH</text>
+<text xml:space="preserve" x="458.0" y="592.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">两条以上路径 / 多个锚点</text>
+<text xml:space="preserve" x="1098.0" y="592.2" text-anchor="start" font-size="13" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">路径</text>
+<rect x="20" y="80" width="1220" height="522" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

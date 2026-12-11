@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">apache/ossie 仓库地图：按“角色”而不是按目录看</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">规范（文字） · 机器可读契约（schema） · 参考实现 · 测试与夹具 · 注册表 · 治理文档</text>
+<rect x="20" y="80" width="400" height="250" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">① 规范（规范性文字）</text>
+<text xml:space="preserve" x="220.0" y="183.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/spec.md · spec_layers.md</text>
+<text xml:space="preserve" x="220.0" y="201.2" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/expression_language.md</text>
+<text xml:space="preserve" x="220.0" y="218.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/relational_semantics.md（L2）</text>
+<text xml:space="preserve" x="220.0" y="236.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/wide_table_semantics.md（L3）</text>
+<text xml:space="preserve" x="220.0" y="253.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/extended_metadata.md</text>
+<text xml:space="preserve" x="220.0" y="271.4" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">ontology/ontology.md（L4 + 映射）</text>
+<rect x="440" y="80" width="380" height="250" rx="14" fill="#f1ebfb" fill-opacity="0.55" stroke="#7b4fc9" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="454.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#3e2170">② 机器可读契约</text>
+<text xml:space="preserve" x="630.0" y="192.5" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/ossie-schema.json</text>
+<text xml:space="preserve" x="630.0" y="210.0" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/spec.yaml（枚举，生成）</text>
+<text xml:space="preserve" x="630.0" y="227.6" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">ontology/ontology.json</text>
+<text xml:space="preserve" x="630.0" y="245.1" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">ontology/mapping.json</text>
+<text xml:space="preserve" x="630.0" y="262.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/grammar/OssieExpression.g4</text>
+<rect x="840" y="80" width="400" height="250" rx="14" fill="#e3f6f6" fill-opacity="0.55" stroke="#1f9a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="854.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#0d4d4d">③ 参考实现</text>
+<text xml:space="preserve" x="1040.0" y="183.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">python/：SDK apache-ossie（pydantic）</text>
+<text xml:space="preserve" x="1040.0" y="201.2" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">validation/validate.py（PEP 723 脚本）</text>
+<text xml:space="preserve" x="1040.0" y="218.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">ost/：OST 运行器 + expander + lowering</text>
+<text xml:space="preserve" x="1040.0" y="236.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">compliance/portability/grader/grade.py</text>
+<text xml:space="preserve" x="1040.0" y="253.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">scripts/generate-spec-types.py</text>
+<text xml:space="preserve" x="1040.0" y="271.4" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">scripts/audit-spec-changes.py</text>
+<rect x="20" y="350" width="400" height="200" rx="14" fill="#e7f6ec" fill-opacity="0.55" stroke="#2f9e5b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="372.0" text-anchor="start" font-size="15" font-weight="700" fill="#145a32">④ 测试与夹具</text>
+<text xml:space="preserve" x="220.0" y="428.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">validation/tests · test_validate.py</text>
+<text xml:space="preserve" x="220.0" y="446.2" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">python/tests · ost/tests</text>
+<text xml:space="preserve" x="220.0" y="463.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">core-spec/grammar/tests</text>
+<text xml:space="preserve" x="220.0" y="481.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">compliance/query · wide_table</text>
+<text xml:space="preserve" x="220.0" y="498.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">compliance/expressions · portability</text>
+<text xml:space="preserve" x="220.0" y="516.4" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">examples/*.yaml（规范示例即测试输入）</text>
+<rect x="440" y="350" width="380" height="200" rx="14" fill="#fff2e2" fill-opacity="0.55" stroke="#e08a1e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="454.0" y="372.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a4300">⑤ 社区注册表（非规范）</text>
+<text xml:space="preserve" x="630.0" y="428.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">extensions/nonportable_dialects.md</text>
+<text xml:space="preserve" x="630.0" y="446.2" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">extensions/vendors.md</text>
+<text xml:space="preserve" x="630.0" y="463.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">extensions/function_mappings.md</text>
+<text xml:space="preserve" x="630.0" y="481.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">extensions/nonportable_extensions.md</text>
+<text xml:space="preserve" x="630.0" y="498.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">extensions/dialects/pyiceberg.md</text>
+<text xml:space="preserve" x="630.0" y="516.4" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">bi-sql-examples/（Tableau / ThoughtSpot）</text>
+<rect x="840" y="350" width="400" height="200" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="854.0" y="372.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">⑥ 治理与工程</text>
+<text xml:space="preserve" x="1040.0" y="428.7" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">CONTRIBUTING.md · ROADMAP.md</text>
+<text xml:space="preserve" x="1040.0" y="446.2" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">docs/spec_changes.md · working_groups.md</text>
+<text xml:space="preserve" x="1040.0" y="463.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">.github/workflows（13 个）</text>
+<text xml:space="preserve" x="1040.0" y="481.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">Makefile · .pre-commit-config.yaml</text>
+<text xml:space="preserve" x="1040.0" y="498.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">dev/check-license（Apache RAT）</text>
+<text xml:space="preserve" x="1040.0" y="516.4" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">LICENSE · NOTICE · DISCLAIMER</text>
+<path d="M 20 580 L 1226 580 L 1240 594 L 1240 670 L 20 670 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="612.0" text-anchor="start" font-size="13" font-weight="400" fill="#5c4b00">依赖方向：① 规范 → ② 契约（schema 必须与规范一致）→ ③ 参考实现（必须与 schema 一致）→ ④ 测试（证明一致）。</text>
+<text xml:space="preserve" x="32.0" y="629.5" text-anchor="start" font-size="13" font-weight="400" fill="#5c4b00">⑤ 注册表只做“拼写对齐”，不进入规范；⑥ 治理决定“什么能改、怎么改”。</text>
+<text xml:space="preserve" x="32.0" y="647.1" text-anchor="start" font-size="13" font-weight="400" fill="#5c4b00">转换器不在本仓库：CONTRIBUTING 明确“main 仓库不接受新转换器”，转换器去 apache/ossie-converters。</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="560" viewBox="0 0 1260 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="560" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">严格入口 vs 宽松入口：文档与 Python 构造的不同规则</text>
+<rect x="20" y="70" width="820" height="470" rx="14" fill="#fdecec" fill-opacity="0.55" stroke="#d64545" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a1d1d">严格入口：OssieSemanticModel.from_ossie_yaml(text) / from_ossie_json(text)</text>
+<rect x="40" y="110" width="780" height="64" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="430.0" y="137.8" text-anchor="middle" font-size="14" font-weight="700" fill="#0d4d4d">① 解析</text>
+<text xml:space="preserve" x="430.0" y="155.3" text-anchor="middle" font-size="13" font-weight="400" fill="#0d4d4d">UniqueKeyLoader / unique_json_object：重复键立即报错</text>
+<line x1="430.0" y1="174.0" x2="430.0" y2="190.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="190" width="780" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="430.0" y="217.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">② _invalid_properties</text>
+<text xml:space="preserve" x="430.0" y="235.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">递归找出 null · 非有限数 · 非 JSON 值 · 非字符串键 · 循环别名</text>
+<line x1="430.0" y1="254.0" x2="430.0" y2="270.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="270" width="780" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="430.0" y="297.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">③ 分组报错</text>
+<text xml:space="preserve" x="430.0" y="315.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">按原因分组，每组最多列 20 条路径（and N more）</text>
+<line x1="430.0" y1="334.0" x2="430.0" y2="350.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="350" width="780" height="64" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="430.0" y="377.8" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">④ version 必填</text>
+<text xml:space="preserve" x="430.0" y="395.3" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">根文档 + 嵌入文档（本体映射里的 semantic_model）</text>
+<line x1="430.0" y1="414.0" x2="430.0" y2="430.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="430" width="780" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="430.0" y="457.8" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">⑤ model_validate(data, context=_DOCUMENT_INPUT)</text>
+<text xml:space="preserve" x="430.0" y="475.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">字段类型/枚举/必填；关系中禁止 from_dataset</text>
+<rect x="870" y="70" width="370" height="300" rx="14" fill="#e7f6ec" fill-opacity="0.55" stroke="#2f9e5b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="884.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#145a32">宽松入口：构造函数 / model_validate</text>
+<rect x="890" y="110" width="330" height="110" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1055.0" y="143.2" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">OssieField(label=dim.label, …)</text>
+<text xml:space="preserve" x="1055.0" y="160.8" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">None = “省略”</text>
+<text xml:space="preserve" x="1055.0" y="178.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">version 有默认值</text>
+<text xml:space="preserve" x="1055.0" y="195.9" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">允许 from_dataset=</text>
+<rect x="890" y="240" width="330" height="110" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1055.0" y="273.2" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">为什么要宽松？</text>
+<text xml:space="preserve" x="1055.0" y="290.8" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">转换器从厂商对象逐个取值，</text>
+<text xml:space="preserve" x="1055.0" y="308.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">值可能是 None —— 意思是</text>
+<text xml:space="preserve" x="1055.0" y="325.9" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">“没有这个属性”</text>
+<rect x="870" y="400" width="370" height="140" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1055.0" y="448.2" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">输出：to_ossie_yaml / to_ossie_json</text>
+<text xml:space="preserve" x="1055.0" y="465.8" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">by_alias=True（输出 from）</text>
+<text xml:space="preserve" x="1055.0" y="483.3" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">exclude_none=True（不凭空加键）</text>
+<text xml:space="preserve" x="1055.0" y="500.9" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">version 排第一 · data/ai_context 中的 null 保留</text>
+<line x1="1055.0" y1="370.0" x2="1055.0" y2="400.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+</svg>

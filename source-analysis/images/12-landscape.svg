@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="730" viewBox="0 0 1260 730" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="730" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">语义层 · BI · 数仓：16 个转换器的“形状”</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">方向 · 原生格式形态 · 实现风格 · 损失报告方式（Snowflake 见第 10 篇；Tableau / ThoughtSpot / Microsoft / Salesforce 见第 13 篇）</text>
+<rect x="20" y="84" width="1220" height="34" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">转换器</text>
+<text xml:space="preserve" x="218.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">方向</text>
+<text xml:space="preserve" x="308.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">原生形态</text>
+<text xml:space="preserve" x="558.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">风格</text>
+<text xml:space="preserve" x="728.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">专有信息去处</text>
+<text xml:space="preserve" x="998.0" y="105.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">损失报告</text>
+<rect x="20" y="118" width="1220" height="34" fill="#e8f1fd" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">dbt</text>
+<text xml:space="preserve" x="218.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">⇄</text>
+<text xml:space="preserve" x="308.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">semantic_manifest.json</text>
+<text xml:space="preserve" x="558.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">SDK + metricflow</text>
+<text xml:space="preserve" x="728.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">DBT 扩展（meta / time_spines）</text>
+<text xml:space="preserve" x="998.0" y="139.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">ConverterIssue（14 类）</text>
+<rect x="20" y="152" width="1220" height="34" fill="#e8f1fd" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">cube</text>
+<text xml:space="preserve" x="218.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">⇄</text>
+<text xml:space="preserve" x="308.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">目录：cubes/ + views/</text>
+<text xml:space="preserve" x="558.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">dict（~1 万行）</text>
+<text xml:space="preserve" x="728.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">CUBE stash ⇄ meta.ossie</text>
+<text xml:space="preserve" x="998.0" y="173.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">issues（结构化）</text>
+<rect x="20" y="186" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">lightdash</text>
+<text xml:space="preserve" x="218.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">原生 model 文件 或 dbt meta</text>
+<text xml:space="preserve" x="558.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SDK</text>
+<text xml:space="preserve" x="728.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">LIGHTDASH 扩展</text>
+<text xml:space="preserve" x="998.0" y="207.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">issues</text>
+<rect x="20" y="220" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">omni</text>
+<text xml:space="preserve" x="218.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">目录：views/ topics/ …</text>
+<text xml:space="preserve" x="558.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dict</text>
+<text xml:space="preserve" x="728.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">OMNI stash</text>
+<text xml:space="preserve" x="998.0" y="241.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warnings + ConversionError</text>
+<rect x="20" y="254" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">honeydew</text>
+<text xml:space="preserve" x="218.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">workspace 目录</text>
+<text xml:space="preserve" x="558.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dict（单文件）</text>
+<text xml:space="preserve" x="728.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="998.0" y="275.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warnings</text>
+<rect x="20" y="288" width="1220" height="34" fill="#f1ebfb" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">orionbelt</text>
+<text xml:space="preserve" x="218.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">⇄</text>
+<text xml:space="preserve" x="308.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">OBML YAML</text>
+<text xml:space="preserve" x="558.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">dict + jsonschema</text>
+<text xml:space="preserve" x="728.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">ORIONBELT 扩展</text>
+<text xml:space="preserve" x="998.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">warnings（warning 块）</text>
+<rect x="20" y="322" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">slayer</text>
+<text xml:space="preserve" x="218.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Ossie 本身</text>
+<text xml:space="preserve" x="558.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">无代码（登记）</text>
+<text xml:space="preserve" x="728.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="998.0" y="343.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<rect x="20" y="356" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">semantido</text>
+<text xml:space="preserve" x="218.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Python 代码（SQLAlchemy 装饰器）</text>
+<text xml:space="preserve" x="558.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SDK + 代码生成</text>
+<text xml:space="preserve" x="728.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">概念注册表 → 模型级扩展</text>
+<text xml:space="preserve" x="998.0" y="377.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">issues</text>
+<rect x="20" y="390" width="1220" height="34" fill="#fff2e2" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">solid</text>
+<text xml:space="preserve" x="218.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">⇄</text>
+<text xml:space="preserve" x="308.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">Solid 语义模型 YAML</text>
+<text xml:space="preserve" x="558.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">dict</text>
+<text xml:space="preserve" x="728.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">SOLID stash（编辑优先）</text>
+<text xml:space="preserve" x="998.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">warnings</text>
+<rect x="20" y="424" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">sigma</text>
+<text xml:space="preserve" x="218.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">数据模型 spec JSON</text>
+<text xml:space="preserve" x="558.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SDK + 公式解析器</text>
+<text xml:space="preserve" x="728.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SIGMA 方言 + 扩展</text>
+<text xml:space="preserve" x="998.0" y="445.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">issues</text>
+<rect x="20" y="458" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">hex</text>
+<text xml:space="preserve" x="218.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→</text>
+<text xml:space="preserve" x="308.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Hex 语义项目目录</text>
+<text xml:space="preserve" x="558.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SDK + hex-sl-utils</text>
+<text xml:space="preserve" x="728.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="998.0" y="479.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">日志</text>
+<rect x="20" y="492" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">holistics</text>
+<text xml:space="preserve" x="218.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄*</text>
+<text xml:space="preserve" x="308.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">AML 源 / 编译后 JSON</text>
+<text xml:space="preserve" x="558.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dict</text>
+<text xml:space="preserve" x="728.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">HOLISTICS_AQL 方言 + stash</text>
+<text xml:space="preserve" x="998.0" y="513.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">issues</text>
+<rect x="20" y="526" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">gooddata</text>
+<text xml:space="preserve" x="218.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">声明式 LDM JSON</text>
+<text xml:space="preserve" x="558.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dict（Python API）</text>
+<text xml:space="preserve" x="728.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">MAQL 方言 + GOODDATA 扩展</text>
+<text xml:space="preserve" x="998.0" y="547.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warnings</text>
+<rect x="20" y="560" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">bigquery</text>
+<text xml:space="preserve" x="218.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→</text>
+<text xml:space="preserve" x="308.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">LookML</text>
+<text xml:space="preserve" x="558.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dict + sqlglot</text>
+<text xml:space="preserve" x="728.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="998.0" y="581.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warnings</text>
+<rect x="20" y="594" width="1220" height="34" fill="#e3f6f6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">databricks</text>
+<text xml:space="preserve" x="218.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">⇄ + 编译</text>
+<text xml:space="preserve" x="308.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">Ossie 本身 / Metric View</text>
+<text xml:space="preserve" x="558.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">dict + sqlglot</text>
+<text xml:space="preserve" x="728.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">—</text>
+<text xml:space="preserve" x="998.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">notices</text>
+<rect x="20" y="628" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">wisdom / -semantic-view</text>
+<text xml:space="preserve" x="218.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">⇄</text>
+<text xml:space="preserve" x="308.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">域导出 JSON 1.0</text>
+<text xml:space="preserve" x="558.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SDK / dict</text>
+<text xml:space="preserve" x="728.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="998.0" y="649.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">stderr 告警</text>
+<rect x="20" y="84" width="1220" height="578" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 676 L 1226 676 L 1240 690 L 1240 716 L 20 716 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="700.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">⇄ 双向；→ 只导出；⇄* Holistics 回读生成的 AML 需要 Holistics 编译器；高亮行是本文重点剖析对象</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">仓库布局：一个 monorepo，33 个独立构建的子项目</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">每个转换器自带 pyproject.toml / uv.lock / tests / README / 独立 CI；通过 git 子模块读取 Ossie</text>
+<rect x="20" y="80" width="560" height="590" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">ossie-converters/</text>
+<rect x="40" y="115" width="520" height="34" rx="6" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="136.2" text-anchor="start" font-size="12" font-weight="400" fill="#ffffff">ossie/  ← git 子模块（固定 commit）</text>
+<rect x="40" y="154" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="175.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  python/ → apache-ossie SDK（path 依赖）</text>
+<rect x="40" y="193" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="214.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  validation/validate.py → 测试中校验输出</text>
+<rect x="40" y="232" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="253.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  examples/ · compliance/portability/</text>
+<rect x="40" y="271" width="520" height="34" rx="6" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="292.2" text-anchor="start" font-size="12" font-weight="400" fill="#123c73">snowflake/ dbt/ cube/ … （每个转换器一个目录）</text>
+<rect x="40" y="310" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="331.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  pyproject.toml · uv.lock · README.md</text>
+<rect x="40" y="349" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="370.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  src/ossie_&lt;name&gt;/  cli.py · &lt;a&gt;_to_&lt;b&gt;.py · _common.py</text>
+<rect x="40" y="388" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="409.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">  tests/  fixtures/ · test_*.py</text>
+<rect x="40" y="427" width="520" height="34" rx="6" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="448.2" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">salesforce/ polaris/  ← Java（Maven, pom.xml）</text>
+<rect x="40" y="466" width="520" height="34" rx="6" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="487.2" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">ontology/  ← 本体族共享包 apache-ossie-ontology</text>
+<rect x="40" y="505" width="520" height="34" rx="6" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="526.2" text-anchor="start" font-size="12" font-weight="400" fill="#3e2170">interop/   ← 跨转换器矩阵 + 可移植性评分</text>
+<rect x="40" y="544" width="520" height="34" rx="6" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="565.2" text-anchor="start" font-size="12" font-weight="400" fill="#0d4d4d">test_support/  ← 非 UTF-8 区域设置下的 CLI 测试</text>
+<rect x="40" y="583" width="520" height="34" rx="6" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="604.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">.github/workflows/  ← converter-&lt;name&gt;-ci.yml × 33 + interop-ci</text>
+<rect x="40" y="622" width="520" height="34" rx="6" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="643.2" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">docs/  ← 计划与设计文档</text>
+<rect x="620" y="90" width="620" height="150" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="930.0" y="128.7" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">为什么是 monorepo + 独立子项目</text>
+<text xml:space="preserve" x="930.0" y="144.9" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">· 一处 CI、一处 issue，方便协调规范变更的跟进</text>
+<text xml:space="preserve" x="930.0" y="161.1" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">· 每个转换器依赖不同（metricflow、hex-sl-utils、</text>
+<text xml:space="preserve" x="930.0" y="177.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">  neverblink-linkml、motley-slayer、Java 21…）</text>
+<text xml:space="preserve" x="930.0" y="193.5" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">  → 独立 uv.lock，互不污染</text>
+<text xml:space="preserve" x="930.0" y="209.7" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">· 路径触发：只改 dbt/ 只跑 dbt CI</text>
+<rect x="620" y="260" width="620" height="150" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="930.0" y="298.7" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">为什么用 git 子模块固定 Ossie</text>
+<text xml:space="preserve" x="930.0" y="314.9" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">· 规范是 0.3.0.dev0（未发布、可变），SDK 未上 PyPI</text>
+<text xml:space="preserve" x="930.0" y="331.1" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">· 固定 commit = 所有转换器面对同一版规范</text>
+<text xml:space="preserve" x="930.0" y="347.3" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">· 规范变更 → 一次 pin bump PR → 所有 CI 重新验证</text>
+<text xml:space="preserve" x="930.0" y="363.5" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">· pyproject：[tool.uv.sources] apache-ossie =</text>
+<text xml:space="preserve" x="930.0" y="379.7" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">  { path = &quot;../ossie/python&quot;, editable = true }</text>
+<rect x="620" y="430" width="620" height="120" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="930.0" y="469.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">每个转换器 CI（converter-&lt;name&gt;-ci.yml）</text>
+<text xml:space="preserve" x="930.0" y="486.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">触发：&lt;name&gt;/** · test_support/** · ossie（子模块指针）</text>
+<text xml:space="preserve" x="930.0" y="502.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">checkout submodules: true → uv sync → uv run pytest</text>
+<text xml:space="preserve" x="930.0" y="518.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">Python 3.11 / 3.12 / 3.13 / 3.14 矩阵</text>
+<rect x="620" y="570" width="620" height="100" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="930.0" y="599.9" text-anchor="middle" font-size="13" font-weight="700" fill="#5c4b00">约定（CONTRIBUTING）</text>
+<text xml:space="preserve" x="930.0" y="616.1" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">主仓库 apache/ossie 不接受新转换器 → 都放这里</text>
+<text xml:space="preserve" x="930.0" y="632.3" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">PR 标题：Converter/dbt: … 或 fix(dbt): …</text>
+<text xml:space="preserve" x="930.0" y="648.5" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">README：方向、映射表、已知损失、CLI 用法</text>
+</svg>

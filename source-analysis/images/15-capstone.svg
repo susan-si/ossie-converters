@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">一张图收尾：规范、工具与转换器如何组成一个系统</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">上层定义“意思”，中层验证“意思没变”，下层在各工具之间搬运“意思”并报告损失</text>
+<rect x="20" y="80" width="1220" height="170" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">ossie：规范与参考实现</text>
+<rect x="40" y="120" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="180.0" y="151.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">L1 语义模型</text>
+<text xml:space="preserve" x="180.0" y="167.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">数据集 · 字段 · 关系 · 指标</text>
+<rect x="340" y="120" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="151.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">L2 / L3 查询语义</text>
+<text xml:space="preserve" x="480.0" y="167.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">AGG · 行身份 · 宽表 lowering</text>
+<rect x="640" y="120" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="780.0" y="151.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">L4 本体 + 映射</text>
+<text xml:space="preserve" x="780.0" y="167.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">概念 · 角色 · derived_by</text>
+<rect x="940" y="120" width="280" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1080.0" y="151.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">扩展注册表</text>
+<text xml:space="preserve" x="1080.0" y="167.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">vendors · dialects</text>
+<rect x="40" y="205" width="139.2" height="22" rx="11.0" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="109.6" y="219.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">SDK（ossie.models）</text>
+<rect x="240" y="205" width="154.3" height="22" rx="11.0" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="317.2" y="219.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">validate.py（4.5 千行）</text>
+<rect x="470" y="205" width="153.4" height="22" rx="11.0" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="546.7" y="219.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">OST 运行器 + 合规套件</text>
+<rect x="720" y="205" width="133.2" height="22" rx="11.0" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="786.6" y="219.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">可移植性阶梯 M0–M8</text>
+<rect x="20" y="280" width="1220" height="120" rx="14" fill="#e7f6ec" fill-opacity="0.55" stroke="#2f9e5b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="302.0" text-anchor="start" font-size="15" font-weight="700" fill="#145a32">验证：意思有没有变？</text>
+<rect x="40" y="315" width="370" height="70" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="225.0" y="346.1" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">Tier A 验收</text>
+<text xml:space="preserve" x="225.0" y="362.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">每个转换器对规范示例</text>
+<rect x="445" y="315" width="370" height="70" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="346.1" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">Tier B 成对</text>
+<text xml:space="preserve" x="630.0" y="362.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">A → Ossie → B：库存比较 + 评级</text>
+<rect x="850" y="315" width="370" height="70" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1035.0" y="346.1" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">执行核验（DuckDB）</text>
+<text xml:space="preserve" x="1035.0" y="362.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">SAME_ON_TEST_DATA / DIFFERENT</text>
+<rect x="20" y="430" width="1220" height="190" rx="14" fill="#fff2e2" fill-opacity="0.55" stroke="#e08a1e" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="452.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a4300">ossie-converters：33 个转换器（子模块固定规范版本）</text>
+<rect x="40" y="470" width="225" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="152.5" y="506.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">语义层</text>
+<text xml:space="preserve" x="152.5" y="521.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">dbt · cube · omni · lightdash …</text>
+<rect x="280" y="470" width="225" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="392.5" y="506.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">BI 重型</text>
+<text xml:space="preserve" x="392.5" y="521.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">thoughtspot · microsoft · tableau · salesforce</text>
+<rect x="520" y="470" width="225" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="632.5" y="506.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">数仓</text>
+<text xml:space="preserve" x="632.5" y="521.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">snowflake · databricks · bigquery</text>
+<rect x="760" y="470" width="225" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="872.5" y="506.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">本体族</text>
+<text xml:space="preserve" x="872.5" y="521.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">ontology · palantir · relationalai · owl …</text>
+<rect x="1000" y="470" width="225" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1112.5" y="506.4" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">目录</text>
+<text xml:space="preserve" x="1112.5" y="521.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">atlan · ataccama · polaris</text>
+<rect x="40" y="565" width="1180" height="40" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="589.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">共同协议：版本守门 · 方言读序 · stash（_v + 见证）· 结构化损失报告 · 不猜</text>
+<line x1="630.0" y1="250.0" x2="630.0" y2="280.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="630.0" y1="400.0" x2="630.0" y2="430.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+</svg>

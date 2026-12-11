@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="900" viewBox="0 0 1260 900" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="900" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">转换器的通用流水线（以 Snowflake Cortex Analyst 为原型）</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">export：Ossie → 厂商；import：厂商 → Ossie。几乎所有 Python 转换器都长这样</text>
+<rect x="20" y="80" width="331.3" height="23" rx="11.5" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.2"/>
+<text xml:space="preserve" x="185.6" y="95.0" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">export  convert_ossie_to_snowflake(yaml_str)</text>
+<rect x="20" y="116" width="226" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="133.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">1. yaml.safe_load</text>
+<text xml:space="preserve" x="133.0" y="160.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">根必须是 mapping</text>
+<line x1="246.0" y1="148.0" x2="268.0" y2="148.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="268" y="116" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="381.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">2. 版本闸门</text>
+<text xml:space="preserve" x="381.0" y="160.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">version == 0.3.0.dev0</text>
+<line x1="494.0" y1="148.0" x2="516.0" y2="148.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="516" y="116" width="226" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="629.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">3. 拒绝旧形状</text>
+<text xml:space="preserve" x="629.0" y="160.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">semantic_model 包装 / 根 dialects</text>
+<line x1="742.0" y1="148.0" x2="764.0" y2="148.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="764" y="116" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="877.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">4. _convert_model</text>
+<text xml:space="preserve" x="877.0" y="160.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">name · description+ai_context</text>
+<line x1="990.0" y1="148.0" x2="1012.0" y2="148.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="1012" y="116" width="226" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1125.0" y="144.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">5. _convert_dataset</text>
+<text xml:space="preserve" x="1125.0" y="160.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">source 拆分 · 字段分类</text>
+<rect x="20" y="208" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="133.0" y="236.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">6. _extract_expression</text>
+<text xml:space="preserve" x="133.0" y="252.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">按优先级选方言</text>
+<line x1="246.0" y1="240.0" x2="268.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="268" y="208" width="226" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="381.0" y="236.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">7. _convert_relationship</text>
+<text xml:space="preserve" x="381.0" y="252.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">from/to 列</text>
+<line x1="494.0" y1="240.0" x2="516.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="516" y="208" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="629.0" y="236.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">8. _convert_metrics</text>
+<text xml:space="preserve" x="629.0" y="252.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">模型级 / 数据集级</text>
+<line x1="742.0" y1="240.0" x2="764.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="764" y="208" width="226" height="64" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="877.0" y="236.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">9. _warn_dropped_fields</text>
+<text xml:space="preserve" x="877.0" y="252.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">无对应 → warnings</text>
+<line x1="990.0" y1="240.0" x2="1012.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="1012" y="208" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1125.0" y="236.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">10. yaml.dump</text>
+<text xml:space="preserve" x="1125.0" y="252.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">sort_keys=False</text>
+<path d="M 1125.0 180.0 L 1125.0 194.0 L 133.0 194.0 L 133.0 208.0" fill="none" stroke="#4a5568" stroke-width="1.4" marker-end="url(#m0)"/>
+<rect x="20" y="306" width="329.5" height="23" rx="11.5" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.2"/>
+<text xml:space="preserve" x="184.7" y="321.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">import  convert_snowflake_to_ossie(yaml_str)</text>
+<rect x="20" y="346" width="226" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="133.0" y="374.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">1. yaml.safe_load</text>
+<text xml:space="preserve" x="133.0" y="390.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">UTF-8-sig 读入</text>
+<line x1="246.0" y1="378.0" x2="268.0" y2="378.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="268" y="346" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="381.0" y="374.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">2. _convert_model</text>
+<text xml:space="preserve" x="381.0" y="390.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">tables → datasets</text>
+<line x1="494.0" y1="378.0" x2="516.0" y2="378.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="516" y="346" width="226" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="629.0" y="374.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">3. _convert_table</text>
+<text xml:space="preserve" x="629.0" y="390.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">base_table → source</text>
+<line x1="742.0" y1="378.0" x2="764.0" y2="378.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="764" y="346" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="877.0" y="374.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">4. _convert_named_expr</text>
+<text xml:space="preserve" x="877.0" y="390.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">dimension/fact/metric</text>
+<line x1="990.0" y1="378.0" x2="1012.0" y2="378.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="1012" y="346" width="226" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1125.0" y="374.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">5. _qualify_columns</text>
+<text xml:space="preserve" x="1125.0" y="390.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">表级指标提升时加限定</text>
+<rect x="20" y="438" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="133.0" y="466.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">6. is_portable_sql</text>
+<text xml:space="preserve" x="133.0" y="482.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ANSI_SQL 还是 SNOWFLAKE</text>
+<line x1="246.0" y1="470.0" x2="268.0" y2="470.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="268" y="438" width="226" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="381.0" y="466.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">7. parse_datatype</text>
+<text xml:space="preserve" x="381.0" y="482.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">→ datatype / Opaque</text>
+<line x1="494.0" y1="470.0" x2="516.0" y2="470.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="516" y="438" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="629.0" y="466.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">8. write_stash</text>
+<text xml:space="preserve" x="629.0" y="482.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">白名单键 → 扩展</text>
+<line x1="742.0" y1="470.0" x2="764.0" y2="470.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="764" y="438" width="226" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="877.0" y="466.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">9. _warn_dropped</text>
+<text xml:space="preserve" x="877.0" y="482.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">已知无对应 / 未识别</text>
+<line x1="990.0" y1="470.0" x2="1012.0" y2="470.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="1012" y="438" width="226" height="64" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1125.0" y="466.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">10. yaml.dump</text>
+<text xml:space="preserve" x="1125.0" y="482.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Ossie 文档</text>
+<path d="M 1125.0 410.0 L 1125.0 424.0 L 133.0 424.0 L 133.0 438.0" fill="none" stroke="#4a5568" stroke-width="1.4" marker-end="url(#m0)"/>
+<rect x="20" y="548" width="1220" height="36" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="570.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">公共约定</text>
+<text xml:space="preserve" x="278.0" y="570.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">说明（出现于多数转换器）</text>
+<rect x="20" y="584" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="606.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">错误类型</text>
+<text xml:space="preserve" x="278.0" y="606.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">每个方向一个异常类（OssieConversionError / SnowflakeConversionError），CLI 捕获后 exit 1</text>
+<rect x="20" y="620" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="642.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">损失告警</text>
+<text xml:space="preserve" x="278.0" y="642.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warnings.warn 报告每一处损失（18 个转换器）；Snowflake 还区分“已知无对应”和“未识别”的键</text>
+<rect x="20" y="656" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="678.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">stash 协议</text>
+<text xml:space="preserve" x="278.0" y="678.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">write_stash / read_stash：白名单键存入本厂商 nonportable_extensions，带 _v 版本号（9 个转换器）</text>
+<rect x="20" y="692" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="714.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">可移植性标注</text>
+<text xml:space="preserve" x="278.0" y="714.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">import 时只有可证明是标准 SQL 的表达式才标 ANSI_SQL，否则标厂商方言并告警</text>
+<rect x="20" y="728" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="750.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">版本闸门</text>
+<text xml:space="preserve" x="278.0" y="750.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">拒绝非 0.3.0.dev0 文档与旧 semantic_model 包装（19 个转换器显式检查版本）</text>
+<rect x="20" y="764" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="786.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">sqlglot</text>
+<text xml:space="preserve" x="278.0" y="786.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">解析/改写/方言翻译/列限定（16 个转换器的 src 使用）</text>
+<rect x="20" y="800" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="822.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">CLI</text>
+<text xml:space="preserve" x="278.0" y="822.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">argparse 子命令 &lt;a&gt;-to-&lt;b&gt; / import / export；-i/-o；utf-8-sig 读、utf-8 写；旧调用方式保留别名</text>
+<rect x="20" y="836" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="858.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">测试</text>
+<text xml:space="preserve" x="278.0" y="858.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">往返测试；用 ossie/validation/validate.py 或 schema 校验输出；test_support 的非 UTF-8 区域测试</text>
+<rect x="20" y="548" width="1220" height="324" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

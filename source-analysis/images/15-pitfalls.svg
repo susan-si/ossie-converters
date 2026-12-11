@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">十个常见坑（每一个都在源码或实测中出现过）</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">左：现象；中：根因；右：在哪里能看到正确做法</text>
+<rect x="20" y="84" width="1220" height="48" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="112.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">现象</text>
+<text xml:space="preserve" x="328.0" y="112.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">根因</text>
+<text xml:space="preserve" x="798.0" y="112.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">正确做法在哪里</text>
+<rect x="20" y="132" width="1220" height="48" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="160.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">把字段名当列名</text>
+<text xml:space="preserve" x="328.0" y="160.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">名字是映射叫它的，表达式才是它读的</text>
+<text xml:space="preserve" x="798.0" y="160.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ontology expr/sql；snowflake 列限定</text>
+<rect x="20" y="180" width="1220" height="48" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="208.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">按位置取“第一个”方言</text>
+<text xml:space="preserve" x="328.0" y="208.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">落选的厂商方言被当成可移植 SQL</text>
+<text xml:space="preserve" x="798.0" y="208.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">dbt 曾把 SNOWFLAKE 的 IFF 带进 MetricFlow（第 10 篇）</text>
+<rect x="20" y="228" width="1220" height="48" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="256.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">sql 翻不了就退回 ANSI_SQL</text>
+<text xml:space="preserve" x="328.0" y="256.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">文档标明非权威的条目悄悄生效</text>
+<text xml:space="preserve" x="798.0" y="256.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">thoughtspot：superseded sibling is not a fallback</text>
+<rect x="20" y="276" width="1220" height="48" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">COUNT(DISTINCT) → DISTINCTCOUNT</text>
+<text xml:space="preserve" x="328.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DAX 把空值算作一个值（+1）</text>
+<text xml:space="preserve" x="798.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">microsoft：DISTINCTCOUNTNOBLANK</text>
+<rect x="20" y="324" width="1220" height="48" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="352.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">COUNT 在空表上的结果</text>
+<text xml:space="preserve" x="328.0" y="352.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SQL 返回 0，DAX / MetricFlow 改写可能返回 NULL / BLANK</text>
+<text xml:space="preserve" x="798.0" y="352.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">interop DuckDB 执行核验：DIFFERENT（第 11 篇）</text>
+<rect x="20" y="372" width="1220" height="48" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="400.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">窗口指标直接翻译</text>
+<text xml:space="preserve" x="328.0" y="400.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">BI 的 measure 层多半无法表达二阶聚合</text>
+<text xml:space="preserve" x="798.0" y="400.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">第 13 篇横向对比：BLANK() / 不写 / 失败</text>
+<rect x="20" y="420" width="1220" height="48" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="448.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">stash 无条件还原</text>
+<text xml:space="preserve" x="328.0" y="448.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">文档被编辑后旧 stash 套到错的对象上</text>
+<text xml:space="preserve" x="798.0" y="448.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">thoughtspot / tableau 见证；cube expression_signature</text>
+<rect x="20" y="468" width="1220" height="48" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="496.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">静默丢弃厂商扩展</text>
+<text xml:space="preserve" x="328.0" y="496.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">回程无法恢复，且无人知道</text>
+<text xml:space="preserve" x="798.0" y="496.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">thoughtspot INFO、microsoft unsupported_vendor</text>
+<rect x="20" y="516" width="1220" height="48" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="544.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">把 warning 也算失败</text>
+<text xml:space="preserve" x="328.0" y="544.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">脚本学会忽略退出码</text>
+<text xml:space="preserve" x="798.0" y="544.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">thoughtspot：只有 ERROR 退出 1；tableau --strict-kinds</text>
+<rect x="20" y="564" width="1220" height="48" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="592.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">文件名 / 标识符大小写冲突</text>
+<text xml:space="preserve" x="328.0" y="592.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Cube 区分大小写、Ossie 不区分；Snowflake 折大写</text>
+<text xml:space="preserve" x="798.0" y="592.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">cube 冲突即报错；relationalai warehouse_table</text>
+<rect x="20" y="84" width="1220" height="528" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

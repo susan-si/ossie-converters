@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Ossie 本体 → RelationalAI PyRel：把派生规则编译成逻辑程序</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">左：retail.yaml 中的定义；右：测试快照里生成的 PyRel 源码（tests/snapshots/…/retail.py）</text>
+<text xml:space="preserve" x="140.0" y="98.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">构造</text>
+<text xml:space="preserve" x="470.0" y="98.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">Ossie 本体（YAML）</text>
+<text xml:space="preserve" x="950.0" y="98.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">PyRel（生成）</text>
+<rect x="20" y="112" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="145.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">值类型 + 实体</text>
+<rect x="230" y="112" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="137.4" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">EmployeeNr: ValueType extends [Integer]</text>
+<text xml:space="preserve" x="470.0" y="152.3" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Employee: EntityType identify_by [nr]</text>
+<rect x="720" y="112" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="137.4" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">EmployeeNr = m.Concept(&quot;EmployeeNr&quot;, extends=[Integer])</text>
+<text xml:space="preserve" x="980.0" y="152.3" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Employee.identify_by(Employee.nr)</text>
+<rect x="20" y="178" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="211.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">子类型</text>
+<rect x="230" y="178" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="210.8" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Contractor extends [Employee]</text>
+<rect x="720" y="178" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="210.8" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Contractor = m.Concept(&quot;Contractor&quot;, extends=[Employee])</text>
+<rect x="20" y="244" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="277.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">关系 + 读法</text>
+<rect x="230" y="244" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="276.9" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">reportsTo  verbalizes &#x27;{Employee} reports to {Employee:mgr}&#x27;</text>
+<rect x="720" y="244" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="276.9" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Employee.reportsTo = m.Property(f&quot;{Employee} reports to {Employee:mgr}&quot;)</text>
+<rect x="20" y="310" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="343.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">映射 → 构造</text>
+<rect x="230" y="310" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="342.9" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">concept_mappings：Employee ← EMPLOYEES.EMPNR</text>
+<rect x="720" y="310" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="342.9" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">m.define(Employee.new(nr=db_schema_employees.EMPNR))</text>
+<rect x="20" y="376" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="409.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">派生（连接）</text>
+<rect x="230" y="376" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="401.4" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">transactionRegion derived_by</text>
+<text xml:space="preserve" x="470.0" y="416.3" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">registeredBy(Terminal) AND deployedTo(Store) AND storeToRegion(Region)</text>
+<rect x="720" y="376" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="401.4" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">m.where(Transaction, Terminal, Transaction.registeredBy(Terminal), …,</text>
+<text xml:space="preserve" x="980.0" y="416.3" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  Store.storeToRegion(Region)).define(Transaction.transactionRegion(Region))</text>
+<rect x="20" y="442" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="475.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">派生（聚合）</text>
+<rect x="230" y="442" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="474.9" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">amt == AVG[Amount WHERE … GROUP BY Item, Store]</text>
+<rect x="720" y="442" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="474.9" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">amt == avg(Amount).per(Item, Store).where(…)</text>
+<rect x="20" y="508" width="200" height="58" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="120.0" y="541.2" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">派生（子类型条件）</text>
+<rect x="230" y="508" width="480" height="58" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="540.9" text-anchor="middle" font-size="11" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">CashPayment derived_by Payment.type == &#x27;cash&#x27;</text>
+<rect x="720" y="508" width="520" height="58" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="980.0" y="540.9" text-anchor="middle" font-size="11" font-weight="400" fill="#3e2170" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">m.where(Payment, Payment.type == &quot;cash&quot;).define(CashPayment(Payment))</text>
+<path d="M 20 578 L 1226 578 L 1240 592 L 1240 628 L 20 628 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="599.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">table_provider：默认 warehouse_table 连到仓库读列类型（Snowflake 把不加引号的名字折成大写，只有读真表才能对）；</text>
+<text xml:space="preserve" x="32.0" y="615.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">declared_table 只按 Ossie 表达式声明列、离线运行——测试就这样跑（conftest 安装了网络守卫）。relationalai SDK 无许可证声明，只能通过 [relationalai] extra 显式选装。</text>
+</svg>

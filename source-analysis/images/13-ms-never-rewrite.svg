@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="620" viewBox="0 0 1260 620" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="620" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">“表达式从不被改写”：Microsoft 导出时一条指标的命运</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">能被“唯一无歧义”地翻成 DAX 才翻；否则写一个 BLANK() measure，把原文与方言放进 annotations</text>
+<rect x="20" y="90" width="260" height="90" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="150.0" y="130.8" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">Ossie 指标</text>
+<text xml:space="preserve" x="150.0" y="148.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">expression 的若干方言条目</text>
+<rect x="360" y="90" width="300" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="510.0" y="131.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">有 DAX 方言条目？</text>
+<text xml:space="preserve" x="510.0" y="147.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">优先级：DAX &gt; sql &gt; ANSI_SQL &gt; OSSIE_SQL_2026</text>
+<rect x="360" y="230" width="300" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="510.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">SQL 是否落在窄翻译器的范围？</text>
+<text xml:space="preserve" x="510.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">单列单聚合 · 聚合之比 · 拼接</text>
+<rect x="760" y="90" width="480" height="90" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1000.0" y="131.1" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">原样作为 DAX measure</text>
+<text xml:space="preserve" x="1000.0" y="147.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">（从 Power BI 导入的模型回程时走这里）</text>
+<rect x="760" y="230" width="480" height="90" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1000.0" y="256.6" text-anchor="middle" font-size="12" font-weight="700" fill="#145a32">精确翻译（实测）</text>
+<text xml:space="preserve" x="1000.0" y="271.4" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">SUM(&#x27;store_sales&#x27;[ss_ext_sales_price])</text>
+<text xml:space="preserve" x="1000.0" y="286.3" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">DIVIDE(SUM(…), DISTINCTCOUNTNOBLANK(&#x27;customer&#x27;[c_customer_sk]))</text>
+<text xml:space="preserve" x="1000.0" y="301.1" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">NULLIF(x,0) 的分母 → DIVIDE 天然返回 BLANK</text>
+<rect x="760" y="370" width="480" height="140" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1000.0" y="406.7" text-anchor="middle" font-size="12" font-weight="700" fill="#5c4b00">BLANK() measure（实测：3 个窗口指标）</text>
+<text xml:space="preserve" x="1000.0" y="421.6" text-anchor="middle" font-size="11" font-weight="400" fill="#5c4b00">expression: BLANK()</text>
+<text xml:space="preserve" x="1000.0" y="436.4" text-anchor="middle" font-size="11" font-weight="400" fill="#5c4b00">annotations:</text>
+<text xml:space="preserve" x="1000.0" y="451.3" text-anchor="middle" font-size="11" font-weight="400" fill="#5c4b00">  OssieExpressionDialect = OSSIE_SQL_2026</text>
+<text xml:space="preserve" x="1000.0" y="466.1" text-anchor="middle" font-size="11" font-weight="400" fill="#5c4b00">  OssieExpression = SUM(SUM(…)) OVER (ORDER BY …)</text>
+<text xml:space="preserve" x="1000.0" y="481.0" text-anchor="middle" font-size="11" font-weight="400" fill="#5c4b00">  OssieAIContext = {&quot;synonyms&quot;: […]}</text>
+<line x1="280.0" y1="135.0" x2="360.0" y2="135.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="660.0" y1="135.0" x2="760.0" y2="135.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="699.0" y="117.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="710.0" y="129.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">是</text>
+<line x1="510.0" y1="180.0" x2="510.0" y2="230.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="499.0" y="187.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="510.0" y="199.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">否</text>
+<line x1="660.0" y1="275.0" x2="760.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="699.0" y="257.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="710.0" y="269.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">是</text>
+<path d="M 510.0 320.0 L 510.0 440.0 L 760.0 440.0" fill="none" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="571.0" y="420.6" width="58.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="600.0" y="432.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">否：不猜</text>
+<rect x="20" y="370" width="400" height="140" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="220.0" y="403.7" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">为什么不“尽量翻”？</text>
+<text xml:space="preserve" x="220.0" y="419.9" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Power BI 只把 measure 当 DAX 求值。</text>
+<text xml:space="preserve" x="220.0" y="436.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">一个“差不多对”的 DAX 会产生</text>
+<text xml:space="preserve" x="220.0" y="452.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">看起来合理但错误的数字；</text>
+<text xml:space="preserve" x="220.0" y="468.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">BLANK() 则一眼可见，且原文</text>
+<text xml:space="preserve" x="220.0" y="484.7" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">完整保留，回程可以原样还原。</text>
+<path d="M 20 530 L 1226 530 L 1240 544 L 1240 602 L 20 602 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="562.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">细节：COUNT(DISTINCT x) 翻成 DISTINCTCOUNTNOBLANK 而不是 DISTINCTCOUNT——后者会把空值算作一个额外的值（+1），与 SQL 语义不同。</text>
+<text xml:space="preserve" x="32.0" y="578.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">反向 --translate-dax 同理：STDEV.P / VAR.P 等无法精确对应的函数拒绝翻译；定点小数的舍入行为不被复刻，而是记录为已知差异。</text>
+</svg>

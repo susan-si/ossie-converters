@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="560" viewBox="0 0 1260 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="560" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">分级与退出码：为什么“默认只报告”</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">runner.exit_code(report, strict)</text>
+<rect x="20" y="90" width="120" height="44" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="80.0" y="116.9" text-anchor="middle" font-size="15" font-weight="700" fill="#145a32">OK</text>
+<rect x="150" y="90" width="470" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="385.0" y="116.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">适用的检查都通过，没有检测到降级（≠ 完全语义等价）</text>
+<rect x="20" y="144" width="120" height="44" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="80.0" y="170.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">LOSSY</text>
+<rect x="150" y="144" width="470" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="385.0" y="170.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">诊断或命名结构变化显示有损失；可报告，不自动阻断</text>
+<rect x="20" y="198" width="120" height="44" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="80.0" y="224.9" text-anchor="middle" font-size="15" font-weight="700" fill="#2d3340">EMPTY</text>
+<rect x="150" y="198" width="470" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="385.0" y="224.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">命令成功但没有产出有意义的模型成员</text>
+<rect x="20" y="252" width="120" height="44" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="80.0" y="278.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a1d1d">FAIL</text>
+<rect x="150" y="252" width="470" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="385.0" y="278.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">准备、转换、解析或校验失败</text>
+<rect x="20" y="306" width="120" height="44" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="80.0" y="332.9" text-anchor="middle" font-size="15" font-weight="700" fill="#5c4b00">SKIP</text>
+<rect x="150" y="306" width="470" height="44" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="385.0" y="332.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">命名的前置条件或上游结果阻止了执行</text>
+<rect x="660" y="80" width="580" height="280" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="674.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">exit_code 的决策</text>
+<rect x="690" y="120" width="230" height="50" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="805.0" y="149.6" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">harness_errors 非空？</text>
+<rect x="990" y="120" width="220" height="50" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1100.0" y="149.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a1d1d">返回 2</text>
+<line x1="920.0" y1="145.0" x2="990.0" y2="145.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="944.0" y="127.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="955.0" y="139.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">是</text>
+<rect x="690" y="200" width="230" height="50" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="805.0" y="229.6" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">--strict？</text>
+<rect x="990" y="200" width="220" height="50" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1100.0" y="229.2" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">否 → 返回 0（只报告）</text>
+<line x1="805.0" y1="170.0" x2="805.0" y2="200.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="808.0" y="167.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="819.0" y="179.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">否</text>
+<line x1="920.0" y1="225.0" x2="990.0" y2="225.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="944.0" y="207.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="955.0" y="219.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">否</text>
+<rect x="690" y="280" width="520" height="64" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="950.0" y="308.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">是：准备 / 源 / 案例 / 回归中出现 FAIL、EMPTY、</text>
+<text xml:space="preserve" x="950.0" y="324.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">未声明的 SKIP，或已尝试的原生闸门 FAIL → 返回 1；否则 0</text>
+<line x1="805.0" y1="250.0" x2="805.0" y2="280.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="808.0" y="247.6" width="22.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="819.0" y="259.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">是</text>
+<rect x="20" y="400" width="1220" height="34" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="421.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">“声明的” SKIP（expected_skip: true）</text>
+<text xml:space="preserve" x="328.0" y="421.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">不阻断 strict：skip / import_skip / roundtrip_skip 写在 manifest 里，依赖它的下游继承标记</text>
+<rect x="20" y="434" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="455.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">“未声明的” SKIP</text>
+<text xml:space="preserve" x="328.0" y="455.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">阻断 strict：缺工具链、缺前置文件、上游失败——这些是环境或回归问题</text>
+<rect x="20" y="468" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="489.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">LOSSY 与可移植性评分</text>
+<text xml:space="preserve" x="328.0" y="489.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">从不改变退出码；它们是证据，供人分析</text>
+<rect x="20" y="502" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="523.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">CI 用的是默认模式</text>
+<text xml:space="preserve" x="328.0" y="523.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">interop-ci 不加 --strict 也不加 continue-on-error：只有框架自身出错才让 job 失败</text>
+<rect x="20" y="400" width="1220" height="136" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="630" viewBox="0 0 1260 630" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="630" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">扩展注册表：对齐“拼写”，不进入规范</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">extensions/：dialect 与 vendor_name 是自由字符串；注册表让生产者与消费者拼法一致</text>
+<rect x="20" y="80" width="380" height="230" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="210.0" y="142.5" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">nonportable_dialects.md</text>
+<text xml:space="preserve" x="210.0" y="158.7" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">ANSI_SQL · BIGQUERY · CLICKHOUSE</text>
+<text xml:space="preserve" x="210.0" y="174.9" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">DATABRICKS · DAX · DUCKDB</text>
+<text xml:space="preserve" x="210.0" y="191.1" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">HOLISTICS_AQL · MAQL · MDX · OMNI</text>
+<text xml:space="preserve" x="210.0" y="207.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">POSTGRES · PYICEBERG · REDSHIFT</text>
+<text xml:space="preserve" x="210.0" y="223.5" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">SIGMA · SNOWFLAKE · SPARQL</text>
+<text xml:space="preserve" x="210.0" y="239.7" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">TABLEAU · THOUGHTSPOT · TRINO …</text>
+<text xml:space="preserve" x="210.0" y="255.9" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（OSSIE_SQL_2026 不在其中：它在 sql 里）</text>
+<rect x="440" y="80" width="380" height="230" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="142.5" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">vendors.md（vendor_name）</text>
+<text xml:space="preserve" x="630.0" y="158.7" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">ATACCAMA · CARTO · DATABRICKS · DBT</text>
+<text xml:space="preserve" x="630.0" y="174.9" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">DRIZZLE_CUBE · ELASTICORE · GASP</text>
+<text xml:space="preserve" x="630.0" y="191.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">GOODDATA · HEX · HONEYDEW · OMNI</text>
+<text xml:space="preserve" x="630.0" y="207.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">POWER_BI · PRECISELY · RILL</text>
+<text xml:space="preserve" x="630.0" y="223.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">SALESFORCE · SEMANTIDO · SIGMA</text>
+<text xml:space="preserve" x="630.0" y="239.7" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">SNOWFLAKE · THOUGHTSPOT · WISDOM</text>
+<text xml:space="preserve" x="630.0" y="255.9" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">没有跨厂商的共享 token</text>
+<rect x="860" y="80" width="380" height="230" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1050.0" y="142.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">function_mappings.md</text>
+<text xml:space="preserve" x="1050.0" y="158.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">常用函数在各方言中的写法</text>
+<text xml:space="preserve" x="1050.0" y="174.9" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">DATEDIFF 等价改写</text>
+<text xml:space="preserve" x="1050.0" y="191.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">（按边界计数的固定语义）</text>
+<text xml:space="preserve" x="1050.0" y="207.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">nonportable_extensions.md</text>
+<text xml:space="preserve" x="1050.0" y="223.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">data 中带引号与不带引号的值</text>
+<text xml:space="preserve" x="1050.0" y="239.7" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">dialects/pyiceberg.md</text>
+<text xml:space="preserve" x="1050.0" y="255.9" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">布尔字段的 PyIceberg 谓词</text>
+<rect x="20" y="340" width="1220" height="34" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="361.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">注册表规则</text>
+<text xml:space="preserve" x="328.0" y="361.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">含义</text>
+<rect x="20" y="374" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="395.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">不是规范的一部分</text>
+<text xml:space="preserve" x="328.0" y="395.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">出现在列表中不代表背书；列表不穷尽；任何字符串都合法</text>
+<rect x="20" y="408" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="429.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">精确匹配、区分大小写</text>
+<text xml:space="preserve" x="328.0" y="429.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">注册规范的大写形式（SNOWFLAKE 而不是 snowflake）</text>
+<rect x="20" y="442" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="463.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">按 token 字母序排列</text>
+<text xml:space="preserve" x="328.0" y="463.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">有测试强制排序</text>
+<rect x="20" y="476" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="497.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">多个厂商都需要的元数据</text>
+<text xml:space="preserve" x="328.0" y="497.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">应进入核心规范（extended_metadata 等），不应放进扩展载荷</text>
+<rect x="20" y="510" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="531.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">厂商载荷校验</text>
+<text xml:space="preserve" x="328.0" y="531.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">validate.py --vendor X → entry point 组 ossie.vendor_validators 中名为 X 的 check(payload, site)</text>
+<rect x="20" y="340" width="1220" height="204" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<rect x="20" y="566" width="1220" height="46" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="593.5" text-anchor="middle" font-size="13" font-weight="400" fill="#5c4b00">结果：核心规范保持中立且小；生态的多样性通过“注册表 + 不透明载荷 + 可插拔校验器”容纳。</text>
+</svg>

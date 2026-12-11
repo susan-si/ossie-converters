@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a94a6"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a94a6"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">apache-ossie SDK 分层结构</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">python/src/ossie：只依赖 pydantic v2 与 PyYAML，供 OST 与 40+ 转换器共用</text>
+<rect x="20" y="80" width="250" height="540" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">下游使用者</text>
+<rect x="40" y="120" width="210" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="160.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">ost/ossie_ost</text>
+<text xml:space="preserve" x="145.0" y="178.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">Catalog · lowering</text>
+<rect x="40" y="240" width="210" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="280.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">validation/</text>
+<text xml:space="preserve" x="145.0" y="298.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">validate.py 部分逻辑</text>
+<rect x="40" y="360" width="210" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="400.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">ossie-converters</text>
+<text xml:space="preserve" x="145.0" y="418.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">cube · dbt · snowflake …</text>
+<rect x="40" y="480" width="210" height="90" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="520.8" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">python/tests</text>
+<text xml:space="preserve" x="145.0" y="538.3" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">7 个文件 3138 行</text>
+<rect x="310" y="80" width="300" height="80" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="460.0" y="115.8" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">__init__.py</text>
+<text xml:space="preserve" x="460.0" y="133.3" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">__all__：33 个公开名字 · __version__</text>
+<rect x="310" y="180" width="620" height="440" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="324.0" y="202.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">models.py（843 行）</text>
+<rect x="330" y="220" width="280" height="110" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="263.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">文档读写 OssieDocument</text>
+<text xml:space="preserve" x="470.0" y="279.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">version 字面量 · to/from_ossie_yaml/json</text>
+<text xml:space="preserve" x="470.0" y="295.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">_from_document · _embedded_documents</text>
+<rect x="630" y="220" width="280" height="110" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="770.0" y="254.9" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">严格性检查</text>
+<text xml:space="preserve" x="770.0" y="271.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">_invalid_below（递归）</text>
+<text xml:space="preserve" x="770.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">null · NaN · 非 JSON · 循环别名</text>
+<text xml:space="preserve" x="770.0" y="303.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">最多报告 20 条路径</text>
+<rect x="330" y="345" width="280" height="120" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="376.8" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">核心模型</text>
+<text xml:space="preserve" x="470.0" y="393.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">OssieSemanticModel · Dataset</text>
+<text xml:space="preserve" x="470.0" y="409.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Field · Metric · Relationship</text>
+<text xml:space="preserve" x="470.0" y="425.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Expression · DialectExpression</text>
+<text xml:space="preserve" x="470.0" y="441.6" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Dimension · ExtendedMetadata</text>
+<rect x="630" y="345" width="280" height="120" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="770.0" y="376.8" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">本体模型</text>
+<text xml:space="preserve" x="770.0" y="393.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">OntologyModel · ConceptComponent</text>
+<text xml:space="preserve" x="770.0" y="409.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">OntologyRelationship · Role</text>
+<text xml:space="preserve" x="770.0" y="425.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">Concept/Object/Referent/Link Mapping</text>
+<text xml:space="preserve" x="770.0" y="441.6" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">OntologyMapping（弃用）</text>
+<rect x="330" y="480" width="580" height="120" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="620.0" y="519.9" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">枚举（7 个）</text>
+<text xml:space="preserve" x="620.0" y="536.1" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">开放：OssieDialect（19 个知名方言）· OssieVendor（20 个知名厂商）</text>
+<text xml:space="preserve" x="620.0" y="552.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">封闭：DataType · Cardinality · DesiredDirection · DefaultAggregation · TimeGranularity</text>
+<text xml:space="preserve" x="620.0" y="568.5" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">约定：frozen=True · extra=&#x27;forbid&#x27; · None=省略 · _distinct 镜像 uniqueItems</text>
+<rect x="970" y="220" width="270" height="110" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1105.0" y="254.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">_loading.py</text>
+<text xml:space="preserve" x="1105.0" y="271.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">UniqueKeyLoader（YAML）</text>
+<text xml:space="preserve" x="1105.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">unique_json_object（JSON）</text>
+<text xml:space="preserve" x="1105.0" y="303.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">修复 PyYAML 6.0.4 合并回归</text>
+<rect x="970" y="400" width="270" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1105.0" y="431.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">pydantic ≥ 2.0</text>
+<text xml:space="preserve" x="1105.0" y="447.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">BaseModel · validators · serializers</text>
+<rect x="970" y="500" width="270" height="70" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1105.0" y="531.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">PyYAML ≥ 6.0</text>
+<text xml:space="preserve" x="1105.0" y="547.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">SafeLoader</text>
+<line x1="250.0" y1="165.0" x2="310.0" y2="125.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="250.0" y1="285.0" x2="310.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="250.0" y1="405.0" x2="310.0" y2="150.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="460.0" y1="160.0" x2="460.0" y2="180.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="910.0" y1="275.0" x2="970.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="930.0" y1="420.0" x2="970.0" y2="432.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="1105.0" y1="330.0" x2="1105.0" y2="400.0" stroke="#8a94a6" stroke-width="1.8" marker-end="url(#m1)"/>
+<line x1="1105.0" y1="470.0" x2="1105.0" y2="500.0" stroke="#8a94a6" stroke-width="1.8" marker-end="url(#m1)"/>
+</svg>

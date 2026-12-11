@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="520" viewBox="0 0 1260 520" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="520" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">semantido 与 SLayer：两种“没有文件格式”的辐条</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">源头是代码（semantido）或源头就是 Ossie（SLayer）</text>
+<rect x="20" y="80" width="600" height="400" rx="14" fill="#f1ebfb" fill-opacity="0.55" stroke="#7b4fc9" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#3e2170">semantido：语义层写在 SQLAlchemy 模型的装饰器上</text>
+<rect x="40" y="120" width="260" height="120" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="151.8" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">models.py</text>
+<text xml:space="preserve" x="170.0" y="168.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">@semantic_table(...)</text>
+<text xml:space="preserve" x="170.0" y="184.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">class Order(Base): …</text>
+<text xml:space="preserve" x="170.0" y="200.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">concept= / &lt;col&gt;_concept</text>
+<text xml:space="preserve" x="170.0" y="216.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">CONCEPT_REGISTRY</text>
+<rect x="340" y="120" width="260" height="120" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="470.0" y="151.8" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">semantido-to-ossie</text>
+<text xml:space="preserve" x="470.0" y="168.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">import 模块</text>
+<text xml:space="preserve" x="470.0" y="184.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">sync_semantic_layer()</text>
+<text xml:space="preserve" x="470.0" y="200.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">→ apache-ossie 类型化对象</text>
+<text xml:space="preserve" x="470.0" y="216.6" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">→ Ossie YAML</text>
+<line x1="300.0" y1="180.0" x2="340.0" y2="180.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="280" width="560" height="170" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="320.0" y="328.7" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">ossie-to-semantido：反方向是“代码生成”</text>
+<text xml:space="preserve" x="320.0" y="344.9" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Ossie YAML → generated_model_&lt;name&gt;.py</text>
+<text xml:space="preserve" x="320.0" y="361.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（带 @semantic_table 装饰的模型 + build_registry() 函数）</text>
+<text xml:space="preserve" x="320.0" y="377.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="320.0" y="393.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">概念注册表（定义、关系、外部映射、粒度）</text>
+<text xml:space="preserve" x="320.0" y="409.7" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">作为模型级扩展随 Ossie 往返</text>
+<rect x="660" y="80" width="580" height="400" rx="14" fill="#e3f6f6" fill-opacity="0.55" stroke="#1f9a9a" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="674.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#0d4d4d">SLayer：原生格式就是 Ossie</text>
+<rect x="680" y="120" width="540" height="110" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="950.0" y="154.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">slayer/ 目录里没有 src</text>
+<text xml:space="preserve" x="950.0" y="171.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">pyproject.toml：motley-slayer==2.0.0</text>
+<text xml:space="preserve" x="950.0" y="187.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">命令：slayer ossie-roundtrip in.yaml out.yaml</text>
+<text xml:space="preserve" x="950.0" y="203.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">（导入到临时 SLayer 存储再导出，不碰用户的存储）</text>
+<rect x="680" y="250" width="540" height="200" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="950.0" y="289.4" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">interop 里的登记</text>
+<text xml:space="preserve" x="950.0" y="305.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">native_format: ossie</text>
+<text xml:space="preserve" x="950.0" y="321.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">import 与 export 都是同一个往返命令</text>
+<text xml:space="preserve" x="950.0" y="338.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="950.0" y="354.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">测试：TPC-DS 与 Flights 往返后，</text>
+<text xml:space="preserve" x="950.0" y="370.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">每个 dataset / field / metric / relationship</text>
+<text xml:space="preserve" x="950.0" y="386.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">都以同名回来</text>
+<text xml:space="preserve" x="950.0" y="402.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="950.0" y="419.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">→ “登记而不实现”：让第三方的原生支持也进入矩阵</text>
+</svg>

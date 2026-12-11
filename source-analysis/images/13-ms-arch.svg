@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Microsoft 转换器的模块架构</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">两条方向 + 两个窄翻译器 + 三种容器格式 + 一个可选的真引擎校验</text>
+<rect x="20" y="90" width="230" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="135.0" y="133.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">输入：Ossie YAML</text>
+<text xml:space="preserve" x="135.0" y="149.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（也接受 Snowflake</text>
+<text xml:space="preserve" x="135.0" y="165.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Semantic View 0.1.1 数组）</text>
+<rect x="20" y="400" width="230" height="130" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="135.0" y="444.9" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">输入：Power BI</text>
+<text xml:space="preserve" x="135.0" y="461.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">model.bim（TMSL JSON）</text>
+<text xml:space="preserve" x="135.0" y="477.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">PBIP 文件夹</text>
+<text xml:space="preserve" x="135.0" y="493.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">（*.SemanticModel）</text>
+<rect x="330" y="90" width="300" height="110" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="124.9" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">ossie_to_semantic_model.py</text>
+<text xml:space="preserve" x="480.0" y="141.1" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">1352 行</text>
+<text xml:space="preserve" x="480.0" y="157.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">数据集 → 表 · 字段 → 列</text>
+<text xml:space="preserve" x="480.0" y="173.5" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">指标 → measure · 关系 → relationship</text>
+<rect x="330" y="400" width="300" height="130" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="436.8" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">semantic_model_to_ossie.py</text>
+<text xml:space="preserve" x="480.0" y="453.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">1146 行</text>
+<text xml:space="preserve" x="480.0" y="469.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">表 / 列 / measure / 关系 → Ossie</text>
+<text xml:space="preserve" x="480.0" y="485.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">未建模的 TMSL 属性 → POWER_BI 扩展</text>
+<text xml:space="preserve" x="480.0" y="501.6" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">（deny-list 式保留）</text>
+<rect x="700" y="90" width="250" height="110" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="825.0" y="124.9" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">_sql_to_dax.py（272）</text>
+<text xml:space="preserve" x="825.0" y="141.1" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">“刻意狭窄”的 SQL→DAX</text>
+<text xml:space="preserve" x="825.0" y="157.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">单聚合 · 比值 DIVIDE</text>
+<text xml:space="preserve" x="825.0" y="173.5" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">字符串拼接 &amp;</text>
+<rect x="700" y="400" width="250" height="130" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="825.0" y="436.8" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">--translate-dax（可选）</text>
+<text xml:space="preserve" x="825.0" y="453.0" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">_dax_parser.py（369）</text>
+<text xml:space="preserve" x="825.0" y="469.2" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">_dax_catalog.py（518）</text>
+<text xml:space="preserve" x="825.0" y="485.4" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">_dax_to_sql.py（1548）</text>
+<text xml:space="preserve" x="825.0" y="501.6" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">只做精确翻译</text>
+<rect x="1020" y="60" width="220" height="60" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1130.0" y="86.4" text-anchor="middle" font-size="12" font-weight="700" fill="#0d4d4d">tom.py（261）</text>
+<text xml:space="preserve" x="1130.0" y="101.3" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">TMSL / TMDL 对象模型 + 离线结构校验</text>
+<rect x="1020" y="150" width="220" height="150" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1130.0" y="191.7" text-anchor="middle" font-size="12" font-weight="700" fill="#7a1d1d">engine.py（570，可选）</text>
+<text xml:space="preserve" x="1130.0" y="206.6" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">validate_with_engine：</text>
+<text xml:space="preserve" x="1130.0" y="221.4" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">① 分区改写为样例 M 字面量</text>
+<text xml:space="preserve" x="1130.0" y="236.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">② 发布到 Fabric 工作区</text>
+<text xml:space="preserve" x="1130.0" y="251.1" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">③ 刷新 = 真正编译 DAX</text>
+<text xml:space="preserve" x="1130.0" y="266.0" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">④ 逐个求值 measure ⑤ 删除</text>
+<rect x="1020" y="320" width="220" height="60" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1130.0" y="346.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">pbip_export.py（171）</text>
+<text xml:space="preserve" x="1130.0" y="362.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">写 PBIP 文件夹</text>
+<rect x="20" y="250" width="230" height="70" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="135.0" y="281.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">pbip.py（215）</text>
+<text xml:space="preserve" x="135.0" y="297.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">读 PBIP 文件夹 → TMSL</text>
+<line x1="250.0" y1="145.0" x2="330.0" y2="145.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="630.0" y1="145.0" x2="700.0" y2="145.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="642.0" y="127.6" width="46.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="665.0" y="139.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">表达式</text>
+<line x1="950.0" y1="115.0" x2="1020.0" y2="90.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="950.0" y1="190.0" x2="1020.0" y2="330.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="1130.0" y1="120.0" x2="1130.0" y2="150.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="250.0" y1="465.0" x2="330.0" y2="465.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="630.0" y1="465.0" x2="700.0" y2="465.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="647.8" y="447.6" width="34.5" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="665.0" y="459.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">DAX</text>
+<line x1="135.0" y1="320.0" x2="135.0" y2="400.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="330" y="240" width="600" height="120" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="279.9" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">共享：_common.py · _report.py · cli.py</text>
+<text xml:space="preserve" x="630.0" y="296.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">CLI：ossie-microsoft import | export  [--strict] [--report r.json] [--pbip] [--translate-dax] [--source-bindings]</text>
+<text xml:space="preserve" x="630.0" y="312.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">数据类型：Decimal → decimal（定点 4 位小数，记警告）；只有 dateTime 一种时间类型</text>
+<text xml:space="preserve" x="630.0" y="328.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">--source-bindings：为 Snowflake Import 模式生成真实的 M 分区</text>
+<path d="M 20 560 L 1226 560 L 1240 574 L 1240 620 L 20 620 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="586.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">“损失”的报告方式：Python UserWarning 指明对象与原因（调用方可用 warnings.catch_warnings + simplefilter(&quot;error&quot;) 升级为异常），</text>
+<text xml:space="preserve" x="32.0" y="602.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">--report 再把同一批事件写成 JSON：{kind, status, reason}，例如 status = unsupported_vendor 表示他厂商扩展被丢弃</text>
+</svg>

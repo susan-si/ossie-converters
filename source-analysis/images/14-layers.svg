@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="540" viewBox="0 0 1260 540" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="540" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">谁触达了哪一层：本体族与目录类转换器的“层覆盖”</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">L1 语义模型 · L4 本体 · 映射文档；✓ 读写，→ 只写，← 只读，— 不涉及</text>
+<rect x="20" y="84" width="1220" height="38" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">转换器</text>
+<text xml:space="preserve" x="208.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">L1 数据集/字段</text>
+<text xml:space="preserve" x="378.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">L1 关系</text>
+<text xml:space="preserve" x="548.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">L1 指标</text>
+<text xml:space="preserve" x="738.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">L4 概念/关系</text>
+<text xml:space="preserve" x="898.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">derived_by / requires</text>
+<text xml:space="preserve" x="1098.0" y="107.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">映射文档</text>
+<rect x="20" y="122" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">palantir</text>
+<text xml:space="preserve" x="208.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←（内嵌）</text>
+<text xml:space="preserve" x="378.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="548.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←</text>
+<text xml:space="preserve" x="898.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="145.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←（内嵌）</text>
+<rect x="20" y="160" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">relationalai</text>
+<text xml:space="preserve" x="208.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→（Table）</text>
+<text xml:space="preserve" x="378.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="548.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→</text>
+<text xml:space="preserve" x="898.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→（编译为规则）</text>
+<text xml:space="preserve" x="1098.0" y="183.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→（define）</text>
+<rect x="20" y="198" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">owl / rdfs / linkml</text>
+<text xml:space="preserve" x="208.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="378.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="548.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="898.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">丢弃</text>
+<text xml:space="preserve" x="1098.0" y="221.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">丢弃</text>
+<rect x="20" y="236" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">shacl</text>
+<text xml:space="preserve" x="208.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="378.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="548.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">→</text>
+<text xml:space="preserve" x="898.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">丢弃（requires 部分进基数）</text>
+<text xml:space="preserve" x="1098.0" y="259.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">丢弃</text>
+<rect x="20" y="274" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">nvidia</text>
+<text xml:space="preserve" x="208.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="378.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="548.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓（custom analysis）</text>
+<text xml:space="preserve" x="738.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←（生成）</text>
+<text xml:space="preserve" x="898.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="297.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←（生成）</text>
+<rect x="20" y="312" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">celonis</text>
+<text xml:space="preserve" x="208.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="378.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="548.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="898.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="335.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<rect x="20" y="350" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">atlan</text>
+<text xml:space="preserve" x="208.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="378.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓（仅声明的 M:1）</text>
+<text xml:space="preserve" x="548.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓</text>
+<text xml:space="preserve" x="738.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="898.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="373.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<rect x="20" y="388" width="1220" height="38" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ataccama</text>
+<text xml:space="preserve" x="208.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←</text>
+<text xml:space="preserve" x="378.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">←（外键）</text>
+<text xml:space="preserve" x="548.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="738.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="898.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="411.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<rect x="20" y="426" width="1220" height="38" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">polaris</text>
+<text xml:space="preserve" x="208.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">✓（表/列）</text>
+<text xml:space="preserve" x="378.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">警告丢弃</text>
+<text xml:space="preserve" x="548.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">警告丢弃</text>
+<text xml:space="preserve" x="738.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="898.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<text xml:space="preserve" x="1098.0" y="449.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">—</text>
+<rect x="20" y="84" width="1220" height="380" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 476 L 1226 476 L 1240 490 L 1240 522 L 20 522 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="503.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">读法：本体族的价值在 L4 与映射（把“表”翻译成“业务事实”）；目录类的价值在 L1 的物理形状与治理元数据（质量分、术语、注册表 id）。</text>
+</svg>

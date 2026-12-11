@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">文档回归：用独立断言锁定“最容易丢”的四类信息</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">document_regressions：输入先过校验器与断言 → 导出 → 检查原生内容 → 回读 → 校验 → 再断言</text>
+<rect x="20" y="90" width="180" height="84" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="110.0" y="136.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">dialect（3）</text>
+<rect x="210" y="90" width="1030" height="84" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="725.0" y="120.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">DATABRICKS-only / SNOWFLAKE-only / OSSIE_SQL_2026-only</text>
+<text xml:space="preserve" x="725.0" y="136.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">每个表达式只有声明的方言；字段、计算表达式、指标都要幸存</text>
+<text xml:space="preserve" x="725.0" y="152.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">目标：cube databricks dbt omni sigma（OSSIE_SQL_2026-only 另加 thoughtspot）</text>
+<rect x="20" y="186" width="180" height="84" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="110.0" y="232.9" text-anchor="middle" font-size="15" font-weight="700" fill="#145a32">portable-sql（2）</text>
+<rect x="210" y="186" width="1030" height="84" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="725.0" y="216.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">只有 sql / sql 与冲突的 OSSIE_SQL_2026 条目</text>
+<text xml:space="preserve" x="725.0" y="232.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">以权威 sql 为准；模型级指标必须在 SQL 中写明数据集</text>
+<text xml:space="preserve" x="725.0" y="248.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">目标：bigquery（直接解析 LookML）cube databricks dbt honeydew omni sigma</text>
+<rect x="20" y="282" width="180" height="84" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="110.0" y="328.9" text-anchor="middle" font-size="15" font-weight="700" fill="#3e2170">keys（4）</text>
+<rect x="210" y="282" width="1030" height="84" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="725.0" y="312.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">单键 / 复合主键 / 复合唯一键 / 事实-维度连接键</text>
+<text xml:space="preserve" x="725.0" y="328.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">主键与唯一键的角色必须完全保留；拆分复合键 = 失败</text>
+<text xml:space="preserve" x="725.0" y="344.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">目标：cube databricks dbt</text>
+<rect x="20" y="378" width="180" height="84" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="110.0" y="424.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">sources（3）</text>
+<rect x="210" y="378" width="1030" height="84" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="725.0" y="408.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">两段 / 三段 / 含点号的带引号标识符</text>
+<text xml:space="preserve" x="725.0" y="424.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">解析后的标识符各段一致；dbt 的 catalog/schema/alias 逐槽检查</text>
+<text xml:space="preserve" x="725.0" y="440.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">目标：cube databricks dbt</text>
+<text xml:space="preserve" x="20.0" y="488.0" text-anchor="start" font-size="14" font-weight="700" fill="#2d3340">实测发现（source-quoted-parts → dbt）：重新拼出来的字符串一样，但槽位切错了</text>
+<rect x="20" y="500" width="1220" height="30" fill="#d64545" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="519.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">断言路径</text>
+<text xml:space="preserve" x="448.0" y="519.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">期望</text>
+<text xml:space="preserve" x="678.0" y="519.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">实际</text>
+<rect x="20" y="530" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="549.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">semantic_models.orders.node_relation.database</text>
+<text xml:space="preserve" x="448.0" y="549.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">analytics.prod</text>
+<text xml:space="preserve" x="678.0" y="549.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">`analytics  （Error tokenizing &#x27;`analytic&#x27;）</text>
+<rect x="20" y="560" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">semantic_models.orders.node_relation.schema_name</text>
+<text xml:space="preserve" x="448.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">sales.area</text>
+<text xml:space="preserve" x="678.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">prod`  （Error tokenizing &#x27;prod&#x27;）</text>
+<rect x="20" y="590" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">semantic_models.orders.node_relation.alias</text>
+<text xml:space="preserve" x="448.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Orders</text>
+<text xml:space="preserve" x="678.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">`sales.area`.`Orders`  （槽位不是一个标识符）</text>
+<rect x="20" y="500" width="1220" height="120" fill="none" stroke="#d64545" stroke-width="1.4" rx="2"/>
+</svg>

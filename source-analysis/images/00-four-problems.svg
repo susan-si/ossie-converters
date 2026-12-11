@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="330" viewBox="0 0 1120 330" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1120" height="330" fill="#ffffff"/>
+<text x="560.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">语义层碎片化带来的四个问题</text>
+<text x="560.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">docs/index.md 中列出的四个问题与 Ossie 的对应答案</text>
+<rect x="30" y="100" width="245" height="90" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="152.5" y="132.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7a1d1d">指标漂移</text>
+<text xml:space="preserve" x="152.5" y="149.6" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">Metric Drift</text>
+<text xml:space="preserve" x="152.5" y="167.1" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">同一 KPI 在各工具里公式不同</text>
+<line x1="152.0" y1="192.0" x2="152.0" y2="228.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="232" width="225" height="60" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="152.5" y="257.8" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">Ossie 的答案</text>
+<text xml:space="preserve" x="152.5" y="275.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">可移植表达式 + 查询语义</text>
+<rect x="298" y="100" width="245" height="90" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="420.5" y="132.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">手工翻译</text>
+<text xml:space="preserve" x="420.5" y="149.6" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">Manual Translation</text>
+<text xml:space="preserve" x="420.5" y="167.1" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">迁移时逐个手写 DAX/LookML</text>
+<line x1="420.0" y1="192.0" x2="420.0" y2="228.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="308" y="232" width="225" height="60" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="420.5" y="257.8" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">Ossie 的答案</text>
+<text xml:space="preserve" x="420.5" y="275.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">标准交换格式 + 转换器</text>
+<rect x="566" y="100" width="245" height="90" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="688.5" y="132.0" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">AI 幻觉</text>
+<text xml:space="preserve" x="688.5" y="149.6" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">AI Hallucination</text>
+<text xml:space="preserve" x="688.5" y="167.1" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">Agent 拿到冲突/残缺的定义</text>
+<line x1="688.0" y1="192.0" x2="688.0" y2="228.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="576" y="232" width="225" height="60" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="688.5" y="257.8" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">Ossie 的答案</text>
+<text xml:space="preserve" x="688.5" y="275.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">ai_context + 统一定义</text>
+<rect x="834" y="100" width="245" height="90" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="956.5" y="132.0" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">集成债</text>
+<text xml:space="preserve" x="956.5" y="149.6" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">Integration Debt</text>
+<text xml:space="preserve" x="956.5" y="167.1" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">N×(N−1) 个点对点适配器</text>
+<line x1="956.0" y1="192.0" x2="956.0" y2="228.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="844" y="232" width="225" height="60" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="956.5" y="257.8" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">Ossie 的答案</text>
+<text xml:space="preserve" x="956.5" y="275.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">星型：2N 个转换器</text>
+</svg>

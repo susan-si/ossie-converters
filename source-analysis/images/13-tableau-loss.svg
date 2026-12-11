@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Tableau：63 种损失 kind，按“信息去哪了”分成 4 类</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">losses.py 的 CATALOG 为每个 kind 固定 category、默认 severity 与 remedy；--strict 在 error 时失败，--strict-kinds 可按 kind 精确指定</text>
+<rect x="20" y="90" width="290" height="150" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="165.0" y="136.8" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">preserved（12）</text>
+<text xml:space="preserve" x="165.0" y="153.0" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">stash 后由 to-tds 原样写回，往返无损</text>
+<text xml:space="preserve" x="165.0" y="169.2" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32"></text>
+<text xml:space="preserve" x="165.0" y="185.4" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">group · set · hierarchy</text>
+<text xml:space="preserve" x="165.0" y="201.6" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">parameters · initial_sql</text>
+<rect x="327" y="90" width="290" height="150" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="472.0" y="136.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">parked（14）</text>
+<text xml:space="preserve" x="472.0" y="153.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">停放在 TABLEAU 扩展，可还原但 Ossie 不可用</text>
+<text xml:space="preserve" x="472.0" y="169.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d"></text>
+<text xml:space="preserve" x="472.0" y="185.4" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">lod · table_calc · rawsql</text>
+<text xml:space="preserve" x="472.0" y="201.6" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">parameter_ref · folder</text>
+<rect x="634" y="90" width="290" height="150" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="779.0" y="136.8" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">approximated（25）</text>
+<text xml:space="preserve" x="779.0" y="153.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">转成“接近但不完全相同”的东西</text>
+<text xml:space="preserve" x="779.0" y="169.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300"></text>
+<text xml:space="preserve" x="779.0" y="185.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">lod_translated · bin · union</text>
+<text xml:space="preserve" x="779.0" y="201.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">datatype_defaulted</text>
+<rect x="941" y="90" width="290" height="150" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1086.0" y="136.8" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">dropped（12）</text>
+<text xml:space="preserve" x="1086.0" y="153.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">不转换，只留下损失记录</text>
+<text xml:space="preserve" x="1086.0" y="169.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d"></text>
+<text xml:space="preserve" x="1086.0" y="185.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">row_level_security · blend</text>
+<text xml:space="preserve" x="1086.0" y="201.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">dataset_metric · untranslatable_expression</text>
+<rect x="20" y="266" width="1220" height="32" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="286.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">严重度</text>
+<text xml:space="preserve" x="208.0" y="286.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">数量</text>
+<text xml:space="preserve" x="368.0" y="286.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">含义（模块文档字符串）</text>
+<rect x="20" y="298" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="318.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">info</text>
+<text xml:space="preserve" x="208.0" y="318.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">22</text>
+<text xml:space="preserve" x="368.0" y="318.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">无害的记账信息</text>
+<rect x="20" y="330" width="1220" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="350.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">warning</text>
+<text xml:space="preserve" x="208.0" y="350.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">34</text>
+<text xml:space="preserve" x="368.0" y="350.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">信息丢失或被改变</text>
+<rect x="20" y="362" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="382.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">error</text>
+<text xml:space="preserve" x="208.0" y="382.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">7</text>
+<text xml:space="preserve" x="368.0" y="382.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">输出缺少消费者很可能需要的内容（--strict 因此失败）</text>
+<rect x="20" y="266" width="1220" height="128" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<rect x="20" y="410" width="590" height="140" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="315.0" y="451.8" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">每条损失记录（*.loss.json）</text>
+<text xml:space="preserve" x="315.0" y="468.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">{kind, name, detail, category, severity, remedy, stashed}</text>
+<text xml:space="preserve" x="315.0" y="484.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">remedy 是给人的“下一步怎么办”，例如：</text>
+<text xml:space="preserve" x="315.0" y="500.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">“Provide a TABLEAU-dialect expression or</text>
+<text xml:space="preserve" x="315.0" y="516.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"> simplify the SQL expression.”</text>
+<rect x="650" y="410" width="590" height="140" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="945.0" y="451.8" text-anchor="middle" font-size="13" font-weight="700" fill="#5c4b00">实测：to-tds TPC-DS（Snowflake）→ losses=6，退出码 0</text>
+<text xml:space="preserve" x="945.0" y="468.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">dataset_metric × 1：total_quantity（数据集级、非 COUNT(*)）</text>
+<text xml:space="preserve" x="945.0" y="484.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">untranslatable_expression × 3：三个窗口指标</text>
+<text xml:space="preserve" x="945.0" y="500.4" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">datatype_defaulted × 2：d_quarter_name / d_moy</text>
+<text xml:space="preserve" x="945.0" y="516.6" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">（未加 --strict，所以 error 级损失不改变退出码）</text>
+<path d="M 20 570 L 1226 570 L 1240 584 L 1240 620 L 20 620 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="591.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">stash 带“见证”（witness）：模型被改过后 stash 不再匹配 → 忽略 stash、使用当前值，并记 stash_stale；</text>
+<text xml:space="preserve" x="32.0" y="607.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">RAWSQL 默认 parked；仅当它只引用单数据集可解析列且不含聚合时，才把内层 SQL 作为仓库表达式（rawsql_translated，approximated）</text>
+</svg>

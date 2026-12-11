@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="720" viewBox="0 0 1260 720" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="720" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">validate_ontology 与 validate_mapping 的检查清单</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">用 --schema ontology/ontology.json 或 --schema ontology/mapping.json 调用</text>
+<rect x="20" y="80" width="1220" height="30" fill="#7b4fc9" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="99.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">validate_ontology 诊断</text>
+<text xml:space="preserve" x="448.0" y="99.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">触发条件</text>
+<rect x="20" y="110" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="129.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Prefix &#x27;p&#x27; has an invalid IRI value</text>
+<text xml:space="preserve" x="448.0" y="129.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">prefixes 的值不是“scheme: 开头且无空白”的绝对 IRI</text>
+<rect x="20" y="140" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="159.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Unique] Duplicate concept / relationship</text>
+<text xml:space="preserve" x="448.0" y="159.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">概念名重复；同一概念下关系名重复</text>
+<rect x="20" y="170" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="189.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Built-in concept &#x27;X&#x27; is A, not B</text>
+<text xml:space="preserve" x="448.0" y="189.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">重新声明内置概念却改了类型</text>
+<rect x="20" y="200" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="219.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] … extends unknown concept</text>
+<text xml:space="preserve" x="448.0" y="219.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">超类型未声明且非内置</text>
+<rect x="20" y="230" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Entity type … cannot extend value type</text>
+<text xml:space="preserve" x="448.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">实体只能扩展实体；值类型只能扩展值类型</text>
+<rect x="20" y="260" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="279.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Value type … does not extend a built-in</text>
+<text xml:space="preserve" x="448.0" y="279.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">值类型层级的顶端不是内置值类型（只在顶端报一次）</text>
+<rect x="20" y="290" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] … identify_by references unknown relationship</text>
+<text xml:space="preserve" x="448.0" y="309.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">含沿 extends 继承来的关系</text>
+<rect x="20" y="320" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="339.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] … iri uses undeclared prefix</text>
+<text xml:space="preserve" x="448.0" y="339.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">QName 前缀未声明（http://、urn:x:y、已知 scheme 视为完整 IRI）</text>
+<rect x="20" y="350" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="369.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Arity] … ManyToOne / OneToOne</text>
+<text xml:space="preserve" x="448.0" y="369.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">多重性与元数不符</text>
+<rect x="20" y="380" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="399.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Concept &#x27;X&#x27; extends itself: X -&gt; Y -&gt; X</text>
+<text xml:space="preserve" x="448.0" y="399.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">find_extends_cycles：迭代 DFS，每个环报一次</text>
+<rect x="20" y="410" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="429.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">（嵌入模型）ontology_mappings -&gt; i -&gt; semantic_model: …</text>
+<text xml:space="preserve" x="448.0" y="429.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">已弃用的嵌入模型也跑 12 项核心检查，诊断加路径前缀</text>
+<rect x="20" y="80" width="1220" height="360" fill="none" stroke="#7b4fc9" stroke-width="1.4" rx="2"/>
+<rect x="20" y="470" width="1220" height="30" fill="#e08a1e" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="489.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">validate_mapping 诊断</text>
+<text xml:space="preserve" x="448.0" y="489.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">触发条件</text>
+<rect x="20" y="500" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="519.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] Warning: … has no iri / not a path</text>
+<text xml:space="preserve" x="448.0" y="519.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">引用无法跟随（交给 catalog）：跳过该半边检查</text>
+<rect x="20" y="530" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="549.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">schema_checked_document</text>
+<text xml:space="preserve" x="448.0" y="549.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">被引用文档本身 schema 不通过 → 该半边检查关闭</text>
+<rect x="20" y="560" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">concept &#x27;X&#x27; is not declared in the ontology</text>
+<text xml:space="preserve" x="448.0" y="579.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">映射中任何 concept 字段</text>
+<rect x="20" y="590" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">expression names &#x27;D.f&#x27; but … declares no …</text>
+<text xml:space="preserve" x="448.0" y="609.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">sqlglot 提取 dataset.field，按表达式语言的标识符规则比较</text>
+<rect x="20" y="620" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="639.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">relationship … is not declared on concept …</text>
+<text xml:space="preserve" x="448.0" y="639.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">含 Concept.name 形式与沿 extends 查找</text>
+<rect x="20" y="650" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="669.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">entity &#x27;X&#x27; has no simple identifier …</text>
+<text xml:space="preserve" x="448.0" y="669.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">只写 expression 但该实体需要 referent_mappings</text>
+<rect x="20" y="680" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="699.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">link 层级 ≠ 关系元数</text>
+<text xml:space="preserve" x="448.0" y="699.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">节点在 link_mappings 树中的层级必须等于其关系的元数</text>
+<rect x="20" y="470" width="1220" height="240" fill="none" stroke="#e08a1e" stroke-width="1.4" rx="2"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">写一个新转换器：从提案到长期维护</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">左列是 ossie 仓库里要做的事，右侧是 ossie-converters 仓库里要做的事</text>
+<rect x="20" y="80" width="300" height="560" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="102.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">ossie（规范仓库）</text>
+<rect x="40" y="120" width="260" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="163.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">① 登记厂商 token</text>
+<text xml:space="preserve" x="170.0" y="179.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">extensions/vendors.md</text>
+<text xml:space="preserve" x="170.0" y="195.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（大写、按字母序）</text>
+<rect x="40" y="250" width="260" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="293.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">② 需要自有方言时</text>
+<text xml:space="preserve" x="170.0" y="309.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">登记 nonportable_dialects</text>
+<text xml:space="preserve" x="170.0" y="325.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">如 THOUGHTSPOT（ossie#351）</text>
+<rect x="40" y="380" width="260" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="423.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">③ 可选：vendor 校验插件</text>
+<text xml:space="preserve" x="170.0" y="439.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">validate.py --vendor X</text>
+<text xml:space="preserve" x="170.0" y="455.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（entry point）</text>
+<rect x="40" y="510" width="260" height="110" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="553.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">④ 规范变化时</text>
+<text xml:space="preserve" x="170.0" y="569.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">converters 的子模块 pin</text>
+<text xml:space="preserve" x="170.0" y="585.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">随后 bump</text>
+<rect x="360" y="80" width="420" height="120" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="114.1" text-anchor="middle" font-size="12" font-weight="700" fill="#2d3340">⑤ 脚手架</text>
+<text xml:space="preserve" x="570.0" y="129.0" text-anchor="middle" font-size="11" font-weight="400" fill="#2d3340">&lt;name&gt;/pyproject.toml</text>
+<text xml:space="preserve" x="570.0" y="143.8" text-anchor="middle" font-size="11" font-weight="400" fill="#2d3340">apache-ossie = { path = &quot;../ossie/python&quot; }</text>
+<text xml:space="preserve" x="570.0" y="158.7" text-anchor="middle" font-size="11" font-weight="400" fill="#2d3340">src/ossie_&lt;name&gt;/  cli.py  tests/</text>
+<text xml:space="preserve" x="570.0" y="173.6" text-anchor="middle" font-size="11" font-weight="400" fill="#2d3340">README：方向、映射表、覆盖矩阵</text>
+<rect x="360" y="230" width="420" height="120" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="264.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">⑥ 读 Ossie（导出）</text>
+<text xml:space="preserve" x="570.0" y="279.0" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">版本守门：拒绝 semantic_model 包装、未知版本</text>
+<text xml:space="preserve" x="570.0" y="293.9" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">方言优先级：自有方言 &gt; sql &gt; ANSI_SQL &gt; OSSIE_SQL_2026</text>
+<text xml:space="preserve" x="570.0" y="308.7" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">被取代的条目不当回退</text>
+<text xml:space="preserve" x="570.0" y="323.6" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">翻不了：报告，不猜</text>
+<rect x="360" y="380" width="420" height="120" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="414.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7a4300">⑦ 写 Ossie（导入）</text>
+<text xml:space="preserve" x="570.0" y="429.0" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">只有“确定可移植”的形状才写 sql / ANSI_SQL</text>
+<text xml:space="preserve" x="570.0" y="443.9" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">其余写自有方言条目 + issue</text>
+<text xml:space="preserve" x="570.0" y="458.7" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">带不走的 → nonportable_extensions[VENDOR]</text>
+<text xml:space="preserve" x="570.0" y="473.6" text-anchor="middle" font-size="11" font-weight="400" fill="#7a4300">stash：白名单 + _v + 见证</text>
+<rect x="360" y="530" width="420" height="120" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="571.6" text-anchor="middle" font-size="12" font-weight="700" fill="#7a1d1d">⑧ 损失报告</text>
+<text xml:space="preserve" x="570.0" y="586.4" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">稳定的 code / kind + severity + remedy</text>
+<text xml:space="preserve" x="570.0" y="601.3" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">写到文件或 stderr，不混入输出</text>
+<text xml:space="preserve" x="570.0" y="616.1" text-anchor="middle" font-size="11" font-weight="400" fill="#7a1d1d">--strict：何时让退出码失败</text>
+<rect x="820" y="80" width="420" height="120" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1030.0" y="114.1" text-anchor="middle" font-size="12" font-weight="700" fill="#145a32">⑨ 测试</text>
+<text xml:space="preserve" x="1030.0" y="129.0" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">单元 + 往返 + 夹具快照</text>
+<text xml:space="preserve" x="1030.0" y="143.8" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">test_support/cli_encoding（LC_ALL=C）</text>
+<text xml:space="preserve" x="1030.0" y="158.7" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">性质测试（Hypothesis）可选</text>
+<text xml:space="preserve" x="1030.0" y="173.6" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">离线：网络守卫，假 provider</text>
+<rect x="820" y="230" width="420" height="120" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1030.0" y="264.2" text-anchor="middle" font-size="12" font-weight="700" fill="#145a32">⑩ CI 与“四处同步”</text>
+<text xml:space="preserve" x="1030.0" y="279.0" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">labeler.yml · dependabot.yml</text>
+<text xml:space="preserve" x="1030.0" y="293.9" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">converter-&lt;name&gt;-ci.yml（paths 含 ossie）</text>
+<text xml:space="preserve" x="1030.0" y="308.7" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">两个 issue 模板的下拉框</text>
+<text xml:space="preserve" x="1030.0" y="323.6" text-anchor="middle" font-size="11" font-weight="400" fill="#145a32">dev/check-issue-templates 检查</text>
+<rect x="820" y="380" width="420" height="120" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1030.0" y="421.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0d4d4d">⑪ interop</text>
+<text xml:space="preserve" x="1030.0" y="436.4" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">interop/manifest.yaml 登记命令</text>
+<text xml:space="preserve" x="1030.0" y="451.3" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">Tier A 验收 → Tier B 成对 → Tier C 原生门</text>
+<text xml:space="preserve" x="1030.0" y="466.1" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">看 LOSSY / FAIL 的原因</text>
+<rect x="820" y="530" width="420" height="120" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1030.0" y="571.6" text-anchor="middle" font-size="12" font-weight="700" fill="#0d4d4d">⑫ 长期维护</text>
+<text xml:space="preserve" x="1030.0" y="586.4" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">子模块 bump：读 ossie 变更史</text>
+<text xml:space="preserve" x="1030.0" y="601.3" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">#868 一类的变化：OSSIE_SQL_2026 → 不透明</text>
+<text xml:space="preserve" x="1030.0" y="616.1" text-anchor="middle" font-size="11" font-weight="400" fill="#0d4d4d">覆盖矩阵随实现更新</text>
+<line x1="570.0" y1="200.0" x2="570.0" y2="230.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="570.0" y1="350.0" x2="570.0" y2="380.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="570.0" y1="500.0" x2="570.0" y2="530.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="1030.0" y1="200.0" x2="1030.0" y2="230.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="1030.0" y1="350.0" x2="1030.0" y2="380.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="1030.0" y1="500.0" x2="1030.0" y2="530.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<path d="M 780.0 590.0 L 800.0 590.0 L 800.0 140.0 L 820.0 140.0" fill="none" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="300.0" y1="175.0" x2="360.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<line x1="300.0" y1="305.0" x2="360.0" y2="290.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<path d="M 20 656 L 1226 656 L 1240 670 L 1240 686 L 20 686 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="675.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">参考实现：snowflake（原型，第 10 篇）· thoughtspot（读序与目录，第 13 篇）· tableau（损失目录）· cube（双向无损 + 签名）</text>
+</svg>

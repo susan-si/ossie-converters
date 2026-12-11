@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#d64545"/></marker><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f9e5b"/></marker><marker id="m1s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2f9e5b"/></marker></defs>
+<rect x="0" y="0" width="1120" height="600" fill="#ffffff"/>
+<text x="560.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">点对点 vs 星型：为什么需要 Ossie</text>
+<text x="560.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">同样 6 个工具，转换器数量从 N×(N−1)=30 降到 2N=12</text>
+<rect x="20" y="90" width="520" height="470" rx="14" fill="#fdecec" fill-opacity="0.55" stroke="#d64545" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="112.0" text-anchor="start" font-size="15" font-weight="700" fill="#7a1d1d">没有 Ossie：两两之间写适配器</text>
+<line x1="280.0" y1="160.0" x2="418.6" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="160.0" x2="418.6" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="160.0" x2="280.0" y2="480.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="160.0" x2="141.4" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="160.0" x2="141.4" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="240.0" x2="418.6" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="240.0" x2="280.0" y2="480.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="240.0" x2="141.4" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="240.0" x2="141.4" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="400.0" x2="280.0" y2="480.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="400.0" x2="141.4" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="418.6" y1="400.0" x2="141.4" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="480.0" x2="141.4" y2="400.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="280.0" y1="480.0" x2="141.4" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<line x1="141.4" y1="400.0" x2="141.4" y2="240.0" stroke="#d64545" stroke-width="1.4" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<rect x="228.0" y="140.0" width="104" height="40" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="280.0" y="164.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">dbt</text>
+<rect x="366.56406460551017" y="220.0" width="104" height="40" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="418.6" y="244.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">Tableau</text>
+<rect x="366.5640646055102" y="380.0" width="104" height="40" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="418.6" y="404.9" text-anchor="middle" font-size="15" font-weight="700" fill="#5c4b00">Power BI</text>
+<rect x="228.0" y="460.0" width="104" height="40" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="280.0" y="484.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0d4d4d">Snowflake</text>
+<rect x="89.43593539448983" y="380.00000000000006" width="104" height="40" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="141.4" y="404.9" text-anchor="middle" font-size="15" font-weight="700" fill="#3e2170">Looker</text>
+<rect x="89.43593539448983" y="220.0" width="104" height="40" rx="10" fill="#fdeaf4" stroke="#c64b8c" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="141.4" y="244.9" text-anchor="middle" font-size="15" font-weight="700" fill="#6b1d47">AI Agent</text>
+<text xml:space="preserve" x="280.0" y="530.0" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">15 对 × 2 个方向 = 30 个转换器；加入第 7 个工具要再写 12 个</text>
+<rect x="580" y="90" width="520" height="470" rx="14" fill="#e7f6ec" fill-opacity="0.55" stroke="#2f9e5b" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="594.0" y="112.0" text-anchor="start" font-size="15" font-weight="700" fill="#145a32">有 Ossie：每家只写 import + export</text>
+<line x1="840.0" y1="180.0" x2="840.0" y2="258.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<line x1="961.2" y1="250.0" x2="893.7" y2="289.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<line x1="961.2" y1="390.0" x2="893.7" y2="351.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<line x1="840.0" y1="460.0" x2="840.0" y2="382.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<line x1="718.8" y1="390.0" x2="786.3" y2="351.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<line x1="718.8" y1="250.0" x2="786.3" y2="289.0" stroke="#2f9e5b" stroke-width="2" marker-end="url(#m1)" marker-start="url(#m1s)"/>
+<circle cx="840" cy="320" r="60" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="840.0" y="314.8" text-anchor="middle" font-size="16" font-weight="400" fill="#145a32">Ossie</text>
+<text xml:space="preserve" x="840.0" y="336.4" text-anchor="middle" font-size="16" font-weight="400" fill="#145a32">语义模型</text>
+<rect x="788.0" y="130.0" width="104" height="40" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="840.0" y="154.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">dbt</text>
+<rect x="935.2243186433545" y="215.0" width="104" height="40" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="987.2" y="239.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">Tableau</text>
+<rect x="935.2243186433545" y="385.0" width="104" height="40" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="987.2" y="409.9" text-anchor="middle" font-size="15" font-weight="700" fill="#5c4b00">Power BI</text>
+<rect x="788.0" y="470.0" width="104" height="40" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="840.0" y="494.9" text-anchor="middle" font-size="15" font-weight="700" fill="#0d4d4d">Snowflake</text>
+<rect x="640.7756813566455" y="385.00000000000006" width="104" height="40" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="692.8" y="409.9" text-anchor="middle" font-size="15" font-weight="700" fill="#3e2170">Looker</text>
+<rect x="640.7756813566455" y="215.0" width="104" height="40" rx="10" fill="#fdeaf4" stroke="#c64b8c" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="692.8" y="239.9" text-anchor="middle" font-size="15" font-weight="700" fill="#6b1d47">AI Agent</text>
+<text xml:space="preserve" x="840.0" y="530.0" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">6 × 2 = 12 个转换器；加入第 7 个工具只写 2 个</text>
+</svg>

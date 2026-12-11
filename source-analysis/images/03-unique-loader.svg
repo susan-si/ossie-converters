@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="430" viewBox="0 0 1260 430" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="430" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">UniqueKeyLoader：重复键检查与 YAML 合并优先级修复</text>
+<rect x="20" y="80" width="380" height="170" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="34.0" y="128.7" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">重复键（PyYAML 默认：后者覆盖）</text>
+<text xml:space="preserve" x="34.0" y="144.9" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">fields:</text>
+<text xml:space="preserve" x="34.0" y="161.1" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - name: amount</text>
+<text xml:space="preserve" x="34.0" y="177.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    expression: {sql: amount}</text>
+<text xml:space="preserve" x="34.0" y="193.5" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    expression: {sql: amount - tax}</text>
+<text xml:space="preserve" x="34.0" y="209.7" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">→ ConstructorError: found duplicate key</text>
+<rect x="440" y="80" width="380" height="170" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="454.0" y="128.7" text-anchor="start" font-size="13" font-weight="700" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">合并覆盖（允许）</text>
+<text xml:space="preserve" x="454.0" y="144.9" text-anchor="start" font-size="12" font-weight="400" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">base: &amp;b {datatype: Decimal, label: x}</text>
+<text xml:space="preserve" x="454.0" y="161.1" text-anchor="start" font-size="12" font-weight="400" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">field:</text>
+<text xml:space="preserve" x="454.0" y="177.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  &lt;&lt;: *b</text>
+<text xml:space="preserve" x="454.0" y="193.5" text-anchor="start" font-size="12" font-weight="400" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  label: y        # 显式覆盖合并值</text>
+<text xml:space="preserve" x="454.0" y="209.7" text-anchor="start" font-size="12" font-weight="400" fill="#145a32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">→ {datatype: Decimal, label: y}</text>
+<rect x="860" y="80" width="380" height="170" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="874.0" y="128.7" text-anchor="start" font-size="13" font-weight="700" fill="#7a4300">序列合并优先级（修复回归）</text>
+<text xml:space="preserve" x="874.0" y="144.9" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">&lt;&lt;: [*first, *second]</text>
+<text xml:space="preserve" x="874.0" y="161.1" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">YAML 1.1：first 优先</text>
+<text xml:space="preserve" x="874.0" y="177.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">PyYAML 6.0.4 去掉了 reverse()</text>
+<text xml:space="preserve" x="874.0" y="193.5" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">→ SDK 覆写 flatten_mapping 反转来源</text>
+<text xml:space="preserve" x="874.0" y="209.7" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300">并从右去重相同 key 节点</text>
+<rect x="20" y="290" width="1220" height="110" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="332.0" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">实现顺序：construct_document() 先调用 _check_unique_keys(node) —— 在 SafeLoader 展开合并（会就地修改共享别名节点）之前检查原始映射；</text>
+<text xml:space="preserve" x="630.0" y="349.6" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">合并键 &lt;&lt; 只递归检查其来源；&#x27;=&#x27; 值键按字符串读取但不改共享节点的 tag；集合型键直接报 unhashable；</text>
+<text xml:space="preserve" x="630.0" y="367.1" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">JSON 侧 unique_json_object 作为 object_pairs_hook，同样拒绝重复键（标准库 json 默认后者覆盖）。</text>
+</svg>

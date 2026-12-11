@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="540" viewBox="0 0 1260 540" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="540" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">环境搭建：三层工具，按需安装</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">离线即可跑通绝大多数内容；只有少数“真产品校验”需要账号或服务</text>
+<rect x="20" y="90" width="390" height="230" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="215.0" y="160.6" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">第 1 层：必须</text>
+<text xml:space="preserve" x="215.0" y="176.8" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">git（含子模块）</text>
+<text xml:space="preserve" x="215.0" y="193.0" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">uv（版本见 python/pyproject.toml）</text>
+<text xml:space="preserve" x="215.0" y="209.2" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">Python 3.11–3.14</text>
+<text xml:space="preserve" x="215.0" y="225.4" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32"></text>
+<text xml:space="preserve" x="215.0" y="241.6" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">git clone --recurse-submodules …/ossie-converters</text>
+<text xml:space="preserve" x="215.0" y="257.8" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">或：git submodule update --init ossie</text>
+<rect x="435" y="90" width="390" height="230" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="160.6" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">第 2 层：按转换器</text>
+<text xml:space="preserve" x="630.0" y="176.8" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">每个转换器目录：uv sync（独立 .venv）</text>
+<text xml:space="preserve" x="630.0" y="193.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Java 21 + Maven：salesforce、polaris</text>
+<text xml:space="preserve" x="630.0" y="209.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">Java：ossie 的 ANTLR 语法测试 / license</text>
+<text xml:space="preserve" x="630.0" y="225.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">DuckDB：interop --group execution（可选）</text>
+<text xml:space="preserve" x="630.0" y="241.6" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">neverblink-linkml：owl / rdfs / shacl / linkml</text>
+<text xml:space="preserve" x="630.0" y="257.8" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（PyPI 原生 wheel）</text>
+<rect x="850" y="90" width="390" height="230" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1045.0" y="160.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">第 3 层：真产品（可选，均不进 CI）</text>
+<text xml:space="preserve" x="1045.0" y="176.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Microsoft engine.py：Fabric 工作区</text>
+<text xml:space="preserve" x="1045.0" y="193.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Ataccama：OAuth2 服务账号</text>
+<text xml:space="preserve" x="1045.0" y="209.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Polaris：Iceberg REST 端点 + 凭据</text>
+<text xml:space="preserve" x="1045.0" y="225.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">RelationalAI：[relationalai] extra</text>
+<text xml:space="preserve" x="1045.0" y="241.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">  + Snowflake Native App（需申请）</text>
+<text xml:space="preserve" x="1045.0" y="257.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Salesforce：手动下载 schema JSON</text>
+<rect x="20" y="350" width="1220" height="34" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="371.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">常见问题</text>
+<text xml:space="preserve" x="328.0" y="371.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">原因与处理</text>
+<rect x="20" y="384" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="405.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">snowflake 测试 1 个失败</text>
+<text xml:space="preserve" x="328.0" y="405.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">子模块没初始化：git submodule update --init ossie（本文作者实测：初始化后 442 passed）</text>
+<rect x="20" y="418" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="439.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">uv 提示 UV_NATIVE_TLS 已弃用</text>
+<text xml:space="preserve" x="328.0" y="439.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">无害的环境变量告警；输出里过滤掉即可</text>
+<rect x="20" y="452" width="1220" height="34" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="473.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">测试在中文 / emoji 上失败</text>
+<text xml:space="preserve" x="328.0" y="473.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">test_support/cli_encoding.py 在 LC_ALL=C 下跑 CLI：输出必须显式按 UTF-8 写</text>
+<rect x="20" y="486" width="1220" height="34" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="507.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">不要提交 .venv 与子模块指针</text>
+<text xml:space="preserve" x="328.0" y="507.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">子模块指针只在“bump ossie”的专门 PR 里改（CONTRIBUTING）</text>
+<rect x="20" y="350" width="1220" height="170" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

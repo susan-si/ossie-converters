@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa3b2"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9aa3b2"/></marker></defs>
+<rect x="0" y="0" width="1260" height="600" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">一份 Ossie 文档 ↔ 一个“目录形”的厂商模型</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">Cube / Omni / Honeydew / Hex / Lightdash 的原生模型是多文件项目，转换器负责“拆”与“合”</text>
+<rect x="20" y="220" width="250" height="170" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="265.7" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">Ossie 文档（单文件）</text>
+<text xml:space="preserve" x="145.0" y="283.2" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">version / name</text>
+<text xml:space="preserve" x="145.0" y="300.8" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">datasets[]</text>
+<text xml:space="preserve" x="145.0" y="318.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">relationships[]</text>
+<text xml:space="preserve" x="145.0" y="335.9" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">metrics[]</text>
+<text xml:space="preserve" x="145.0" y="353.4" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">nonportable_extensions</text>
+<rect x="360" y="80" width="420" height="100" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="109.9" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">Cube</text>
+<text xml:space="preserve" x="570.0" y="126.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">model/cubes/&lt;dataset&gt;.yml  × N</text>
+<text xml:space="preserve" x="570.0" y="142.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">model/views/&lt;model&gt;.yml  ← 模型边界</text>
+<text xml:space="preserve" x="570.0" y="158.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">导入接受任意布局，原路径存入 stash</text>
+<line x1="270.0" y1="305.0" x2="360.0" y2="130.0" stroke="#9aa3b2" stroke-width="1.8" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<rect x="360" y="215" width="420" height="100" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="244.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">Omni</text>
+<text xml:space="preserve" x="570.0" y="261.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">model.yaml · relationships.yaml</text>
+<text xml:space="preserve" x="570.0" y="277.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">views/&lt;name&gt;.view.yaml × N</text>
+<text xml:space="preserve" x="570.0" y="293.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">topics/&lt;name&gt;.topic.yaml（以事实表为根）</text>
+<line x1="270.0" y1="305.0" x2="360.0" y2="265.0" stroke="#9aa3b2" stroke-width="1.8" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<rect x="360" y="350" width="420" height="100" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="379.9" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">Honeydew</text>
+<text xml:space="preserve" x="570.0" y="396.1" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">workspace.yml</text>
+<text xml:space="preserve" x="570.0" y="412.3" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">schema/&lt;entity&gt;/&lt;entity&gt;.yml</text>
+<text xml:space="preserve" x="570.0" y="428.5" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">schema/&lt;entity&gt;/datasets/&lt;dataset&gt;.yml</text>
+<line x1="270.0" y1="305.0" x2="360.0" y2="400.0" stroke="#9aa3b2" stroke-width="1.8" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<rect x="360" y="485" width="420" height="100" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="570.0" y="523.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">Lightdash / Hex</text>
+<text xml:space="preserve" x="570.0" y="539.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">Lightdash：type: model 文件，或 dbt schema.yml + meta</text>
+<text xml:space="preserve" x="570.0" y="555.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">Hex：语义项目目录（只导出）</text>
+<line x1="270.0" y1="305.0" x2="360.0" y2="535.0" stroke="#9aa3b2" stroke-width="1.8" marker-end="url(#m0)" marker-start="url(#m0s)"/>
+<rect x="840" y="80" width="400" height="200" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1040.0" y="135.6" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">“模型”映射到哪里？</text>
+<text xml:space="preserve" x="1040.0" y="151.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="1040.0" y="168.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Cube：模型 = 一个 view</text>
+<text xml:space="preserve" x="1040.0" y="184.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（Cube 的 AI 代理只读 view / 成员上的 meta.ai_context）</text>
+<text xml:space="preserve" x="1040.0" y="200.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Omni：模型 = 一个生成的 topic</text>
+<text xml:space="preserve" x="1040.0" y="216.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Honeydew：模型 = workspace</text>
+<text xml:space="preserve" x="1040.0" y="232.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Lightdash：模型 = 项目</text>
+<rect x="840" y="300" width="400" height="250" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1040.0" y="364.4" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">拆合时的共同难题</text>
+<text xml:space="preserve" x="1040.0" y="380.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="1040.0" y="396.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">· 文件路径：导入时记下原路径，导出时还原</text>
+<text xml:space="preserve" x="1040.0" y="413.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">· 标识符：Cube 成员区分大小写，Ossie 不区分</text>
+<text xml:space="preserve" x="1040.0" y="429.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">  → 大小写不同的冲突直接报错，绝不静默合并</text>
+<text xml:space="preserve" x="1040.0" y="445.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">· 模板：Cube 的 Jinja / .js 模型无法静态解析</text>
+<text xml:space="preserve" x="1040.0" y="461.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">  → 整个文件原样 stash</text>
+<text xml:space="preserve" x="1040.0" y="477.8" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">· 多关系：Cube 的 joins 按目标作键，</text>
+<text xml:space="preserve" x="1040.0" y="494.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">  同一对数据集两条关系 → 拒绝</text>
+</svg>

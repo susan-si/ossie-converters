@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="760" viewBox="0 0 1260 760" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="760" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">validate.py 执行流水线</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">main() → validate_file() → validate_document()；任何阶段出“错误”都会阻止后续阶段，“警告”不会</text>
+<rect x="20" y="90" width="250" height="120" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="121.8" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">main()</text>
+<text xml:space="preserve" x="145.0" y="138.0" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">解析参数 --schema --vendor</text>
+<text xml:space="preserve" x="145.0" y="154.2" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">--report --help --version --</text>
+<text xml:space="preserve" x="145.0" y="170.4" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">OSSIE_SCHEMA（空值 = 错误）</text>
+<text xml:space="preserve" x="145.0" y="186.6" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">加载 schema / 厂商校验器</text>
+<rect x="20" y="240" width="250" height="140" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="281.8" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">validate_file(path)</text>
+<text xml:space="preserve" x="145.0" y="298.0" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">读文本（不存在/不可读 → 失败）</text>
+<text xml:space="preserve" x="145.0" y="314.2" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">.json → json.loads（拒绝 NaN）</text>
+<text xml:space="preserve" x="145.0" y="330.4" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">其它 → _ValidatingLoader</text>
+<text xml:space="preserve" x="145.0" y="346.6" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">（UniqueKeyLoader 子类）</text>
+<line x1="145.0" y1="210.0" x2="145.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="330" y="90" width="560" height="70" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="120.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a1d1d">① validate_schema</text>
+<text xml:space="preserve" x="610.0" y="138.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">jsonschema：结构 / 类型 / 枚举 / 必填 · 本地 Registry 解析 $ref</text>
+<line x1="610.0" y1="160.0" x2="610.0" y2="178.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="330" y="178" width="560" height="70" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="208.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a1d1d">② validate_extension_data</text>
+<text xml:space="preserve" x="610.0" y="226.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a1d1d">data 里的日期 / 时间戳 / NaN / 非字符串键 → [Schema] 错误</text>
+<line x1="610.0" y1="248.0" x2="610.0" y2="266.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="617.7" y="249.6" width="84.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="660.0" y="261.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">仅当 clean()</text>
+<rect x="330" y="266" width="560" height="70" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="296.8" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">③ validate_semantic_model（有 datasets 时）</text>
+<text xml:space="preserve" x="610.0" y="314.3" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">12 项语义检查：唯一性 · 键 · 引用 · 列数 · 作用域 · AGG · SQL · 漂移</text>
+<line x1="610.0" y1="336.0" x2="610.0" y2="354.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="617.7" y="337.6" width="84.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="660.0" y="349.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">仅当 clean()</text>
+<rect x="330" y="354" width="560" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="384.8" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">④ validate_ontology（有 ontology 时）</text>
+<text xml:space="preserve" x="610.0" y="402.3" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">概念/关系唯一 · extends 规则 · 多重性元数 · IRI 前缀 · 嵌入模型</text>
+<line x1="610.0" y1="424.0" x2="610.0" y2="442.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="617.7" y="425.6" width="84.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="660.0" y="437.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">仅当 clean()</text>
+<rect x="330" y="442" width="560" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="472.8" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">⑤ validate_mapping（有 concept_mappings 时）</text>
+<text xml:space="preserve" x="610.0" y="490.3" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">按 base 目录解析 ontology_ref / semantic_model_ref 并交叉检查</text>
+<line x1="610.0" y1="512.0" x2="610.0" y2="530.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="617.7" y="513.6" width="84.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="660.0" y="525.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">仅当 clean()</text>
+<rect x="330" y="530" width="560" height="70" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="610.0" y="560.8" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">⑥ validate_vendor_extensions（--vendor）</text>
+<text xml:space="preserve" x="610.0" y="578.3" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">把对应 vendor_name 的 data 副本交给注册的厂商校验器</text>
+<line x1="270.0" y1="310.0" x2="330.0" y2="125.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="940" y="90" width="300" height="150" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1090.0" y="134.5" text-anchor="middle" font-size="14" font-weight="700" fill="#5c4b00">clean() 的含义</text>
+<text xml:space="preserve" x="1090.0" y="152.0" text-anchor="middle" font-size="13" font-weight="400" fill="#5c4b00">errors 中没有“非警告”项</text>
+<text xml:space="preserve" x="1090.0" y="169.6" text-anchor="middle" font-size="13" font-weight="400" fill="#5c4b00">ValidationWarning 是 str 子类</text>
+<text xml:space="preserve" x="1090.0" y="187.1" text-anchor="middle" font-size="13" font-weight="400" fill="#5c4b00">→ 与旧调用方兼容</text>
+<text xml:space="preserve" x="1090.0" y="204.7" text-anchor="middle" font-size="13" font-weight="400" fill="#5c4b00">→ 严重性不取决于诊断文本</text>
+<rect x="940" y="280" width="300" height="180" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1090.0" y="330.7" text-anchor="middle" font-size="14" font-weight="700" fill="#145a32">validate_file 收尾</text>
+<text xml:space="preserve" x="1090.0" y="348.2" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">分离 warnings / errors</text>
+<text xml:space="preserve" x="1090.0" y="365.8" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">先打印警告（缩进）</text>
+<text xml:space="preserve" x="1090.0" y="383.3" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">FAILED with N error(s) / PASSED</text>
+<text xml:space="preserve" x="1090.0" y="400.9" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">有 [Schema] 错误时提示</text>
+<text xml:space="preserve" x="1090.0" y="418.4" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">“语义检查已跳过”</text>
+<line x1="890.0" y1="560.0" x2="940.0" y2="400.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="940" y="500" width="300" height="110" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1090.0" y="533.2" text-anchor="middle" font-size="14" font-weight="700" fill="#0d4d4d">--report（schema 通过时）</text>
+<text xml:space="preserve" x="1090.0" y="550.8" text-anchor="middle" font-size="13" font-weight="400" fill="#0d4d4d">portability_report(data)</text>
+<text xml:space="preserve" x="1090.0" y="568.3" text-anchor="middle" font-size="13" font-weight="400" fill="#0d4d4d">Fields/Metrics 最可移植形式</text>
+<text xml:space="preserve" x="1090.0" y="585.9" text-anchor="middle" font-size="13" font-weight="400" fill="#0d4d4d">nonportable_extensions 占比</text>
+<line x1="1090.0" y1="460.0" x2="1090.0" y2="500.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="20" y="420" width="250" height="190" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="145.0" y="478.7" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">异常处理</text>
+<text xml:space="preserve" x="145.0" y="494.9" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">检查代码抛异常 = 校验器 bug</text>
+<text xml:space="preserve" x="145.0" y="511.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">→ 打印类型+消息 + traceback</text>
+<text xml:space="preserve" x="145.0" y="527.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">→ 该文件失败，其余文件继续</text>
+<text xml:space="preserve" x="145.0" y="543.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">RecursionError → “嵌套过深”</text>
+<text xml:space="preserve" x="145.0" y="559.7" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">stdout 使用 backslashreplace</text>
+<rect x="330" y="640" width="910" height="90" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="785.0" y="680.8" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">退出码：任一文件失败 → 1，否则 0（多文件时打印 “N of M file(s) passed”）</text>
+<text xml:space="preserve" x="785.0" y="698.3" text-anchor="middle" font-size="13" font-weight="400" fill="#ffffff">参数错误 → 打印 USAGE 并退出 1；--help / --version → 0</text>
+</svg>

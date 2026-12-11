@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Cube：两个方向都“无损”的秘密</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">import 把 Cube 独有的东西放进 CUBE stash；export 把 Ossie 独有的东西放进 meta.ossie（Cube 每一层都有 meta）</text>
+<rect x="20" y="100" width="300" height="200" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="170.0" y="163.7" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">Cube 模型</text>
+<text xml:space="preserve" x="170.0" y="179.9" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">cubes: pre_aggregations, segments,</text>
+<text xml:space="preserve" x="170.0" y="196.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">refresh_key, access_policy …</text>
+<text xml:space="preserve" x="170.0" y="212.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">dimensions: format, granularities …</text>
+<text xml:space="preserve" x="170.0" y="228.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">measures: drill_members, public …</text>
+<text xml:space="preserve" x="170.0" y="244.7" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">views（模型边界）</text>
+<rect x="480" y="100" width="300" height="200" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="155.6" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">Ossie 文档</text>
+<text xml:space="preserve" x="630.0" y="171.8" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">datasets / fields / metrics</text>
+<text xml:space="preserve" x="630.0" y="188.0" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">relationships / ai_context</text>
+<text xml:space="preserve" x="630.0" y="204.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">unique_keys / datatype</text>
+<text xml:space="preserve" x="630.0" y="220.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73"></text>
+<text xml:space="preserve" x="630.0" y="236.6" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">nonportable_extensions[CUBE]</text>
+<text xml:space="preserve" x="630.0" y="252.8" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">（Cube-only 属性）</text>
+<rect x="940" y="100" width="300" height="200" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1090.0" y="155.6" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">Cube 模型（导出）</text>
+<text xml:space="preserve" x="1090.0" y="171.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">meta.ai_context（Cube 代理可读）</text>
+<text xml:space="preserve" x="1090.0" y="188.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">meta.ossie.unique_keys</text>
+<text xml:space="preserve" x="1090.0" y="204.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">meta.ossie.datatype（指标）</text>
+<text xml:space="preserve" x="1090.0" y="220.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">meta.ossie.expression + signature</text>
+<text xml:space="preserve" x="1090.0" y="236.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">meta.ossie.nonportable_extensions</text>
+<text xml:space="preserve" x="1090.0" y="252.8" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">（他厂商扩展）</text>
+<line x1="320.0" y1="170.0" x2="480.0" y2="170.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="352.9" y="152.6" width="94.2" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="400.0" y="164.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">import：stash</text>
+<line x1="780.0" y1="170.0" x2="940.0" y2="170.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="755.4" y="152.6" width="209.2" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="860.0" y="164.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">export：stash 还原 + meta.ossie</text>
+<line x1="940.0" y1="260.0" x2="780.0" y2="260.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<rect x="783.1" y="242.6" width="153.8" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="860.0" y="254.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">import：读回 meta.ossie</text>
+<line x1="480.0" y1="260.0" x2="320.0" y2="260.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<rect x="324.1" y="242.6" width="151.8" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="400.0" y="254.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">export：还原 Cube-only</text>
+<rect x="20" y="340" width="600" height="140" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="320.0" y="381.8" text-anchor="middle" font-size="13" font-weight="700" fill="#5c4b00">“改了就要知道”：expression_signature</text>
+<text xml:space="preserve" x="320.0" y="398.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">export 停放多方言表达式时，同时记下原生 sql/type/filters… 的 SHA-256</text>
+<text xml:space="preserve" x="320.0" y="414.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">import 时若 Cube 侧定义已变：</text>
+<text xml:space="preserve" x="320.0" y="430.4" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">→ 仍还原停放的 Ossie 表达式，但报 STALE_PARKED_EXPRESSION</text>
+<text xml:space="preserve" x="320.0" y="446.6" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">→ 提示“确认它包含你的修改，或删掉 meta.ossie.expression”</text>
+<rect x="640" y="340" width="600" height="140" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="940.0" y="381.8" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">实测：ossie-cube export TPC-DS</text>
+<text xml:space="preserve" x="940.0" y="398.0" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Wrote 6 file(s)：model/cubes/{store_sales,customer,item,store,date_dim}.yml</text>
+<text xml:space="preserve" x="940.0" y="414.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">               + model/views/tpcds_retail_model.yml</text>
+<text xml:space="preserve" x="940.0" y="430.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">20 conversion issue(s)：DROPPED_NO_CUBE_EQUIVALENT（关系 ai_context）</text>
+<text xml:space="preserve" x="940.0" y="446.6" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">APPROXIMATED（跨数据集指标依赖隐式 join 路径）……</text>
+<path d="M 20 510 L 1226 510 L 1240 524 L 1240 610 L 20 610 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="539.9" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">设计原则（README 原话的意思）：</text>
+<text xml:space="preserve" x="32.0" y="556.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· 任何违反前置条件的输入都抛 ConversionError——“never silently drops a field or produces an invalid result”</text>
+<text xml:space="preserve" x="32.0" y="572.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· 能吸收的损失作为结构化 issues 返回，而不是打印后就忘</text>
+<text xml:space="preserve" x="32.0" y="588.5" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">· --view sales --project：把一个 view 的公开面“投影”成 Ossie，用于发布给其他工具（而非往返）</text>
+</svg>

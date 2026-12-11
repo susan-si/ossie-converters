@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="330" viewBox="0 0 1240 330" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1240" height="330" fill="#ffffff"/>
+<text x="620.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">OSSIE_SQL_2026 被“钉死”的跨引擎语义</text>
+<text x="620.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">同一指标在不同引擎算出不同数字 → 规范固定语义，并给出等价改写</text>
+<rect x="20" y="90" width="1200" height="28" fill="#e08a1e" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="108.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">项目</text>
+<text xml:space="preserve" x="198.0" y="108.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Ossie 规定</text>
+<text xml:space="preserve" x="578.0" y="108.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">示例</text>
+<text xml:space="preserve" x="878.0" y="108.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">引擎默认不同时</text>
+<rect x="20" y="118" width="1200" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="136.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DATEDIFF(part,s,e)</text>
+<text xml:space="preserve" x="198.0" y="136.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">计数跨越的 part 边界（截断后差）</text>
+<text xml:space="preserve" x="578.0" y="136.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">month, 12-31 → 01-01 = 1</text>
+<text xml:space="preserve" x="878.0" y="136.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">生成等价表达式</text>
+<rect x="20" y="146" width="1200" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="164.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ROUND(x, d)</text>
+<text xml:space="preserve" x="198.0" y="164.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">四舍五入远离零</text>
+<text xml:space="preserve" x="578.0" y="164.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ROUND(2.5,0)=3, ROUND(-2.5,0)=-3</text>
+<text xml:space="preserve" x="878.0" y="164.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SIGN·FLOOR·CASE 改写</text>
+<rect x="20" y="174" width="1200" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="192.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">/ 除法</text>
+<text xml:space="preserve" x="198.0" y="192.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">真除法，保留小数</text>
+<text xml:space="preserve" x="578.0" y="192.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">5 / 2 = 2.5</text>
+<text xml:space="preserve" x="878.0" y="192.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">CAST(x AS DECIMAL) / y</text>
+<rect x="20" y="202" width="1200" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="220.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DAYOFWEEK</text>
+<text xml:space="preserve" x="198.0" y="220.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ISO 8601：周一=1 … 周日=7</text>
+<text xml:space="preserve" x="578.0" y="220.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">EXTRACT(DAYOFWEEK …)</text>
+<text xml:space="preserve" x="878.0" y="220.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">等价映射</text>
+<rect x="20" y="230" width="1200" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="248.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ORDER BY 中 NULL</text>
+<text xml:space="preserve" x="198.0" y="248.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">视为最大：ASC 末尾，DESC 开头</text>
+<text xml:space="preserve" x="578.0" y="248.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ROW_NUMBER() OVER (ORDER BY x)</text>
+<text xml:space="preserve" x="878.0" y="248.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">插入 CASE WHEN x IS NULL 排序键</text>
+<rect x="20" y="258" width="1200" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="276.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">FILTER (WHERE …)</text>
+<text xml:space="preserve" x="198.0" y="276.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">作用于聚合输入，不删除组</text>
+<text xml:space="preserve" x="578.0" y="276.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">SUM(a) FILTER (WHERE s=&#x27;ok&#x27;)</text>
+<text xml:space="preserve" x="878.0" y="276.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">改写为 CASE（不加 ELSE）</text>
+<rect x="20" y="286" width="1200" height="28" fill="#fdecec" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">无法等价表达</text>
+<text xml:space="preserve" x="198.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">必须报错</text>
+<text xml:space="preserve" x="578.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">如 RANGE 帧不能加排序键</text>
+<text xml:space="preserve" x="878.0" y="304.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">不得静默给出不同结果</text>
+<rect x="20" y="90" width="1200" height="224" fill="none" stroke="#e08a1e" stroke-width="1.4" rx="2"/>
+</svg>

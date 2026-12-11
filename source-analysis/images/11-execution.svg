@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">可移植性执行检查：在 DuckDB 上比结果，而不是比语法树</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">portability_execution.check(input, returned, converter=…, graded=report)</text>
+<rect x="20" y="90" width="285" height="100" rx="10" fill="#fdeaf4" stroke="#c64b8c" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="162.5" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#6b1d47">grade.py 判定</text>
+<text xml:space="preserve" x="162.5" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#6b1d47">REWRITTEN 的指标</text>
+<text xml:space="preserve" x="162.5" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#6b1d47">（cosmetic 的跳过，除非 --all-rewrites）</text>
+<line x1="305.0" y1="140.0" x2="330.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="330" y="90" width="285" height="100" rx="10" fill="#fffbe0" stroke="#c9a400" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="472.5" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#5c4b00">构造测试数据</text>
+<text xml:space="preserve" x="472.5" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">按 datatype 选值：NULL、全 NULL 组、0、</text>
+<text xml:space="preserve" x="472.5" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">重复、负数、小数、字面量邻居、空表</text>
+<line x1="615.0" y1="140.0" x2="640.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="640" y="90" width="285" height="100" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="782.5" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">两边各自执行</text>
+<text xml:space="preserve" x="782.5" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">authored 与 returned 各跑一次；</text>
+<text xml:space="preserve" x="782.5" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">一边失败 = 不同；两边同失败 = 一致</text>
+<line x1="925.0" y1="140.0" x2="950.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="950" y="90" width="285" height="100" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1092.5" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">比较 + 收缩</text>
+<text xml:space="preserve" x="1092.5" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">|a−b| ≤ 1e-9·max(|a|,|b|,1)；</text>
+<text xml:space="preserve" x="1092.5" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">不同则贪心删行到最小反例</text>
+<rect x="20" y="220" width="390" height="90" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="215.0" y="253.0" text-anchor="middle" font-size="13" font-weight="700" fill="#145a32">SAME_ON_TEST_DATA</text>
+<text xml:space="preserve" x="215.0" y="269.2" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">所有测试组与空表结果一致</text>
+<text xml:space="preserve" x="215.0" y="285.4" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">是证据，不是证明</text>
+<rect x="435" y="220" width="390" height="90" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="253.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">DIFFERENT</text>
+<text xml:space="preserve" x="630.0" y="269.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">结果不同，或恰好一边失败</text>
+<text xml:space="preserve" x="630.0" y="285.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">附最小行集与两边结果</text>
+<rect x="850" y="220" width="390" height="90" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1045.0" y="253.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">NOT_RUN</text>
+<text xml:space="preserve" x="1045.0" y="269.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">无法执行并给出原因</text>
+<text xml:space="preserve" x="1045.0" y="285.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">如厂商方言、跨数据集、窗口函数、改名</text>
+<rect x="20" y="340" width="600" height="150" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="320.0" y="378.7" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">DuckDB 连接被锁定（LOCKED）</text>
+<text xml:space="preserve" x="320.0" y="394.9" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">enable_external_access = false</text>
+<text xml:space="preserve" x="320.0" y="411.1" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">autoinstall / autoload_known_extensions = false</text>
+<text xml:space="preserve" x="320.0" y="427.3" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">lock_configuration = true（表达式里改不了配置）</text>
+<text xml:space="preserve" x="320.0" y="443.5" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">ieee_floating_point_ops = false + error_on_division_by_zero = false</text>
+<text xml:space="preserve" x="320.0" y="459.7" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">→ x / 0 为 NULL：只多加了 NULLIF(…, 0) 的改写判为一致</text>
+<rect x="640" y="340" width="600" height="150" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="940.0" y="386.8" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">实测抓到的真实差异（M5.metric_ref → dbt）</text>
+<text xml:space="preserve" x="940.0" y="403.0" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">authored：order_count = COUNT(sales.order_id)</text>
+<text xml:space="preserve" x="940.0" y="419.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">returned：SUM(CASE WHEN sales.order_id IS NOT NULL THEN 1 ELSE 0 END)</text>
+<text xml:space="preserve" x="940.0" y="435.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">→ DIFFERENT：authored gives 0, returned gives NULL on an empty table</text>
+<text xml:space="preserve" x="940.0" y="451.6" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">语法树比较只能标“review”；执行检查给出了最小反例：0 行</text>
+<path d="M 20 520 L 1226 520 L 1240 534 L 1240 610 L 20 610 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="553.0" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">范围限制（README 原文要点）：单数据集上的模型级/数据集级指标；sql 形式或 ANSI_SQL / OSSIE_SQL_2026 条目；</text>
+<text xml:space="preserve" x="32.0" y="569.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">不覆盖：字段改写、跨数据集或引用其他指标的指标、窗口函数、DateTimeTz / Opaque、仅大小写不同的字段名。</text>
+<text xml:space="preserve" x="32.0" y="585.4" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">结果是 DuckDB 的，不代表每个数仓；与评分一样从不改变退出码。</text>
+</svg>

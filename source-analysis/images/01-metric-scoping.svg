@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1240" height="620" fill="#ffffff"/>
+<text x="620.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">指标作用域：数据集级 vs 模型级（9 条规则的直观版）</text>
+<rect x="20" y="70" width="590" height="530" rx="14" fill="#e8f1fd" fill-opacity="0.55" stroke="#3b7dd8" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#123c73">数据集级 datasets[].metrics（在 orders 上）</text>
+<rect x="630" y="70" width="590" height="530" rx="14" fill="#f1ebfb" fill-opacity="0.55" stroke="#7b4fc9" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="644.0" y="92.0" text-anchor="start" font-size="15" font-weight="700" fill="#3e2170">模型级 metrics（模型根）</text>
+<rect x="40" y="110" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="132.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">SUM(net_amount)</text>
+<text xml:space="preserve" x="54.0" y="148.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">规则1：本数据集字段，单段名</text>
+<rect x="40" y="170" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="192.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">SUM(source.quantity)</text>
+<text xml:space="preserve" x="54.0" y="208.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">规则2：源列须 source. 限定（大小写不敏感）</text>
+<rect x="40" y="230" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="252.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">AGG(source.total_revenue) / COUNT(DISTINCT order_id)</text>
+<text xml:space="preserve" x="54.0" y="268.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">规则7/8：source 是 measure relation 时</text>
+<rect x="40" y="290" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="312.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">COUNT(*) FILTER (WHERE status = &#x27;done&#x27;)</text>
+<text xml:space="preserve" x="54.0" y="328.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">FILTER 只读同一数据集</text>
+<rect x="40" y="350" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="372.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">SUM(net_amount) / COUNT(DISTINCT customers.id)</text>
+<text xml:space="preserve" x="54.0" y="388.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则1：跨数据集 → 应放到模型级</text>
+<rect x="40" y="410" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="432.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">SUM(o_totalprice)</text>
+<text xml:space="preserve" x="54.0" y="448.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则2：未限定名必须是字段</text>
+<rect x="40" y="470" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="492.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">SUM(source.total_revenue)</text>
+<text xml:space="preserve" x="54.0" y="508.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则7：measure 只能被 AGG 求值</text>
+<rect x="40" y="530" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="54.0" y="552.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">AGG(net_amount) / AGG(other_metric)</text>
+<text xml:space="preserve" x="54.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则7：AGG 只接受 source.measure</text>
+<rect x="650" y="110" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="132.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">SUM(orders.total_usd)</text>
+<text xml:space="preserve" x="664.0" y="148.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">规则5：dataset.field 必须限定</text>
+<rect x="650" y="170" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="192.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">AGG(orders.total_revenue) / COUNT(DISTINCT customers.id)</text>
+<text xml:space="preserve" x="664.0" y="208.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">规则6：AGG(dataset.metric) 复用数据集级指标</text>
+<rect x="650" y="230" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="252.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">SUM(orders.amount) FILTER (WHERE orders.status=&#x27;done&#x27;)</text>
+<text xml:space="preserve" x="664.0" y="268.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">FILTER 读取与参数相同的数据集</text>
+<rect x="650" y="290" width="550" height="52" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="312.1" text-anchor="start" font-size="13" font-weight="700" fill="#145a32">引用名：net_per_customer</text>
+<text xml:space="preserve" x="664.0" y="328.3" text-anchor="start" font-size="12" font-weight="400" fill="#145a32">外部引用模型级指标只用指标名</text>
+<rect x="650" y="350" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="372.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">SUM(total_usd)</text>
+<text xml:space="preserve" x="664.0" y="388.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则5：即使唯一也必须限定</text>
+<rect x="650" y="410" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="432.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">orders.total_revenue * 2</text>
+<text xml:space="preserve" x="664.0" y="448.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则6：裸引用指标</text>
+<rect x="650" y="470" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="492.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">AGG(orders.total_revenue) FILTER (WHERE …)</text>
+<text xml:space="preserve" x="664.0" y="508.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则6：AGG 不能带 FILTER</text>
+<rect x="650" y="530" width="550" height="52" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="664.0" y="552.1" text-anchor="start" font-size="13" font-weight="700" fill="#7a1d1d">SUM(orders.o_totalprice)</text>
+<text xml:space="preserve" x="664.0" y="568.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a1d1d">✗ 规则5：不能引用源列</text>
+</svg>

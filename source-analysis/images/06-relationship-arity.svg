@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="600" viewBox="0 0 1260 600" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="600" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">关系 = 窄表：元数、角色名与多重性</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">第一个角色总是声明它的概念；ManyToOne 约束的是“最后一个角色由前面的角色函数决定”</text>
+<rect x="20" y="85" width="290" height="40" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="165.0" y="109.5" text-anchor="middle" font-size="14" font-weight="700" fill="#2d3340">一元 · Person.files_married_joint</text>
+<rect x="30" y="140" width="270" height="28" fill="#8a94a6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="38.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Person</text>
+<rect x="30" y="168" width="270" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="38.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p1</text>
+<rect x="30" y="196" width="270" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="38.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p7</text>
+<rect x="30" y="140" width="270" height="84" fill="none" stroke="#8a94a6" stroke-width="1.4" rx="2"/>
+<text xml:space="preserve" x="165.0" y="245.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">无 roles；只能不写 multiplicity</text>
+<rect x="330" y="85" width="290" height="40" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="475.0" y="109.5" text-anchor="middle" font-size="14" font-weight="700" fill="#123c73">二元 · Person.earns  ManyToOne</text>
+<rect x="340" y="140" width="270" height="28" fill="#3b7dd8" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="348.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Person</text>
+<text xml:space="preserve" x="483.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Salary</text>
+<rect x="340" y="168" width="270" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="348.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p1</text>
+<text xml:space="preserve" x="483.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">52000</text>
+<rect x="340" y="196" width="270" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="348.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p2</text>
+<text xml:space="preserve" x="483.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">61000</text>
+<rect x="340" y="140" width="270" height="84" fill="none" stroke="#3b7dd8" stroke-width="1.4" rx="2"/>
+<text xml:space="preserve" x="475.0" y="245.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">每人至多一个 Salary</text>
+<rect x="640" y="85" width="290" height="40" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="785.0" y="109.5" text-anchor="middle" font-size="14" font-weight="700" fill="#7a4300">三元 · Person.purchased_on  ManyToOne</text>
+<rect x="650" y="140" width="270" height="28" fill="#e08a1e" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="658.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Person</text>
+<text xml:space="preserve" x="748.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Vehicle</text>
+<text xml:space="preserve" x="838.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Date</text>
+<rect x="650" y="168" width="270" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="658.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p1</text>
+<text xml:space="preserve" x="748.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">v9</text>
+<text xml:space="preserve" x="838.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">2024-01-03</text>
+<rect x="650" y="196" width="270" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="658.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">p1</text>
+<text xml:space="preserve" x="748.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">v3</text>
+<text xml:space="preserve" x="838.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">2025-06-30</text>
+<rect x="650" y="140" width="270" height="84" fill="none" stroke="#e08a1e" stroke-width="1.4" rx="2"/>
+<text xml:space="preserve" x="785.0" y="245.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">(Person, Vehicle) → 至多一个 Date</text>
+<rect x="950" y="85" width="290" height="40" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1095.0" y="109.5" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">环形 · Store.ships_to_in_days</text>
+<rect x="960" y="140" width="270" height="28" fill="#7b4fc9" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="968.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Store</text>
+<text xml:space="preserve" x="1058.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">destination</text>
+<text xml:space="preserve" x="1158.0" y="158.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">NrDays</text>
+<rect x="960" y="168" width="270" height="28" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="968.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">s1</text>
+<text xml:space="preserve" x="1058.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">s2</text>
+<text xml:space="preserve" x="1158.0" y="186.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">3</text>
+<rect x="960" y="196" width="270" height="28" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="968.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">s1</text>
+<text xml:space="preserve" x="1058.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">s5</text>
+<text xml:space="preserve" x="1158.0" y="214.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">1</text>
+<rect x="960" y="140" width="270" height="84" fill="none" stroke="#7b4fc9" stroke-width="1.4" rx="2"/>
+<text xml:space="preserve" x="1095.0" y="245.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">第二个 Store 必须起角色名</text>
+<rect x="20" y="290" width="1220" height="32" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="310.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">规则</text>
+<text xml:space="preserve" x="248.0" y="310.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">validate.py 诊断</text>
+<text xml:space="preserve" x="548.0" y="310.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">说明</text>
+<rect x="20" y="322" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="342.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ManyToOne 需元数 ≥ 2</text>
+<text xml:space="preserve" x="248.0" y="342.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Arity] … needs at least one entry in roles</text>
+<text xml:space="preserve" x="548.0" y="342.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">一元关系没有“最后一个角色”，函数依赖无从谈起</text>
+<rect x="20" y="354" width="1220" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="374.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">OneToOne 只用于二元</text>
+<text xml:space="preserve" x="248.0" y="374.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Arity] … only valid for binary relationships</text>
+<text xml:space="preserve" x="548.0" y="374.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">双向 ManyToOne；如 Person.nr（社保号 ↔ 人）</text>
+<rect x="20" y="386" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="406.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">角色扮演者必须已声明</text>
+<text xml:space="preserve" x="248.0" y="406.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Reference] … role played by unknown concept</text>
+<text xml:space="preserve" x="548.0" y="406.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">或是内置概念</text>
+<rect x="20" y="418" width="1220" height="32" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="438.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">关系名在概念内唯一</text>
+<text xml:space="preserve" x="248.0" y="438.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Unique] Duplicate relationship …</text>
+<text xml:space="preserve" x="548.0" y="438.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">全名为 Concept.name，可用“点连接”导航</text>
+<rect x="20" y="450" width="1220" height="32" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="470.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">verbalizes 必填</text>
+<text xml:space="preserve" x="248.0" y="470.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">[Schema]</text>
+<text xml:space="preserve" x="548.0" y="470.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">{Person} earns {Salary}；{Store:destination} 引用角色名</text>
+<rect x="20" y="290" width="1220" height="192" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 500 L 1226 500 L 1240 514 L 1240 570 L 20 570 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="530.8" text-anchor="start" font-size="13" font-weight="400" fill="#5c4b00">表达式中引用角色：默认用扮演概念的名字（Person、Salary），有角色名时用角色名（destination）。</text>
+<text xml:space="preserve" x="32.0" y="548.3" text-anchor="start" font-size="13" font-weight="400" fill="#5c4b00">派生表达式若“求值为某个对象”，该对象隐式扮演最后一个角色，其余角色必须显式引用；否则所有角色都要显式引用。</text>
+</svg>

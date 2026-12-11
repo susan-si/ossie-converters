@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="560" viewBox="0 0 1260 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="560" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Makefile：本地复现 CI 的入口</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">make check = make test + validate + spec-check + compliance-validate</text>
+<rect x="540" y="80" width="180" height="56" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="113.2" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">make check</text>
+<rect x="40" y="190" width="240" height="50" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="219.9" text-anchor="middle" font-size="15" font-weight="700" fill="#123c73">make test</text>
+<line x1="630.0" y1="136.0" x2="160.0" y2="190.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="360" y="190" width="240" height="50" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="219.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7a4300">make validate</text>
+<line x1="630.0" y1="136.0" x2="480.0" y2="190.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="680" y="190" width="240" height="50" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="800.0" y="219.9" text-anchor="middle" font-size="15" font-weight="700" fill="#3e2170">make spec-check</text>
+<line x1="630.0" y1="136.0" x2="800.0" y2="190.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="980" y="190" width="240" height="50" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1100.0" y="219.9" text-anchor="middle" font-size="15" font-weight="700" fill="#145a32">compliance-validate</text>
+<line x1="630.0" y1="136.0" x2="1100.0" y2="190.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="360" y="260" width="240" height="120" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="480.0" y="299.9" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">校验 12 个规范示例</text>
+<text xml:space="preserve" x="480.0" y="316.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">核心 schema：tpcds、renamed_fields…</text>
+<text xml:space="preserve" x="480.0" y="332.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">本体 schema：*.ontology.yaml</text>
+<text xml:space="preserve" x="480.0" y="348.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">映射 schema：*.mapping.yaml</text>
+<rect x="680" y="260" width="240" height="120" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="800.0" y="299.9" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">generate-spec-types.py --check</text>
+<text xml:space="preserve" x="800.0" y="316.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">spec.yaml 枚举 ==</text>
+<text xml:space="preserve" x="800.0" y="332.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ossie-schema.json $defs</text>
+<text xml:space="preserve" x="800.0" y="348.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">（--apply 重新生成）</text>
+<rect x="980" y="260" width="240" height="120" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1100.0" y="299.9" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">validate.py 校验</text>
+<text xml:space="preserve" x="1100.0" y="316.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">portability/m*/*.ossie.yaml</text>
+<text xml:space="preserve" x="1100.0" y="332.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">query/scott/scott_model</text>
+<text xml:space="preserve" x="1100.0" y="348.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">wide_table/*/*.ossie.yaml</text>
+<rect x="40" y="260" width="240" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="280.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">test-validation</text>
+<text xml:space="preserve" x="160.0" y="296.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">validate 单测 + pytest</text>
+<rect x="40" y="316" width="240" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="336.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">test-python</text>
+<text xml:space="preserve" x="160.0" y="352.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">SDK pytest</text>
+<rect x="40" y="372" width="240" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="392.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">test-scripts</text>
+<text xml:space="preserve" x="160.0" y="408.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">scripts/tests unittest</text>
+<rect x="40" y="428" width="240" height="48" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="160.0" y="448.1" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">compliance-test</text>
+<text xml:space="preserve" x="160.0" y="464.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">grader test_grade.py</text>
+<line x1="160.0" y1="240.0" x2="160.0" y2="260.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="360" y="410" width="860" height="30" fill="#8a94a6" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="368.0" y="429.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">其他目标</text>
+<text xml:space="preserve" x="748.0" y="429.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">作用</text>
+<rect x="360" y="440" width="860" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="368.0" y="459.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">test-grammar（需 java）</text>
+<text xml:space="preserve" x="748.0" y="459.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ANTLR 语法测试</text>
+<rect x="360" y="470" width="860" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="368.0" y="489.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">test-ost / compliance-query / compliance-wide-table</text>
+<text xml:space="preserve" x="748.0" y="489.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">OST 单测与合规脚本</text>
+<rect x="360" y="500" width="860" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="368.0" y="519.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">license（需 java、curl）/ pre-commit</text>
+<text xml:space="preserve" x="748.0" y="519.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">RAT 许可证头；全部 pre-commit 钩子</text>
+<rect x="360" y="410" width="860" height="120" fill="none" stroke="#8a94a6" stroke-width="1.4" rx="2"/>
+</svg>

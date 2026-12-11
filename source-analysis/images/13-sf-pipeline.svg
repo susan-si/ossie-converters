@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Salesforce（Java）：可配置的处理器流水线 + 映射表</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">ossie-salesforce-converter-config.yaml 为两个方向各列出同样顺序的五个 Handler；mappings.yaml 只放“直通”的属性映射</text>
+<rect x="20" y="90" width="220" height="100" rx="10" fill="#2d3340" stroke="#2d3340" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="130.0" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">OssieSalesforceConverter</text>
+<text xml:space="preserve" x="130.0" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">java -jar … toOssie | toSF</text>
+<text xml:space="preserve" x="130.0" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#ffffff">退出码 0–4</text>
+<rect x="280" y="90" width="220" height="100" rx="10" fill="#fdecec" stroke="#d64545" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="390.0" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7a1d1d">SchemaValidator</text>
+<text xml:space="preserve" x="390.0" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">输入先过 JSON Schema</text>
+<text xml:space="preserve" x="390.0" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#7a1d1d">（Salesforce schema 需手动下载）</text>
+<rect x="540" y="90" width="220" height="100" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="650.0" y="128.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">PipelineConfigLoader</text>
+<text xml:space="preserve" x="650.0" y="144.2" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">HandlerFactory</text>
+<text xml:space="preserve" x="650.0" y="160.4" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">DirectionConfig</text>
+<line x1="240.0" y1="140.0" x2="280.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="500.0" y1="140.0" x2="540.0" y2="140.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="20" y="240" width="226" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="133.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">DatasetMappingHandler</text>
+<text xml:space="preserve" x="133.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">180 行</text>
+<rect x="266" y="240" width="226" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="379.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">FieldMappingHandler</text>
+<text xml:space="preserve" x="379.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">905 行</text>
+<line x1="246.0" y1="275.0" x2="266.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="512" y="240" width="226" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="625.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">RelationshipMappingHandler</text>
+<text xml:space="preserve" x="625.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">457 行</text>
+<line x1="492.0" y1="275.0" x2="512.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="758" y="240" width="226" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="871.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">MetricMappingHandler</text>
+<text xml:space="preserve" x="871.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">222 行</text>
+<line x1="738.0" y1="275.0" x2="758.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="1004" y="240" width="226" height="70" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1117.0" y="271.1" text-anchor="middle" font-size="13" font-weight="700" fill="#3e2170">SemanticModelMappingHandler</text>
+<text xml:space="preserve" x="1117.0" y="287.3" text-anchor="middle" font-size="12" font-weight="400" fill="#3e2170">162 行</text>
+<line x1="984.0" y1="275.0" x2="1004.0" y2="275.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<line x1="650.0" y1="190.0" x2="650.0" y2="240.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="20" y="340" width="380" height="130" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="210.0" y="384.9" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">GenericMappingEngine + mappings.yaml</text>
+<text xml:space="preserve" x="210.0" y="401.1" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">name → apiName</text>
+<text xml:space="preserve" x="210.0" y="417.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">datasets → semanticDataObjects</text>
+<text xml:space="preserve" x="210.0" y="433.5" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">metrics → semanticCalculatedMeasurements</text>
+<rect x="430" y="340" width="380" height="130" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="620.0" y="384.9" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">CustomExtensionHandler（347 行）</text>
+<text xml:space="preserve" x="620.0" y="401.1" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">SALESFORCE 扩展 ⇄ 无 Ossie 对应的属性</text>
+<text xml:space="preserve" x="620.0" y="417.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">导入时 HTML 转义的公式先解码</text>
+<text xml:space="preserve" x="620.0" y="433.5" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">导入的表达式打上 TABLEAU 方言</text>
+<rect x="840" y="340" width="400" height="130" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1040.0" y="384.9" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">MetricExpressionTranslator（331 行）</text>
+<text xml:space="preserve" x="1040.0" y="401.1" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">方言优先级：TABLEAU &gt; SNOWFLAKE</text>
+<text xml:space="preserve" x="1040.0" y="417.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">  &gt; ANSI_SQL &gt; OSSIE_SQL_2026</text>
+<text xml:space="preserve" x="1040.0" y="433.5" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">首选条目无效 → 失败（不静默降级）</text>
+<rect x="20" y="496" width="1220" height="30" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="515.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">SQL</text>
+<text xml:space="preserve" x="328.0" y="515.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Tua</text>
+<text xml:space="preserve" x="668.0" y="515.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">说明</text>
+<rect x="20" y="526" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="545.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">COUNT(DISTINCT x)</text>
+<text xml:space="preserve" x="328.0" y="545.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">COUNTD(x)</text>
+<text xml:space="preserve" x="668.0" y="545.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Tableau 系专有聚合</text>
+<rect x="20" y="556" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="575.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">CASE WHEN … THEN … END</text>
+<text xml:space="preserve" x="328.0" y="575.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">IF … THEN … ELSEIF … END</text>
+<text xml:space="preserve" x="668.0" y="575.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">逐分支改写</text>
+<rect x="20" y="586" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="605.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">COALESCE(a, b, c) / NULLIF</text>
+<text xml:space="preserve" x="328.0" y="605.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">IFNULL(a, IFNULL(b, c)) / IF … THEN NULL</text>
+<text xml:space="preserve" x="668.0" y="605.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">嵌套展开；CEIL → CEILING</text>
+<rect x="20" y="496" width="1220" height="120" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

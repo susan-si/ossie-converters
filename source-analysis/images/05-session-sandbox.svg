@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="470" viewBox="0 0 1260 470" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="470" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">Session 的沙箱与确定性设置</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">测试脚本可能来自 PR：文件访问、外部访问、时区、NULL 排序、超时都被钉死</text>
+<rect x="20" y="80" width="1220" height="36" fill="#1f9a9a" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="102.7" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">设置</text>
+<text xml:space="preserve" x="288.0" y="102.7" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">位置</text>
+<text xml:space="preserve" x="548.0" y="102.7" text-anchor="start" font-size="13" font-weight="700" fill="#ffffff">目的</text>
+<rect x="20" y="116" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="138.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">-d 目录作为 root</text>
+<text xml:space="preserve" x="288.0" y="138.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">Session.__init__ / read_file</text>
+<text xml:space="preserve" x="548.0" y="138.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">脚本只能读写 root 下的文件；相对路径先查 cwd 再查脚本目录</text>
+<rect x="20" y="152" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="174.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">拒绝含 `..` 的路径</text>
+<text xml:space="preserve" x="288.0" y="174.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">read_file</text>
+<text xml:space="preserve" x="548.0" y="174.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">防止路径穿越</text>
+<rect x="20" y="188" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="210.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">allowed_directories=[root]</text>
+<text xml:space="preserve" x="288.0" y="210.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">connect()</text>
+<text xml:space="preserve" x="548.0" y="210.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">DuckDB 自身的文件访问也限制在 root</text>
+<rect x="20" y="224" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="246.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">enable_external_access=false</text>
+<text xml:space="preserve" x="288.0" y="246.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">connect()</text>
+<text xml:space="preserve" x="548.0" y="246.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">一旦关闭，脚本无法再打开或改目录（DuckDB 保证）</text>
+<rect x="20" y="260" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="282.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">file_search_path=脚本目录</text>
+<text xml:space="preserve" x="288.0" y="282.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">connect()</text>
+<text xml:space="preserve" x="548.0" y="282.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">SQL 中的相对文件名与 modelFile 规则一致</text>
+<rect x="20" y="296" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="318.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">TimeZone=&#x27;UTC&#x27;</text>
+<text xml:space="preserve" x="288.0" y="318.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">connect()</text>
+<text xml:space="preserve" x="548.0" y="318.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">时间戳输出与机器时区无关</text>
+<rect x="20" y="332" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="354.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">default_null_order</text>
+<text xml:space="preserve" x="288.0" y="354.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">connect()</text>
+<text xml:space="preserve" x="548.0" y="354.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">ASC 时 NULL 最后、DESC 时最前 = 规范“NULL 最大”约定</text>
+<rect x="20" y="368" width="1220" height="36" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="390.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">timeout（默认 60s）</text>
+<text xml:space="preserve" x="288.0" y="390.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">query() 定时器</text>
+<text xml:space="preserve" x="548.0" y="390.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">超时 → 中断 DuckDB → 致命错误，脚本失败</text>
+<rect x="20" y="404" width="1220" height="36" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="426.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">脚本外的输出目录</text>
+<text xml:space="preserve" x="288.0" y="426.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">cli.output_path</text>
+<text xml:space="preserve" x="548.0" y="426.7" text-anchor="start" font-size="13" font-weight="400" fill="#2d3340">脚本不在 -d 下时输出写入临时目录，不污染仓库</text>
+<rect x="20" y="80" width="1220" height="360" fill="none" stroke="#1f9a9a" stroke-width="1.4" rx="2"/>
+</svg>

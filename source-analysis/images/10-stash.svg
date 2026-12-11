@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="640" viewBox="0 0 1260 640" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="640" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">stash 协议：用 nonportable_extensions 保住厂商专有信息</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">write_stash / read_stash（snowflake/_common.py）；9 个转换器使用带 _v 版本号的同类协议</text>
+<rect x="20" y="90" width="300" height="190" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="34.0" y="132.5" text-anchor="start" font-size="13" font-weight="700" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Snowflake YAML（import 输入）</text>
+<text xml:space="preserve" x="34.0" y="148.7" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">dimensions:</text>
+<text xml:space="preserve" x="34.0" y="164.9" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - name: region</text>
+<text xml:space="preserve" x="34.0" y="181.1" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    expr: region</text>
+<text xml:space="preserve" x="34.0" y="197.3" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    synonyms: [area]</text>
+<text xml:space="preserve" x="34.0" y="213.5" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    sample_values: [N, S]</text>
+<text xml:space="preserve" x="34.0" y="229.7" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    cortex_search_service: …</text>
+<text xml:space="preserve" x="34.0" y="245.9" text-anchor="start" font-size="12" font-weight="400" fill="#7a4300" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    tags: [geo]</text>
+<rect x="400" y="90" width="500" height="220" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="414.0" y="131.3" text-anchor="start" font-size="13" font-weight="700" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">Ossie 字段（import 输出）</text>
+<text xml:space="preserve" x="414.0" y="147.5" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">name: region</text>
+<text xml:space="preserve" x="414.0" y="163.7" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">expression: [ANSI_SQL: region]  ← is_portable_sql</text>
+<text xml:space="preserve" x="414.0" y="179.9" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">ai_context: {synonyms: [area]}  ← 映射</text>
+<text xml:space="preserve" x="414.0" y="196.1" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">nonportable_extensions:</text>
+<text xml:space="preserve" x="414.0" y="212.3" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  - vendor_name: SNOWFLAKE</text>
+<text xml:space="preserve" x="414.0" y="228.5" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">    data: {_v: 1,</text>
+<text xml:space="preserve" x="414.0" y="244.7" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">           cortex_search_service: …,</text>
+<text xml:space="preserve" x="414.0" y="260.9" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">           sample_values: [N, S]}   ← stash</text>
+<text xml:space="preserve" x="414.0" y="277.1" text-anchor="start" font-size="12" font-weight="400" fill="#123c73" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">（tags → 告警：Dropped … no Ossie counterpart）</text>
+<line x1="320.0" y1="185.0" x2="400.0" y2="185.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="335.7" y="167.6" width="48.6" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="360.0" y="179.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">import</text>
+<rect x="980" y="90" width="260" height="220" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1110.0" y="131.3" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">export 时谁读回 stash？</text>
+<text xml:space="preserve" x="1110.0" y="147.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Cube（CUBE）、Solid（SOLID）</text>
+<text xml:space="preserve" x="1110.0" y="163.7" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Omni（OMNI）、Microsoft（POWER_BI）</text>
+<text xml:space="preserve" x="1110.0" y="179.9" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">ThoughtSpot……</text>
+<text xml:space="preserve" x="1110.0" y="196.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">→ read_stash 只认自己的 vendor_name，</text>
+<text xml:space="preserve" x="1110.0" y="212.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">恢复原生属性</text>
+<text xml:space="preserve" x="1110.0" y="228.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340"></text>
+<text xml:space="preserve" x="1110.0" y="244.7" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">Snowflake 当前的 export：</text>
+<text xml:space="preserve" x="1110.0" y="260.9" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">nonportable_extensions 进入</text>
+<text xml:space="preserve" x="1110.0" y="277.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">_warn_dropped_fields 告警，不回写</text>
+<line x1="900.0" y1="200.0" x2="980.0" y2="200.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<rect x="914.8" y="182.6" width="50.3" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="940.0" y="194.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">export</text>
+<rect x="400" y="350" width="500" height="100" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="650.0" y="379.9" text-anchor="middle" font-size="13" font-weight="700" fill="#2d3340">Ossie → dbt / Cube / …（其他辐条）</text>
+<text xml:space="preserve" x="650.0" y="396.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">SNOWFLAKE 扩展不是它们的 vendor_name</text>
+<text xml:space="preserve" x="650.0" y="412.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">→ 不应用；要么原样保留，要么告警后丢弃</text>
+<text xml:space="preserve" x="650.0" y="428.5" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">源码注释：每条 stash 都是下一个辐条要告警并丢弃的东西</text>
+<line x1="650.0" y1="310.0" x2="650.0" y2="350.0" stroke="#4a5568" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#m0)"/>
+<rect x="20" y="480" width="1220" height="30" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="499.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">协议要点</text>
+<text xml:space="preserve" x="328.0" y="499.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">原因</text>
+<rect x="20" y="510" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="529.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">只 stash 显式白名单中的键</text>
+<text xml:space="preserve" x="328.0" y="529.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">_MODEL/_TABLE/_FIELD_STASH_KEYS；模型里没有厂商特有内容时保持干净</text>
+<rect x="20" y="540" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="559.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">_v 版本号（STASH_VERSION = 1）</text>
+<text xml:space="preserve" x="328.0" y="559.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">stash 结构变化时，导出端可识别旧载荷；read_stash 返回前去掉 _v</text>
+<rect x="20" y="570" width="1220" height="30" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="589.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">json.loads(json.dumps(…, default=str))</text>
+<text xml:space="preserve" x="328.0" y="589.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">YAML 会把未加引号的日期读成 date；核心 schema 只允许 JSON 值</text>
+<rect x="20" y="600" width="1220" height="30" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="619.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">合并到已有的同名 vendor 条目</text>
+<text xml:space="preserve" x="328.0" y="619.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">同一对象上只保留一个 SNOWFLAKE 扩展</text>
+<rect x="20" y="480" width="1220" height="150" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+</svg>

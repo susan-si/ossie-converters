@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="560" viewBox="0 0 1260 560" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter></defs>
+<rect x="0" y="0" width="1260" height="560" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">四个“重型”转换器：体量、语言与立场</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">它们面对的不是“另一种 YAML”，而是带自有公式语言、自有对象模型、自有部署形态的成熟 BI 产品</text>
+<rect x="20" y="84" width="1220" height="46" fill="#2d3340" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="111.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff"></text>
+<text xml:space="preserve" x="198.0" y="111.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">ThoughtSpot</text>
+<text xml:space="preserve" x="458.0" y="111.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Microsoft（Power BI）</text>
+<text xml:space="preserve" x="718.0" y="111.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Tableau</text>
+<text xml:space="preserve" x="978.0" y="111.3" text-anchor="start" font-size="12" font-weight="700" fill="#ffffff">Salesforce</text>
+<rect x="20" y="130" width="1220" height="46" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="157.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">实现语言 / 规模</text>
+<text xml:space="preserve" x="198.0" y="157.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Python · 约 1.5 万行 · 45 个测试文件</text>
+<text xml:space="preserve" x="458.0" y="157.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Python · 约 7.4 千行 · 19 个测试文件</text>
+<text xml:space="preserve" x="718.0" y="157.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Python · 约 4.8 千行 · 22 个测试文件</text>
+<text xml:space="preserve" x="978.0" y="157.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Java 21 + Maven · 约 5.7 千行</text>
+<rect x="20" y="176" width="1220" height="46" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="203.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">原生格式</text>
+<text xml:space="preserve" x="198.0" y="203.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">TML：1 个 model + N 个 table / sql_view</text>
+<text xml:space="preserve" x="458.0" y="203.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">TMSL model.bim · TMDL · PBIP 目录</text>
+<text xml:space="preserve" x="718.0" y="203.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">.tds / .twb / .tdsx / .twbx（XML）</text>
+<text xml:space="preserve" x="978.0" y="203.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Semantic Model JSON（Data Cloud）</text>
+<rect x="20" y="222" width="1220" height="46" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">厂商公式语言</text>
+<text xml:space="preserve" x="198.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">TML 公式（sum ( [t::c] )）</text>
+<text xml:space="preserve" x="458.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DAX</text>
+<text xml:space="preserve" x="718.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Tableau 计算（LOD / 表计算）</text>
+<text xml:space="preserve" x="978.0" y="249.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Tua（Tableau 系公式）</text>
+<rect x="20" y="268" width="1220" height="46" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="295.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">方言名</text>
+<text xml:space="preserve" x="198.0" y="295.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">THOUGHTSPOT</text>
+<text xml:space="preserve" x="458.0" y="295.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">DAX 方言条目 + POWER_BI 扩展</text>
+<text xml:space="preserve" x="718.0" y="295.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">TABLEAU</text>
+<text xml:space="preserve" x="978.0" y="295.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">TABLEAU（导入时打标）</text>
+<rect x="20" y="314" width="1220" height="46" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="341.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">表达式立场</text>
+<text xml:space="preserve" x="198.0" y="341.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">146 个构造逐一编目：原生 / 透传 / 无形式</text>
+<text xml:space="preserve" x="458.0" y="341.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">“表达式从不被改写”：不能精确翻译 → BLANK()</text>
+<text xml:space="preserve" x="718.0" y="341.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">能译则译，不能则 parked / dropped</text>
+<text xml:space="preserve" x="978.0" y="341.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">按方言优先级选；首选无效即失败</text>
+<rect x="20" y="360" width="1220" height="46" fill="#f7f9fc" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="387.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">损失报告</text>
+<text xml:space="preserve" x="198.0" y="387.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">IssueLog：code + severity + remedy</text>
+<text xml:space="preserve" x="458.0" y="387.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">UserWarning + --report JSON</text>
+<text xml:space="preserve" x="718.0" y="387.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">.loss.json：63 种 kind，4 类 category</text>
+<text xml:space="preserve" x="978.0" y="387.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">异常 + 退出码 0–4</text>
+<rect x="20" y="406" width="1220" height="46" fill="#ffffff" stroke="#d5dae3" stroke-width="1"/>
+<text xml:space="preserve" x="28.0" y="433.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">严格模式</text>
+<text xml:space="preserve" x="198.0" y="433.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">ERROR 即退出码 1</text>
+<text xml:space="preserve" x="458.0" y="433.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">--strict：有构造无法忠实转换即非零退出</text>
+<text xml:space="preserve" x="718.0" y="433.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">--strict / --strict-kinds</text>
+<text xml:space="preserve" x="978.0" y="433.3" text-anchor="start" font-size="12" font-weight="400" fill="#2d3340">Schema 校验失败即失败</text>
+<rect x="20" y="84" width="1220" height="368" fill="none" stroke="#2d3340" stroke-width="1.4" rx="2"/>
+<path d="M 20 470 L 1226 470 L 1240 484 L 1240 540 L 20 540 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="32.0" y="501.1" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">共同点：每一个都把“丢了什么”变成结构化、可机读的记录（code / kind / severity / remedy），并把“猜”列为禁止事项。</text>
+<text xml:space="preserve" x="32.0" y="517.3" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">差异点：它们对“翻译不了的表达式”给出了四种截然不同的处理——正是本文要逐一拆解的设计取舍。</text>
+</svg>

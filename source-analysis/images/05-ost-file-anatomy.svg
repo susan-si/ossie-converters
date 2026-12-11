@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a93a6"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a93a6"/></marker></defs>
+<rect x="0" y="0" width="1260" height="700" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">.ost 脚本剖析：Verbatim 片段、命令与期望输出</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">以 compliance/query/a01_grand_total.ost 为例（省略许可证头）</text>
+<rect x="20" y="80" width="640" height="600" rx="10" fill="#1f2430" stroke="#1f2430"/>
+<text xml:space="preserve" x="40.0" y="110.0" text-anchor="start" font-size="14" font-weight="400" fill="#8a93a6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace"># The &quot;scott&quot; fixture has tables dept, emp, ...</text>
+<text xml:space="preserve" x="40.0" y="136.5" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">connect(&quot;scott&quot;);</text>
+<text xml:space="preserve" x="40.0" y="163.0" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">set(&quot;doubleDigits&quot;, 2);</text>
+<text xml:space="preserve" x="40.0" y="189.5" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">modelFile(&quot;scott_model&quot;, &quot;scott/scott_model.ossie.yaml&quot;);</text>
+<text xml:space="preserve" x="40.0" y="216.0" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace"></text>
+<text xml:space="preserve" x="40.0" y="242.5" text-anchor="start" font-size="14" font-weight="400" fill="#8a93a6" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace"># A1. Grand total.</text>
+<text xml:space="preserve" x="40.0" y="269.0" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">executeExpand(</text>
+<text xml:space="preserve" x="40.0" y="295.5" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  SELECT AGG(sum_sal) AS sum_sal,</text>
+<text xml:space="preserve" x="40.0" y="322.0" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">         AGG(emp_count) AS emp_count</text>
+<text xml:space="preserve" x="40.0" y="348.5" text-anchor="start" font-size="14" font-weight="400" fill="#e6edf7" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">  FROM scott_model.emp);</text>
+<text xml:space="preserve" x="40.0" y="375.0" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt; {_|</text>
+<text xml:space="preserve" x="40.0" y="401.5" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt; SELECT</text>
+<text xml:space="preserve" x="40.0" y="428.0" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt;   SUM(sal) AS sum_sal,</text>
+<text xml:space="preserve" x="40.0" y="454.5" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt;   COUNT(*) AS emp_count</text>
+<text xml:space="preserve" x="40.0" y="481.0" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt; FROM scott.emp</text>
+<text xml:space="preserve" x="40.0" y="507.5" text-anchor="start" font-size="14" font-weight="400" fill="#ffd479" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">&gt; |_} : string</text>
+<text xml:space="preserve" x="40.0" y="534.0" text-anchor="start" font-size="14" font-weight="400" fill="#7ee0b5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">+----------+-----------+</text>
+<text xml:space="preserve" x="40.0" y="560.5" text-anchor="start" font-size="14" font-weight="400" fill="#7ee0b5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">| sum_sal  | emp_count |</text>
+<text xml:space="preserve" x="40.0" y="587.0" text-anchor="start" font-size="14" font-weight="400" fill="#7ee0b5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">+----------+-----------+</text>
+<text xml:space="preserve" x="40.0" y="613.5" text-anchor="start" font-size="14" font-weight="400" fill="#7ee0b5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">| 29025.00 |        14 |</text>
+<text xml:space="preserve" x="40.0" y="640.0" text-anchor="start" font-size="14" font-weight="400" fill="#7ee0b5" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">+----------+-----------+</text>
+<path d="M 668.0 94.0 L 684.0 94.0 L 684.0 131.0 L 668.0 131.0" fill="none" stroke="#8a93a6" stroke-width="1.8"/>
+<rect x="700" y="90.5" width="540" height="44" rx="10" fill="#f3f4f6" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="970.0" y="117.0" text-anchor="middle" font-size="13" font-weight="400" fill="#2d3340">① Verbatim：注释与空行原样保留（# 开头的行）</text>
+<path d="M 668.0 121.0 L 684.0 121.0 L 684.0 212.0 L 668.0 212.0" fill="none" stroke="#8a93a6" stroke-width="1.8"/>
+<rect x="700" y="144.5" width="540" height="44" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="970.0" y="171.1" text-anchor="middle" font-size="13" font-weight="400" fill="#123c73">② 配置命令：连接夹具、设置属性、注册模型；无输出即无期望块</text>
+<path d="M 668.0 227.0 L 684.0 227.0 L 684.0 345.0 L 668.0 345.0" fill="none" stroke="#8a93a6" stroke-width="1.8"/>
+<rect x="700" y="264.0" width="540" height="44" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="970.0" y="290.6" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">③ 被测命令：以顶层 `;` 结束（引号、括号、{|…|} 内的 ; 不算）</text>
+<path d="M 668.0 359.0 L 684.0 359.0 L 684.0 504.0 L 668.0 504.0" fill="none" stroke="#8a93a6" stroke-width="1.8"/>
+<rect x="700" y="409.5" width="540" height="44" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="970.0" y="436.1" text-anchor="middle" font-size="13" font-weight="400" fill="#7a4300">④ 值输出：`&gt;` 前缀 + {_|…|_} 原始字符串 + `: string` 类型</text>
+<path d="M 668.0 518.0 L 684.0 518.0 L 684.0 636.0 L 668.0 636.0" fill="none" stroke="#8a93a6" stroke-width="1.8"/>
+<rect x="700" y="555.0" width="540" height="44" rx="10" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="970.0" y="581.5" text-anchor="middle" font-size="13" font-weight="400" fill="#145a32">⑤ 表输出：DuckDB 结果按 doubleDigits 取整后渲染为 ASCII 表</text>
+<path d="M 700 640 L 1226 640 L 1240 654 L 1240 680 L 700 680 Z" fill="#fffbe0" stroke="#c9a400" stroke-width="1.3"/>
+<text xml:space="preserve" x="712.0" y="664.2" text-anchor="start" font-size="12" font-weight="400" fill="#5c4b00">NULL 显示为空单元格；DOUBLE 取 2 位小数（half away from zero）</text>
+</svg>

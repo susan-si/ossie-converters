@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="660" viewBox="0 0 1260 660" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Zen Hei',Helvetica,Arial,sans-serif">
+<defs><filter id="sh" x="-10%" y="-10%" width="130%" height="140%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.6" flood-color="#1f2533" flood-opacity="0.16"/></filter><marker id="m0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker><marker id="m0s" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a5568"/></marker></defs>
+<rect x="0" y="0" width="1260" height="660" fill="#ffffff"/>
+<text x="630.0" y="34" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2533">本体族转换器的依赖结构</text>
+<text x="630.0" y="62" text-anchor="middle" font-size="13" fill="#5b6475">一个共享的运行时包 ontology/，加上围绕它的辐条；另有两个“自己生成本体”的转换器与三个目录类转换器</text>
+<rect x="470" y="250" width="320" height="150" rx="10" fill="#f1ebfb" stroke="#7b4fc9" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="294.4" text-anchor="middle" font-size="14" font-weight="700" fill="#3e2170">ontology/（apache-ossie-ontology）</text>
+<text xml:space="preserve" x="630.0" y="312.0" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">约 6.1 千行</text>
+<text xml:space="preserve" x="630.0" y="329.6" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">运行时本体模型 OssieOntology</text>
+<text xml:space="preserve" x="630.0" y="347.1" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">公式解析器（ply）· 推理器</text>
+<text xml:space="preserve" x="630.0" y="364.6" text-anchor="middle" font-size="13" font-weight="400" fill="#3e2170">SQL 标量子集解析</text>
+<rect x="470" y="90" width="320" height="90" rx="10" fill="#e8f1fd" stroke="#3b7dd8" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="131.1" text-anchor="middle" font-size="13" font-weight="700" fill="#123c73">ossie/python（apache-ossie SDK）</text>
+<text xml:space="preserve" x="630.0" y="147.3" text-anchor="middle" font-size="12" font-weight="400" fill="#123c73">OssieOntologyModel 等 Pydantic DTO</text>
+<line x1="630.0" y1="180.0" x2="630.0" y2="250.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="613.0" y="197.6" width="34.0" height="17.4" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+<text xml:space="preserve" x="630.0" y="209.0" text-anchor="middle" font-size="12" font-weight="400" fill="#3d4556">依赖</text>
+<rect x="40" y="120" width="300" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="190.0" y="156.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">palantir（2.6 千行）</text>
+<text xml:space="preserve" x="190.0" y="172.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Palantir 本体导出 → Ossie</text>
+<line x1="340.0" y1="160.0" x2="470.0" y2="280.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="280" width="300" height="80" rx="10" fill="#fff2e2" stroke="#e08a1e" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="190.0" y="316.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7a4300">relationalai（2.1 千行）</text>
+<text xml:space="preserve" x="190.0" y="332.3" text-anchor="middle" font-size="12" font-weight="400" fill="#7a4300">Ossie → PyRel 代码（专有 SDK，需显式 extra）</text>
+<line x1="340.0" y1="320.0" x2="470.0" y2="325.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="40" y="440" width="300" height="80" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="190.0" y="476.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">linkml（248 行）</text>
+<text xml:space="preserve" x="190.0" y="492.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">LinkML ⇄ Ossie</text>
+<line x1="340.0" y1="480.0" x2="470.0" y2="370.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="920" y="120" width="300" height="80" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1070.0" y="156.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">owl（307 行）</text>
+<text xml:space="preserve" x="1070.0" y="172.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">OWL 2 ⇄ Ossie（经 LinkML）</text>
+<line x1="920.0" y1="160.0" x2="790.0" y2="280.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="920" y="280" width="300" height="80" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1070.0" y="316.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">rdfs（297 行）</text>
+<text xml:space="preserve" x="1070.0" y="332.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">RDFS ⇄ Ossie（经 LinkML）</text>
+<line x1="920.0" y1="320.0" x2="790.0" y2="325.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="920" y="440" width="300" height="80" rx="10" fill="#e3f6f6" stroke="#1f9a9a" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="1070.0" y="476.1" text-anchor="middle" font-size="13" font-weight="700" fill="#0d4d4d">shacl（139 行）</text>
+<text xml:space="preserve" x="1070.0" y="492.3" text-anchor="middle" font-size="12" font-weight="400" fill="#0d4d4d">Ossie → SHACL（经 LinkML）</text>
+<line x1="920.0" y1="480.0" x2="790.0" y2="370.0" stroke="#4a5568" stroke-width="1.8" marker-end="url(#m0)"/>
+<rect x="390" y="470" width="480" height="66" rx="10" fill="#ffffff" stroke="#8a94a6" stroke-width="1.6" filter="url(#sh)"/>
+<text xml:space="preserve" x="630.0" y="499.1" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">owl / rdfs / shacl / linkml 都只是薄包装：</text>
+<text xml:space="preserve" x="630.0" y="515.3" text-anchor="middle" font-size="12" font-weight="400" fill="#2d3340">真正的映射在 ohi LinkML（neverblink-linkml，原生编译）</text>
+<rect x="20" y="560" width="600" height="84" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="34.0" y="582.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">自己生成 ontology + mapping 文档（不依赖 ontology/ 包）</text>
+<rect x="40" y="600" width="222.0" height="22" rx="11.0" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.2"/>
+<text xml:space="preserve" x="151.0" y="614.0" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">nvidia：PyYAML + sqlglot，4 千行</text>
+<rect x="330" y="600" width="240.7" height="22" rx="11.0" fill="#e7f6ec" stroke="#2f9e5b" stroke-width="1.2"/>
+<text xml:space="preserve" x="450.4" y="614.0" text-anchor="middle" font-size="12" font-weight="400" fill="#145a32">celonis：SDK + jsonschema，1.7 千行</text>
+<rect x="640" y="560" width="600" height="84" rx="14" fill="#f3f4f6" fill-opacity="0.55" stroke="#8a94a6" stroke-width="1.6" stroke-dasharray="8 5"/>
+<text xml:space="preserve" x="654.0" y="582.0" text-anchor="start" font-size="15" font-weight="700" fill="#2d3340">目录 / 治理类（只到 L1 数据集层）</text>
+<rect x="660" y="600" width="133.9" height="22" rx="11.0" fill="#fffbe0" stroke="#c9a400" stroke-width="1.2"/>
+<text xml:space="preserve" x="727.0" y="614.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">atlan：指标注册表 ⇄</text>
+<rect x="860" y="600" width="121.2" height="22" rx="11.0" fill="#fffbe0" stroke="#c9a400" stroke-width="1.2"/>
+<text xml:space="preserve" x="920.6" y="614.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">ataccama：只导入</text>
+<rect x="1040" y="600" width="185.0" height="22" rx="11.0" fill="#fffbe0" stroke="#c9a400" stroke-width="1.2"/>
+<text xml:space="preserve" x="1132.5" y="614.0" text-anchor="middle" font-size="12" font-weight="400" fill="#5c4b00">polaris（Java）：Iceberg ⇄</text>
+</svg>
